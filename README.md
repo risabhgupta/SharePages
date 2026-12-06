@@ -11,6 +11,7 @@ The home page reads [`pages.json`](pages.json) and renders one card per entry. C
 | Page | Path |
 | --- | --- |
 | Delhi ↔ Bangkok round trip, 11–18 Dec 2026 | [`flights/del-bkk-dec-2026/`](flights/del-bkk-dec-2026/) |
+| Job search dashboard (generated; do not edit by hand) | [`job-search/`](job-search/) |
 
 ## Repository layout
 

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Job search dashboard · SharePages</title>
+  <meta name="description" content="Job search dashboard: applications, upcoming interviews, insights and a daily digest.">
+  <link rel="canonical" href="https://risabhgupta.github.io/SharePages/job-search/">
+  <meta name="theme-color" content="#0e6b5c">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="dash.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/favicon.svg" alt="" width="28" height="28">
+        SharePages
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="../">All research</a>
+      </nav>
+    </div>
+    <div class="container">
+      <nav class="tabs" id="tabs" aria-label="Dashboard sections">
+        <a href="#/overview" data-view="overview">Overview</a>
+        <a href="#/upcoming" data-view="upcoming">Upcoming</a>
+        <a href="#/applications" data-view="applications">Applications</a>
+        <a href="#/insights" data-view="insights">Insights</a>
+        <a href="#/actions" data-view="actions">Action needed <span class="badge" id="actions-badge" hidden></span></a>
+        <a href="#/digest" data-view="digest">Daily digest</a>
+      </nav>
+    </div>
+  </header>
+  <main id="view" class="container page-main" tabindex="-1">
+    <p class="status">Loading dashboard…</p>
+    <noscript><p class="status">This dashboard needs JavaScript to draw its tables and charts. The raw data is in <a href="data.json">data.json</a>.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="back" href="../">← All research</a>
+      <p id="foot-updated">Generated from the application tracker. Times are ICT (UTC+7).</p>
+    </div>
+  </footer>
+</body>
+</html>
