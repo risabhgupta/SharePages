@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Template for a new research page. Not a published note.
+  Copy to category/short-slug/index.html (two levels below the repo root).
+  If the page sits only one level down, change every "../../" to "../".
+  Then fill the REPLACE comments and add a pages.json entry. See README.md.
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REPLACE: Page title · SharePages</title>
+  <meta name="description" content="REPLACE: One or two sentences for search and link previews. No personal data.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://risabhgupta.github.io/SharePages/REPLACE/category/short-slug/">
+  <meta property="og:site_name" content="SharePages">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="REPLACE: Page title">
+  <meta property="og:description" content="REPLACE: Same summary as the meta description.">
+  <meta property="og:url" content="https://risabhgupta.github.io/SharePages/REPLACE/category/short-slug/">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="REPLACE: Page title">
+  <meta name="twitter:description" content="REPLACE: Same summary as the meta description.">
+  <meta name="theme-color" content="#0e6b5c">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/sort-table.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/favicon.svg" alt="" width="28" height="28">
+        SharePages
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="../../">All research</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="container page-main">
+    <p class="disclaimer template-banner"><strong>Template.</strong> Copy this file before editing. Remove this banner and the noindex tag on the real page.</p>
+    <header class="hero">
+      <p class="eyebrow">REPLACE: Category</p>
+      <h1>REPLACE: Page title</h1>
+      <div class="meta-row">
+        <span class="pill">REPLACE: who or what was compared</span>
+        <span class="pill">Researched <time datetime="2026-12-06">6 Dec 2026</time></span>
+      </div>
+      <p class="disclaimer">REPLACE: State the limit of the note. For fares, say they change and that nothing is booked.</p>
+    </header>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <p class="section-lead">REPLACE: The recommendation in a few sentences, including the figure a reader should remember and the caveat that sits next to it.</p>
+    </section>
+
+    <section aria-labelledby="compare-heading">
+      <h2 id="compare-heading">Comparison</h2>
+      <p class="section-lead">Click a column heading to sort. Put the comparable number in <code>data-sort</code>. Leave <code>data-sort</code> empty when a number was not recorded so that row sorts last.</p>
+      <div class="compare-wrap">
+        <table class="sortable">
+          <caption>REPLACE: What these rows are, and the date the figures were noted.</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text">Option</th>
+              <th scope="col" data-type="text">Source</th>
+              <th scope="col" data-type="number" data-default-sort="asc">Price (INR)</th>
+              <th scope="col" data-type="text">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="recommended">
+              <td data-sort="option a">Option A</td>
+              <td>REPLACE</td>
+              <td class="num" data-sort="100">₹100</td>
+              <td>REPLACE</td>
+            </tr>
+            <tr>
+              <td data-sort="option b">Option B</td>
+              <td>REPLACE</td>
+              <td class="num" data-sort="">—</td>
+              <td>Not recorded</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="back" href="../../">← All research</a>
+      <p>Notes for sharing. Prices change, and nothing on this site is booked.</p>
+    </div>
+  </footer>
+</body>
+</html>
