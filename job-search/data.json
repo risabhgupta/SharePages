@@ -4658,32 +4658,10 @@
       "due": "2026-12-07T18:00:00+07:00"
     },
     {
-      "id": "barclays-pune",
-      "priority": "high",
-      "title": "Barclays Senior Java Developer, Pune (JR-0000126844): Workday sign-in",
-      "detail": "Posting closes 10 Dec.",
-      "due": "2026-12-10T23:59:00+07:00",
-      "since": "2026-12-06"
-    },
-    {
-      "id": "fis",
-      "priority": "medium",
-      "title": "FIS Lead Java Developer, Banking (JR0311231): Workday sign-in with the saved login",
-      "detail": "FIS has one application slot left under the cap.",
-      "since": "2026-12-06"
-    },
-    {
       "id": "citi",
       "priority": "medium",
-      "title": "Citi Software Engineering Lead, GenAI Platforms (Bengaluru): Workday sign-in",
-      "detail": "Can be submitted with the saved Workday login.",
-      "since": "2026-12-06"
-    },
-    {
-      "id": "disney",
-      "priority": "medium",
-      "title": "Disney Staff SWE, Identity Engineering (Bengaluru): careers account needed",
-      "detail": "Needs a new Disney careers account before applying.",
+      "title": "Citi Software Engineering Lead, GenAI Platforms (Bengaluru): submitted; Workday \"Complete Questionnaire\" task waiting",
+      "detail": "Citi sent the task on 6 Dec, 5:22 PM ICT. Sign in to Citi Workday to complete it.",
       "since": "2026-12-06"
     },
     {
@@ -4734,7 +4712,7 @@
       "Interview scheduled: Toast Senior Software Engineer - Backend"
     ]
   },
-  "generated_at": "2026-12-06T17:03+07:00",
-  "generated_ict": "Sun 6 Dec 2026, 5:03 PM ICT",
-  "hash": "c07f31c6485b88f5"
+  "generated_at": "2026-12-06T18:22+07:00",
+  "generated_ict": "Sun 6 Dec 2026, 6:22 PM ICT",
+  "hash": "7a83e64dda279989"
 }
