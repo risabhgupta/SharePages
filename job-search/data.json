@@ -324,7 +324,7 @@
       "source": "Greenhouse",
       "applied": "2026-11-20",
       "status": "interview",
-      "status_label": "Interview scheduled",
+      "status_label": "Interview booked: 8 Dec 19:00 ICT",
       "updated": "2026-12-06"
     },
     {
@@ -4507,12 +4507,12 @@
       "n": 376,
       "company": "Align Technology",
       "role": "Sr. Software Engineer (Java), Commerce Platform Engineering",
-      "location": "Hyderabad",
-      "country": "India",
+      "location": "",
+      "country": "Not stated",
       "source": "Pinpoint",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-06"
     },
     {
@@ -4523,8 +4523,8 @@
       "country": "India",
       "source": "Pinpoint",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-06"
     },
     {
@@ -4712,14 +4712,11 @@
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-06.md",
-    "tracker_rows_added_after_digest": 7,
-    "tracker_status_changes": [
-      "Rejected: Eltropy Senior Backend Engineer",
-      "Interview scheduled: Toast Senior Software Engineer - Backend"
-    ]
+    "digest": "Job_Search_Digest_2026-12-07.md",
+    "tracker_rows_added_after_digest": 0,
+    "tracker_status_changes": []
   },
-  "generated_at": "2026-12-06T20:32+07:00",
-  "generated_ict": "Sun 6 Dec 2026, 8:32 PM ICT",
-  "hash": "9575cb90a731f585"
+  "generated_at": "2026-12-07T08:08+07:00",
+  "generated_ict": "Mon 7 Dec 2026, 8:08 AM ICT",
+  "hash": "147df6b1694b36ba"
 }
