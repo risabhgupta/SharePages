@@ -2051,9 +2051,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 172,
@@ -3191,9 +3191,9 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "assessment",
+      "status_label": "Assessment",
+      "updated": "2026-12-07"
     },
     {
       "n": 267,
@@ -3491,9 +3491,9 @@
       "country": "India",
       "source": "Company site",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "assessment",
+      "status_label": "Assessment",
+      "updated": "2026-12-07"
     },
     {
       "n": 292,
@@ -3539,9 +3539,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected (sponsorship not offered)",
+      "updated": "2026-12-08"
     },
     {
       "n": 296,
@@ -3647,9 +3647,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 305,
@@ -3659,9 +3659,9 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 306,
@@ -3767,9 +3767,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 315,
@@ -3863,9 +3863,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 323,
@@ -4295,9 +4295,9 @@
       "country": "United Kingdom",
       "source": "SmartRecruiters",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 359,
@@ -4574,6 +4574,102 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-06"
+    },
+    {
+      "n": 382,
+      "company": "Citi",
+      "role": "Software Engineering Lead - GenAI Platforms (Bengaluru, India)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 383,
+      "company": "Barclays",
+      "role": "Senior Java Developer, Pune",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 384,
+      "company": "FIS",
+      "role": "Lead Java Developer (Banking Domain) (Chennai, India)",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-07"
+    },
+    {
+      "n": 385,
+      "company": "Disney",
+      "role": "Staff Software Engineer, Identity Engineering (Bengaluru, India)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Company site",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 386,
+      "company": "Starling Bank",
+      "role": "Staff Software Engineer - Engine by Starling (London, UK)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 387,
+      "company": "Starling Bank",
+      "role": "Senior Java Software Engineer - Intelligent Operations (London, UK)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 388,
+      "company": "Bosch Global Software Technologies",
+      "role": "Senior Software Developer - PMT (Bengaluru (Electronic City), India)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 389,
+      "company": "Netspend",
+      "role": "Sr. Software Engineer (Noida, India)",
+      "location": "Noida",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
     }
   ],
   "upcoming": [
@@ -4588,23 +4684,14 @@
       "auto": true
     },
     {
-      "id": "adyen-chat",
+      "id": "auto-adyen-2026-12-07",
       "company": "Adyen",
-      "title": "Adyen first chat, Senior Software Engineer (Java)",
+      "title": "Adyen interview (Senior Software Engineer (Java), Authentication & Tokenizati)",
       "type": "interview",
       "start": "2026-12-07T12:30:00+07:00",
-      "end": "2026-12-07T12:50:00+07:00",
-      "note": "Accepted"
-    },
-    {
-      "id": "strategy-canditech",
-      "company": "Strategy",
-      "title": "Strategy online assessment (Canditech)",
-      "type": "assessment",
-      "start": "2026-12-07T18:00:00+07:00",
-      "end": "2026-12-07T18:00:00+07:00",
-      "approx": true,
-      "note": "Target about 6 PM; confirm expiry on the Canditech page"
+      "end": "2026-12-07T13:00:00+07:00",
+      "note": "From tracker status",
+      "auto": true
     },
     {
       "id": "toast-screen",
@@ -4624,6 +4711,17 @@
       "end": "2026-12-11T22:12:00+07:00",
       "deadline": true,
       "note": "Deadline, untimed, about 30 minutes; not started"
+    },
+    {
+      "id": "veeam-coderpad",
+      "company": "Veeam",
+      "title": "Veeam technical assessment (CoderPad)",
+      "type": "assessment",
+      "start": "2026-12-14T13:39:00+07:00",
+      "end": "2026-12-14T13:39:00+07:00",
+      "deadline": true,
+      "approx": true,
+      "note": "Available 7 days from receipt (7 Dec 1:39 PM ICT); about 40 minutes; not started"
     },
     {
       "id": "monzo-interview",
@@ -4646,9 +4744,8 @@
     {
       "id": "strategy-oa",
       "priority": "high",
-      "title": "Strategy (Canditech) assessment: aim to finish by Mon 7 Dec, about 6 PM ICT",
-      "detail": "Link not opened yet; check the expiry on the Canditech page.",
-      "due": "2026-12-07T18:00:00+07:00"
+      "title": "Strategy (Canditech) assessment: the Mon 7 Dec, about 6 PM ICT target has passed",
+      "detail": "The invite gives no deadline; check the expiry on the Canditech page. No completion mail found."
     },
     {
       "id": "citi",
@@ -4708,15 +4805,35 @@
       "title": "UiPath Senior Software Engineer (Bengaluru): interview-recording consent question",
       "detail": "The form asks whether interviews may be recorded (Yes or opt out). Not yet approved for this employer; reply Yes or opt out.",
       "since": "2026-12-06"
+    },
+    {
+      "id": "veeam-coderpad",
+      "priority": "high",
+      "title": "Veeam technical assessment (CoderPad): available until about Mon 14 Dec, 1:39 PM ICT",
+      "detail": "New invite 7 Dec, 1:38 PM ICT. About 40 minutes (6 multiple-choice questions and 2 coding tasks). Available 7 days from receipt. Start it yourself.",
+      "due": "2026-12-14T13:39:00+07:00"
+    },
+    {
+      "id": "scb-gsa",
+      "priority": "high",
+      "title": "Standard Chartered Global Skills Assessment, Senior Developer: no deadline given",
+      "detail": "New invite 7 Dec, 3:42 PM ICT. Untimed, 15-20 minutes; complete as soon as possible. Start it yourself."
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-07.md",
+    "digest": "Job_Search_Digest_2026-12-08.md",
     "tracker_rows_added_after_digest": 0,
-    "tracker_status_changes": []
+    "tracker_status_changes": [
+      "Rejected: Circle Senior SWE, Payments, Bengaluru",
+      "Rejected: Checkout.com Staff Software Engineer - Payment Processing",
+      "Rejected: Preply Senior Full-stack Engineer",
+      "Rejected: CloudBees Senior SWE Developer Tools & AI",
+      "Rejected: Preply Senior Back-End Engineer",
+      "Rejected: IFS Authentication & Identity Engineer / Principal"
+    ]
   },
-  "generated_at": "2026-12-07T08:08+07:00",
-  "generated_ict": "Mon 7 Dec 2026, 8:08 AM ICT",
-  "hash": "147df6b1694b36ba"
+  "generated_at": "2026-12-08T08:32+07:00",
+  "generated_ict": "Tue 8 Dec 2026, 8:32 AM ICT",
+  "hash": "1646151db6c1b17b"
 }
