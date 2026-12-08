@@ -313,7 +313,8 @@
     f.appendChild(h("div", { class: "grid2" },
       sec("Response rate by source", "Sources with at least 3 applications. Replies = rejections, closures, interviews, assessments.", rateTable(function (r) { return r.source; }, "Source", 3)),
       sec("Response rate by country", null, rateTable(function (r) { return r.country; }, "Country", 1))));
-    f.appendChild(sec(D.cap_per_company ? ("Companies near the " + D.cap_per_company + "-application cap") : "Companies with the most applications", "Counts every submitted role per company, including rejected ones.", capList()));
+    var companyCap = activeCompanyCap();
+    f.appendChild(sec(companyCap ? ("Companies near the " + companyCap + "-application cap") : "Companies with the most applications", "Counts every submitted role per company, including rejected ones.", capList()));
     return f;
   }
   function funnel() {
@@ -324,10 +325,14 @@
     var steps = [["Submitted", n], ["Acknowledged+", ack], ["Any reply", rep], ["Interview / OA", prog]];
     return hbars(steps.map(function (s) { return { label: s[0], value: s[1], text: s[1] + " · " + pct(s[1], n) }; }));
   }
+  function activeCompanyCap() {
+    var cap = D && D.cap_per_company;
+    return (typeof cap === "number" && cap > 0) ? cap : null;
+  }
   function capList() {
     var g = {}, names = {};
     ROWS.forEach(function (r) { var k = coKey(r.company); g[k] = (g[k] || 0) + 1; names[k] = names[k] || r.company.replace(/\s*\([^)]*\)/g, ""); });
-    var cap = D.cap_per_company;
+    var cap = activeCompanyCap();
     var arr = Object.keys(g).sort(function (a, b) { return g[b] - g[a] || names[a].localeCompare(names[b]); });
     if (cap) arr = arr.filter(function (k) { return g[k] >= cap - 1; });
     else arr = arr.filter(function (k) { return g[k] >= 3; }).slice(0, 12);
