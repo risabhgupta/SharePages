@@ -4710,6 +4710,30 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-09"
+    },
+    {
+      "n": 393,
+      "company": "Teradata",
+      "role": "Senior Staff Software Engineer Cloud & AI",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-09",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-09"
+    },
+    {
+      "n": 394,
+      "company": "Clearwater Analytics",
+      "role": "Sr. Software Development Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-09",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-09"
     }
   ],
   "upcoming": [
@@ -4738,7 +4762,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-09T01:57+07:00",
-  "generated_label": "Wed 9 Dec 2026, 1:57 AM UTC+7",
-  "hash": "43e0952ef9f2a4f5"
+  "generated_at": "2026-12-09T02:22+07:00",
+  "generated_label": "Wed 9 Dec 2026, 2:22 AM UTC+7",
+  "hash": "4a5cb8b681d480f8"
 }
