@@ -4614,6 +4614,30 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-08"
+    },
+    {
+      "n": 385,
+      "company": "LotusFlare",
+      "role": "Senior Back-End Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Teamtailor",
+      "applied": "2026-12-08",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-08"
+    },
+    {
+      "n": 386,
+      "company": "TeamViewer",
+      "role": "Senior Software Engineer (Backend) - Integrations & Partner Enablement",
+      "location": "Noida",
+      "country": "India",
+      "source": "Teamtailor",
+      "applied": "2026-12-08",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-08"
     }
   ],
   "upcoming": [
@@ -4642,7 +4666,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-08T22:18+07:00",
-  "generated_label": "Tue 8 Dec 2026, 10:18 PM UTC+7",
-  "hash": "da1ddd0c3ef305a6"
+  "generated_at": "2026-12-08T22:48+07:00",
+  "generated_label": "Tue 8 Dec 2026, 10:48 PM UTC+7",
+  "hash": "b3e176c1beffb826"
 }
