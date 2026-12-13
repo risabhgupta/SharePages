@@ -5418,6 +5418,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-14"
+    },
+    {
+      "n": 452,
+      "company": "Nextiva",
+      "role": "Staff AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
     }
   ],
   "upcoming": [
@@ -5446,7 +5458,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T01:37+07:00",
-  "generated_label": "Mon 14 Dec 2026, 1:37 AM UTC+7",
-  "hash": "d2230f7d64e81962"
+  "generated_at": "2026-12-14T03:24+07:00",
+  "generated_label": "Mon 14 Dec 2026, 3:24 AM UTC+7",
+  "hash": "6f2d3b8a08008192"
 }
