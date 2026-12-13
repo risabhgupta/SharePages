@@ -5451,14 +5451,50 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
       "n": 455,
       "company": "Celonis",
       "role": "Senior Software Engineer (Data Lake / Process Query Engine)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 456,
+      "company": "EarnIn",
+      "role": "Senior Platform Engineer (AI Focused)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 457,
+      "company": "Warner Music Group",
+      "role": "Senior Software Engineer, Financial Operations Engineering",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 458,
+      "company": "Cloudflare",
+      "role": "Software Engineer, Platforms & Productivity",
       "location": "Bengaluru",
       "country": "India",
       "source": "LinkedIn",
@@ -5494,7 +5530,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T03:45+07:00",
-  "generated_label": "Mon 14 Dec 2026, 3:45 AM UTC+7",
-  "hash": "42cb3a05ccdc9f17"
+  "generated_at": "2026-12-14T04:19+07:00",
+  "generated_label": "Mon 14 Dec 2026, 4:19 AM UTC+7",
+  "hash": "e31c602d1adb2250"
 }
