@@ -5019,8 +5019,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5031,8 +5031,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5074,7 +5074,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-13T19:45+07:00",
-  "generated_label": "Sun 13 Dec 2026, 7:45 PM UTC+7",
-  "hash": "ae6c42d3cc9cf58d"
+  "generated_at": "2026-12-13T19:51+07:00",
+  "generated_label": "Sun 13 Dec 2026, 7:51 PM UTC+7",
+  "hash": "4b20bc5d89b20723"
 }
