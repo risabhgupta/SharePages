@@ -4734,6 +4734,90 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-09"
+    },
+    {
+      "n": 395,
+      "company": "Agoda",
+      "role": "Staff Software Engineer - BackEnd (Level 4)",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 396,
+      "company": "Syndigo",
+      "role": "Senior Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 397,
+      "company": "Rippling",
+      "role": "Staff Software Engineer - HR Products",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 398,
+      "company": "Teradata",
+      "role": "Senior Software Engineer – Cloud Platform Services",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 399,
+      "company": "Cvent",
+      "role": "Principal Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 400,
+      "company": "Nextiva",
+      "role": "Staff AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 401,
+      "company": "Carousell Group",
+      "role": "Lead Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
     }
   ],
   "upcoming": [
@@ -4762,7 +4846,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-13T17:20+07:00",
-  "generated_label": "Sun 13 Dec 2026, 5:20 PM UTC+7",
-  "hash": "adc511872e22b2c5"
+  "generated_at": "2026-12-13T17:54+07:00",
+  "generated_label": "Sun 13 Dec 2026, 5:54 PM UTC+7",
+  "hash": "b93d1c7de8fa4d29"
 }
