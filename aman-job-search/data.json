@@ -4818,6 +4818,78 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-13"
+    },
+    {
+      "n": 402,
+      "company": "Comscore, Inc.",
+      "role": "Senior Software Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 403,
+      "company": "Appian",
+      "role": "Senior Software Engineer",
+      "location": "Chennai",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 404,
+      "company": "Egnyte",
+      "role": "Staff Software Engineer - AI",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 405,
+      "company": "Egnyte",
+      "role": "Senior Software Engineer - Backend",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 406,
+      "company": "NCR Voyix",
+      "role": "Senior Software Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 407,
+      "company": "Ryan",
+      "role": "Senior Engineer - Full Stack",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
     }
   ],
   "upcoming": [
@@ -4846,7 +4918,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-13T17:54+07:00",
-  "generated_label": "Sun 13 Dec 2026, 5:54 PM UTC+7",
-  "hash": "b93d1c7de8fa4d29"
+  "generated_at": "2026-12-13T18:20+07:00",
+  "generated_label": "Sun 13 Dec 2026, 6:20 PM UTC+7",
+  "hash": "15dfca57eba8ef66"
 }
