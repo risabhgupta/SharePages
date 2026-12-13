@@ -5046,6 +5046,42 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-13"
+    },
+    {
+      "n": 421,
+      "company": "Cvent",
+      "role": "Lead Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 422,
+      "company": "Cimpress India",
+      "role": "Lead Software Engineer-Remote (Payments)",
+      "location": "",
+      "country": "Not stated",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 423,
+      "company": "Autodesk",
+      "role": "Senior Software Engineer (Python/Node.JS, AWS)",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
     }
   ],
   "upcoming": [
@@ -5074,7 +5110,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-13T19:51+07:00",
-  "generated_label": "Sun 13 Dec 2026, 7:51 PM UTC+7",
-  "hash": "4b20bc5d89b20723"
+  "generated_at": "2026-12-13T20:13+07:00",
+  "generated_label": "Sun 13 Dec 2026, 8:13 PM UTC+7",
+  "hash": "2aaeb2fdc6e28bf7"
 }
