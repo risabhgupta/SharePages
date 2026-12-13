@@ -5550,6 +5550,102 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-14"
+    },
+    {
+      "n": 463,
+      "company": "InRhythm",
+      "role": "Senior Java Software Engineer (L3)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 464,
+      "company": "Karta AI",
+      "role": "Senior Software Engineer, Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 465,
+      "company": "Versa Networks",
+      "role": "Revenue Intelligence Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 466,
+      "company": "Jobgether",
+      "role": "Lead Software Engineer – Backend",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 467,
+      "company": "Karix (Tanla)",
+      "role": "Senior Software Engineer [Java]",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 468,
+      "company": "propelld (Edgro Finance)",
+      "role": "Lead Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 469,
+      "company": "Efficient Capital Labs",
+      "role": "Lead Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 470,
+      "company": "Crest Data",
+      "role": "Java Engineers – OS & Networking",
+      "location": "",
+      "country": "Not stated",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-14"
     }
   ],
   "upcoming": [
@@ -5578,7 +5674,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T05:46+07:00",
-  "generated_label": "Mon 14 Dec 2026, 5:46 AM UTC+7",
-  "hash": "5fc15f70f9917f18"
+  "generated_at": "2026-12-14T06:26+07:00",
+  "generated_label": "Mon 14 Dec 2026, 6:26 AM UTC+7",
+  "hash": "5a7f0bc280ff41ff"
 }
