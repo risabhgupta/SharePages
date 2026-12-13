@@ -5130,6 +5130,90 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-13"
+    },
+    {
+      "n": 428,
+      "company": "Harvey",
+      "role": "Senior Staff Software Engineer, Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 429,
+      "company": "Menlo Security",
+      "role": "Senior Software Engineer I",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 430,
+      "company": "Tala",
+      "role": "Senior Backend Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 431,
+      "company": "Okta",
+      "role": "Senior Software Engineer – Authentication",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 432,
+      "company": "Meltwater",
+      "role": "Senior Backend Software Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 433,
+      "company": "Inovalon",
+      "role": "Staff Software Engineer (L6)",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 434,
+      "company": "HighLevel",
+      "role": "Staff Backend Engineer, Trust & Control",
+      "location": "",
+      "country": "Not stated",
+      "source": "Lever",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
     }
   ],
   "upcoming": [
@@ -5158,7 +5242,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-13T21:11+07:00",
-  "generated_label": "Sun 13 Dec 2026, 9:11 PM UTC+7",
-  "hash": "bc3f099f3297a1fc"
+  "generated_at": "2026-12-13T21:53+07:00",
+  "generated_label": "Sun 13 Dec 2026, 9:53 PM UTC+7",
+  "hash": "6634d9ce23fb974d"
 }
