@@ -5139,8 +5139,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5151,8 +5151,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5163,8 +5163,8 @@
       "country": "India",
       "source": "Lever",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5175,8 +5175,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5214,6 +5214,54 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-13"
+    },
+    {
+      "n": 435,
+      "company": "Rippling",
+      "role": "Senior Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 436,
+      "company": "Coinbase",
+      "role": "Staff Software Engineer, Security Platform",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 437,
+      "company": "PayPal",
+      "role": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
+    },
+    {
+      "n": 438,
+      "company": "GitLab",
+      "role": "Staff Software Engineer, Security Foundations",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-13",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-13"
     }
   ],
   "upcoming": [
@@ -5242,7 +5290,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-13T21:53+07:00",
-  "generated_label": "Sun 13 Dec 2026, 9:53 PM UTC+7",
-  "hash": "6634d9ce23fb974d"
+  "generated_at": "2026-12-13T22:15+07:00",
+  "generated_label": "Sun 13 Dec 2026, 10:15 PM UTC+7",
+  "hash": "0eb7696fe220dfa0"
 }
