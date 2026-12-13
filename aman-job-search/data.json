@@ -327,8 +327,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "interview",
+      "status_label": "Interview invite",
       "updated": "2026-12-06"
     },
     {
@@ -387,8 +387,8 @@
       "country": "India",
       "source": "Workable",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-06"
     },
     {
@@ -855,8 +855,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2043,8 +2043,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2331,8 +2331,8 @@
       "country": "Netherlands",
       "source": "career site direct",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2451,8 +2451,8 @@
       "country": "Thailand",
       "source": "career site direct",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2631,8 +2631,8 @@
       "country": "India",
       "source": "queue directive owner",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Online assessment",
+      "status": "assessment",
+      "status_label": "Assessment completed",
       "updated": "2026-12-07"
     },
     {
@@ -2669,7 +2669,7 @@
       "applied": "2026-12-07",
       "status": "assessment",
       "status_label": "Assessment due",
-      "updated": "2026-12-16"
+      "updated": "2026-12-14"
     },
     {
       "n": 223,
@@ -2680,8 +2680,8 @@
       "source": "CAREER PILOT BATCH 2 priority",
       "applied": "2026-12-07",
       "status": "assessment",
-      "status_label": "Assessment due",
-      "updated": "2026-12-16"
+      "status_label": "Assessment passed - recruiter review",
+      "updated": "2026-12-07"
     },
     {
       "n": 224,
@@ -2691,8 +2691,8 @@
       "country": "United Kingdom",
       "source": "CAREER PILOT BATCH 2 priority",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2727,8 +2727,8 @@
       "country": "Singapore",
       "source": "CAREER PILOT BATCH 2 priority",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2739,8 +2739,8 @@
       "country": "United Kingdom",
       "source": "CAREER PILOT BATCH 2 priority",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2787,8 +2787,8 @@
       "country": "Germany",
       "source": "CAREER PILOT BATCH 2 priority",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2811,8 +2811,8 @@
       "country": "India",
       "source": "CAREER PILOT BATCH 2 lower pri",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2835,8 +2835,8 @@
       "country": "United Kingdom",
       "source": "CAREER PILOT BATCH 2 lower pri",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2859,8 +2859,8 @@
       "country": "India",
       "source": "swe_pool A",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2943,8 +2943,8 @@
       "country": "Spain",
       "source": "swe_pool A  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2967,8 +2967,8 @@
       "country": "Germany",
       "source": "swe_pool A  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -2979,8 +2979,8 @@
       "country": "Germany",
       "source": "swe_pool A  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3015,8 +3015,8 @@
       "country": "United Kingdom",
       "source": "swe_pool B  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3027,8 +3027,8 @@
       "country": "India",
       "source": "swe_pool C  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3039,8 +3039,8 @@
       "country": "India",
       "source": "swe_pool C  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3051,8 +3051,8 @@
       "country": "India",
       "source": "swe_pool C  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3111,8 +3111,8 @@
       "country": "India",
       "source": "swe_pool C  t66u",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3231,8 +3231,8 @@
       "country": "India",
       "source": "swe_pool  round 21:10, career ",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3279,8 +3279,8 @@
       "country": "United Kingdom",
       "source": "swe_pool  round 21:10, career ",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3327,8 +3327,8 @@
       "country": "Germany",
       "source": "vetted pool  round 21:45, care",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3351,8 +3351,8 @@
       "country": "Germany",
       "source": "swe_pool  round 21:45, career ",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3363,8 +3363,8 @@
       "country": "United Kingdom",
       "source": "swe_pool  round 21:45, career ",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3399,8 +3399,8 @@
       "country": "Ireland",
       "source": "vetted pool  round 21:45, care",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3483,8 +3483,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -3651,8 +3651,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -3675,8 +3675,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -3783,8 +3783,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -3831,8 +3831,8 @@
       "country": "India",
       "source": "Career site  amazon.jobs, acco",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -3867,8 +3867,8 @@
       "country": "India",
       "source": "Career site  amazon.jobs",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -3879,8 +3879,8 @@
       "country": "India",
       "source": "Career site  amazon.jobs",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -3891,8 +3891,8 @@
       "country": "India",
       "source": "Career site  amazon.jobs",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -4011,8 +4011,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -4263,8 +4263,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -4371,8 +4371,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -4647,8 +4647,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-08",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -4749,12 +4749,12 @@
       "auto": true
     },
     {
-      "id": "auto-oa-wise-2026-12-16",
+      "id": "auto-oa-wise-2026-12-14",
       "company": "Wise",
       "title": "Wise assessment due",
       "type": "assessment",
-      "start": "2026-12-16T23:59:00+07:00",
-      "end": "2026-12-16T23:59:00+07:00",
+      "start": "2026-12-14T23:59:00+07:00",
+      "end": "2026-12-14T23:59:00+07:00",
       "deadline": true,
       "note": "From tracker status",
       "auto": true
@@ -4762,7 +4762,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-09T02:22+07:00",
-  "generated_label": "Wed 9 Dec 2026, 2:22 AM UTC+7",
-  "hash": "4a5cb8b681d480f8"
+  "generated_at": "2026-12-13T17:20+07:00",
+  "generated_label": "Sun 13 Dec 2026, 5:20 PM UTC+7",
+  "hash": "adc511872e22b2c5"
 }
