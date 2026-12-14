@@ -6426,6 +6426,54 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-14"
+    },
+    {
+      "n": 536,
+      "company": "ICE (ICE Data Services)",
+      "role": "Senior Java Developer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 537,
+      "company": "MobiKwik",
+      "role": "Technical Lead - Backend",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 538,
+      "company": "Zynga",
+      "role": "Senior Software Engineer I",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 539,
+      "company": "Toast",
+      "role": "Senior Software Engineer, Care Automation",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-14"
     }
   ],
   "upcoming": [
@@ -6454,7 +6502,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T16:20+07:00",
-  "generated_label": "Mon 14 Dec 2026, 4:20 PM UTC+7",
-  "hash": "6be5592e6f14bf81"
+  "generated_at": "2026-12-14T17:16+07:00",
+  "generated_label": "Mon 14 Dec 2026, 5:16 PM UTC+7",
+  "hash": "dc0b312126498ba5"
 }
