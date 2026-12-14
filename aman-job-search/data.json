@@ -6618,6 +6618,54 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-14"
+    },
+    {
+      "n": 552,
+      "company": "Quince",
+      "role": "Staff Engineer - Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 553,
+      "company": "Grid Dynamics",
+      "role": "Generative AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 554,
+      "company": "Trane Technologies",
+      "role": "Agentic AI Automation Developer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 555,
+      "company": "o9 Solutions",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -6646,7 +6694,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T23:40+07:00",
-  "generated_label": "Mon 14 Dec 2026, 11:40 PM UTC+7",
-  "hash": "124944035fedcfef"
+  "generated_at": "2026-12-15T00:32+07:00",
+  "generated_label": "Tue 15 Dec 2026, 12:32 AM UTC+7",
+  "hash": "a900df403513f9b3"
 }
