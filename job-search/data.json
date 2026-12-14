@@ -324,8 +324,8 @@
       "source": "Greenhouse",
       "applied": "2026-11-20",
       "status": "interview",
-      "status_label": "Interview scheduled",
-      "updated": "2026-12-06"
+      "status_label": "Screen outcome pending (held 8 Dec)",
+      "updated": "2026-12-08"
     },
     {
       "n": 28,
@@ -2053,7 +2053,7 @@
       "applied": "2026-12-02",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-08"
+      "updated": "2026-12-07"
     },
     {
       "n": 172,
@@ -3649,7 +3649,7 @@
       "applied": "2026-12-05",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-08"
+      "updated": "2026-12-07"
     },
     {
       "n": 305,
@@ -3661,7 +3661,7 @@
       "applied": "2026-12-05",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-08"
+      "updated": "2026-12-07"
     },
     {
       "n": 306,
@@ -3769,7 +3769,7 @@
       "applied": "2026-12-05",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-08"
+      "updated": "2026-12-07"
     },
     {
       "n": 315,
@@ -3865,7 +3865,7 @@
       "applied": "2026-12-06",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-08"
+      "updated": "2026-12-07"
     },
     {
       "n": 323,
@@ -4297,7 +4297,7 @@
       "applied": "2026-12-06",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-08"
+      "updated": "2026-12-07"
     },
     {
       "n": 359,
@@ -4670,378 +4670,6 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-06"
-    },
-    {
-      "n": 390,
-      "company": "Snapmint",
-      "role": "Staff Engineer - Backend",
-      "location": "Gurugram",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 391,
-      "company": "Freehand",
-      "role": "Staff Software Engineer",
-      "location": "",
-      "country": "Not stated",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 392,
-      "company": "NetSpring",
-      "role": "Staff Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 393,
-      "company": "Arcana",
-      "role": "Staff Backend Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 394,
-      "company": "Meraki Labs",
-      "role": "Staff Backend Engineer",
-      "location": "",
-      "country": "Not stated",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 395,
-      "company": "Myntra",
-      "role": "Tech Lead",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 396,
-      "company": "Oleria",
-      "role": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 397,
-      "company": "Postman",
-      "role": "Senior Software Engineer",
-      "location": "Hyderabad",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 398,
-      "company": "Fam",
-      "role": "Backend Architect",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 399,
-      "company": "Apollo.io",
-      "role": "Staff Software Engineer - L7",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 400,
-      "company": "(unnamed)",
-      "role": "Technical Lead - Distributed Systems",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Hirist",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 401,
-      "company": "Hewlett Packard Enterprise",
-      "role": "Senior Cloud Developer - ITOM",
-      "location": "Hyderabad",
-      "country": "India",
-      "source": "Hirist",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 402,
-      "company": "MobiKwik",
-      "role": "Technical Lead - Backend",
-      "location": "Gurugram",
-      "country": "India",
-      "source": "Hirist",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 403,
-      "company": "Uber",
-      "role": "SSE (L5) - BE",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 404,
-      "company": "Uber",
-      "role": "Staff Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 405,
-      "company": "Meraki Labs",
-      "role": "Sr. Backend Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 406,
-      "company": "Roku",
-      "role": "Senior Backend Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 407,
-      "company": "Aspora",
-      "role": "Senior Backend Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 408,
-      "company": "SaaS Labs",
-      "role": "Staff Backend Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 409,
-      "company": "Kotak811",
-      "role": "Principal Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 410,
-      "company": "Arcana",
-      "role": "Staff Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Instahyre",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 411,
-      "company": "Rupeek",
-      "role": "Tech Lead - Backend",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "LinkedIn",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 412,
-      "company": "Snabbit",
-      "role": "Senior Principal Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "LinkedIn",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 413,
-      "company": "slice",
-      "role": "Staff Engineer (Backend)",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "LinkedIn",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 414,
-      "company": "Cimpress India",
-      "role": "Lead Software Engineer-Remote",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "LinkedIn",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 415,
-      "company": "BJAK",
-      "role": "Lead Engineer - AI Payments App",
-      "location": "Singapore",
-      "country": "Singapore",
-      "source": "Ashby",
-      "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 416,
-      "company": "Renesas",
-      "role": "Sr Software Engineer – Backend",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "SmartRecruiters",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 417,
-      "company": "Smartsheet",
-      "role": "AI ML Ops- Senior Engineer I",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Greenhouse",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 418,
-      "company": "Thoughtworks",
-      "role": "Developer Lead-Java",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Ashby",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 419,
-      "company": "Tekion",
-      "role": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Ashby",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
-    },
-    {
-      "n": 420,
-      "company": "Lawhive",
-      "role": "Senior Platform Engineer",
-      "location": "London",
-      "country": "United Kingdom",
-      "source": "Ashby",
-      "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
     }
   ],
   "upcoming": [
@@ -5179,19 +4807,10 @@
   "resolved_actions": [],
   "sources": {
     "digest": "Job_Search_Digest_2026-12-14.md",
-    "tracker_rows_added_after_digest": 31,
-    "tracker_status_changes": [
-      "Rejected: Eltropy Senior Backend Engineer",
-      "Interview scheduled: Toast Senior Software Engineer - Backend",
-      "Rejected: Circle Senior SWE, Payments, Bengaluru",
-      "Rejected: Checkout.com Staff Software Engineer - Payment Processing",
-      "Rejected: Preply Senior Full-stack Engineer",
-      "Rejected: CloudBees Senior SWE Developer Tools & AI",
-      "Rejected: Preply Senior Back-End Engineer",
-      "Rejected: IFS Authentication & Identity Engineer / Principal"
-    ]
+    "tracker_rows_added_after_digest": 0,
+    "tracker_status_changes": []
   },
-  "generated_at": "2026-12-14T08:15+07:00",
-  "generated_ict": "Mon 14 Dec 2026, 8:15 AM ICT",
-  "hash": "5183b54fa8dc3092"
+  "generated_at": "2026-12-14T08:16+07:00",
+  "generated_ict": "Mon 14 Dec 2026, 8:16 AM ICT",
+  "hash": "7853e5bbb4b0de0b"
 }
