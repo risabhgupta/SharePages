@@ -324,7 +324,7 @@
       "source": "Greenhouse",
       "applied": "2026-11-20",
       "status": "interview",
-      "status_label": "Interview booked: 8 Dec 19:00 ICT",
+      "status_label": "Interview scheduled",
       "updated": "2026-12-06"
     },
     {
@@ -911,9 +911,9 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-11-21",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-11-21"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 77,
@@ -1667,9 +1667,9 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-11-30",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-11-30"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 140,
@@ -1919,9 +1919,9 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-11-30",
-      "status": "interview",
-      "status_label": "Interview booked: 3 Dec 20:30 ICT",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 161,
@@ -1992,7 +1992,7 @@
       "source": "Greenhouse",
       "applied": "2026-12-01",
       "status": "interview",
-      "status_label": "First chat booked: 7 Dec 12:30 ICT",
+      "status_label": "First chat held 7 Dec, outcome pending",
       "updated": "2026-12-02"
     },
     {
@@ -2099,9 +2099,9 @@
       "country": "United Kingdom",
       "source": "Company site",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 176,
@@ -2183,9 +2183,9 @@
       "country": "United Kingdom",
       "source": "Workday",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-11"
     },
     {
       "n": 183,
@@ -2219,9 +2219,9 @@
       "country": "Germany",
       "source": "Workday",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-12"
     },
     {
       "n": 186,
@@ -2279,9 +2279,9 @@
       "country": "India",
       "source": "Company site",
       "applied": "2026-12-03",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-03"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-12"
     },
     {
       "n": 191,
@@ -2411,9 +2411,9 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-04",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-04"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 202,
@@ -2447,9 +2447,9 @@
       "country": "India",
       "source": "Company site",
       "applied": "2026-12-04",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-04"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-10"
     },
     {
       "n": 205,
@@ -2459,9 +2459,9 @@
       "country": "United Kingdom",
       "source": "SmartRecruiters",
       "applied": "2026-12-04",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-04"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 206,
@@ -2471,9 +2471,9 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-04",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-04"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 207,
@@ -2651,9 +2651,9 @@
       "country": "Thailand",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 222,
@@ -2723,9 +2723,9 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 228,
@@ -2783,9 +2783,9 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 233,
@@ -2855,9 +2855,9 @@
       "country": "Singapore",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-12"
     },
     {
       "n": 239,
@@ -2867,9 +2867,9 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 240,
@@ -3035,9 +3035,9 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 254,
@@ -3047,9 +3047,9 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-11"
     },
     {
       "n": 255,
@@ -3119,9 +3119,9 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 261,
@@ -3215,9 +3215,9 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 269,
@@ -3227,9 +3227,9 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 270,
@@ -3251,9 +3251,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-11"
     },
     {
       "n": 272,
@@ -3335,9 +3335,9 @@
       "country": "United Kingdom",
       "source": "Workday",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-10"
     },
     {
       "n": 279,
@@ -3431,9 +3431,9 @@
       "country": "United Kingdom",
       "source": "Workday",
       "applied": "2026-12-05",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 287,
@@ -3551,9 +3551,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-11"
     },
     {
       "n": 297,
@@ -3563,9 +3563,9 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 298,
@@ -3611,9 +3611,9 @@
       "country": "Germany",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 302,
@@ -3695,9 +3695,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 309,
@@ -3803,9 +3803,9 @@
       "country": "Germany",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 318,
@@ -3911,9 +3911,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 327,
@@ -3935,9 +3935,9 @@
       "country": "Singapore",
       "source": "Workday",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 329,
@@ -4271,9 +4271,9 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 357,
@@ -4331,9 +4331,9 @@
       "country": "India",
       "source": "Lever",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-13"
     },
     {
       "n": 362,
@@ -4367,9 +4367,9 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
+      "status": "interview",
+      "status_label": "Interview booked: 18 Dec 13:30 ICT",
+      "updated": "2026-12-09"
     },
     {
       "n": 365,
@@ -4511,9 +4511,9 @@
       "country": "Not stated",
       "source": "Pinpoint",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 377,
@@ -4523,9 +4523,9 @@
       "country": "India",
       "source": "Pinpoint",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-08"
     },
     {
       "n": 378,
@@ -4547,9 +4547,9 @@
       "country": "Thailand",
       "source": "LinkedIn",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 380,
@@ -4595,9 +4595,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-10"
     },
     {
       "n": 384,
@@ -4631,9 +4631,9 @@
       "country": "United Kingdom",
       "source": "Workable",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 387,
@@ -4643,9 +4643,9 @@
       "country": "United Kingdom",
       "source": "Workable",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-09"
     },
     {
       "n": 388,
@@ -4670,48 +4670,381 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-06"
+    },
+    {
+      "n": 390,
+      "company": "Snapmint",
+      "role": "Staff Engineer - Backend",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 391,
+      "company": "Freehand",
+      "role": "Staff Software Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 392,
+      "company": "NetSpring",
+      "role": "Staff Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 393,
+      "company": "Arcana",
+      "role": "Staff Backend Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 394,
+      "company": "Meraki Labs",
+      "role": "Staff Backend Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 395,
+      "company": "Myntra",
+      "role": "Tech Lead",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 396,
+      "company": "Oleria",
+      "role": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 397,
+      "company": "Postman",
+      "role": "Senior Software Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 398,
+      "company": "Fam",
+      "role": "Backend Architect",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 399,
+      "company": "Apollo.io",
+      "role": "Staff Software Engineer - L7",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 400,
+      "company": "(unnamed)",
+      "role": "Technical Lead - Distributed Systems",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 401,
+      "company": "Hewlett Packard Enterprise",
+      "role": "Senior Cloud Developer - ITOM",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 402,
+      "company": "MobiKwik",
+      "role": "Technical Lead - Backend",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 403,
+      "company": "Uber",
+      "role": "SSE (L5) - BE",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 404,
+      "company": "Uber",
+      "role": "Staff Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 405,
+      "company": "Meraki Labs",
+      "role": "Sr. Backend Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 406,
+      "company": "Roku",
+      "role": "Senior Backend Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 407,
+      "company": "Aspora",
+      "role": "Senior Backend Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 408,
+      "company": "SaaS Labs",
+      "role": "Staff Backend Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 409,
+      "company": "Kotak811",
+      "role": "Principal Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 410,
+      "company": "Arcana",
+      "role": "Staff Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Instahyre",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 411,
+      "company": "Rupeek",
+      "role": "Tech Lead - Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 412,
+      "company": "Snabbit",
+      "role": "Senior Principal Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 413,
+      "company": "slice",
+      "role": "Staff Engineer (Backend)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 414,
+      "company": "Cimpress India",
+      "role": "Lead Software Engineer-Remote",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 415,
+      "company": "BJAK",
+      "role": "Lead Engineer - AI Payments App",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-06",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 416,
+      "company": "Renesas",
+      "role": "Sr Software Engineer – Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 417,
+      "company": "Smartsheet",
+      "role": "AI ML Ops- Senior Engineer I",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 418,
+      "company": "Thoughtworks",
+      "role": "Developer Lead-Java",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 419,
+      "company": "Tekion",
+      "role": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
+    },
+    {
+      "n": 420,
+      "company": "Lawhive",
+      "role": "Senior Platform Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-06",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-06"
     }
   ],
   "upcoming": [
-    {
-      "id": "auto-voy-do-health-2026-12-03",
-      "company": "Voy (Do Health)",
-      "title": "Voy (Do Health) interview (Staff Backend Engineer - Do Health)",
-      "type": "interview",
-      "start": "2026-12-03T20:30:00+07:00",
-      "end": "2026-12-03T21:00:00+07:00",
-      "note": "From tracker status",
-      "auto": true
-    },
-    {
-      "id": "auto-adyen-2026-12-07",
-      "company": "Adyen",
-      "title": "Adyen interview (Senior Software Engineer (Java), Authentication & Tokenizati)",
-      "type": "interview",
-      "start": "2026-12-07T12:30:00+07:00",
-      "end": "2026-12-07T13:00:00+07:00",
-      "note": "From tracker status",
-      "auto": true
-    },
-    {
-      "id": "toast-screen",
-      "company": "Toast",
-      "title": "Toast recruiter screen, Senior Software Engineer (Backend)",
-      "type": "interview",
-      "start": "2026-12-08T19:00:00+07:00",
-      "end": "2026-12-08T19:30:00+07:00",
-      "note": "Booked via GoodTime"
-    },
-    {
-      "id": "google-oa",
-      "company": "Google",
-      "title": "Google online assessment (due)",
-      "type": "assessment",
-      "start": "2026-12-11T22:12:00+07:00",
-      "end": "2026-12-11T22:12:00+07:00",
-      "deadline": true,
-      "note": "Deadline, untimed, about 30 minutes; not started"
-    },
     {
       "id": "veeam-coderpad",
       "company": "Veeam",
@@ -4731,15 +5064,31 @@
       "start": "2026-12-15T22:00:00+07:00",
       "end": "2026-12-15T22:30:00+07:00",
       "note": "Accepted"
+    },
+    {
+      "id": "auto-bjak-2026-12-18",
+      "company": "BJAK",
+      "title": "BJAK interview (Lead Engineer - AI Payments App (Singapore))",
+      "type": "interview",
+      "start": "2026-12-18T13:30:00+07:00",
+      "end": "2026-12-18T14:00:00+07:00",
+      "note": "From tracker status",
+      "auto": true
     }
   ],
   "actions": [
     {
+      "id": "bjak-reschedule",
+      "priority": "high",
+      "title": "BJAK Lead Engineer - AI Payments App: recruiter asks to move your interview to today, Mon 14 Dec, 1:30 PM ICT",
+      "detail": "Your booked slot is Fri 18 Dec, 1:30 PM ICT. BJAK asked on 10 Dec (Google Meet, 2:30 PM Malaysia time today). Your reply is needed; none sent. Also accept the calendar invite at least 2 days before the interview.",
+      "due": "2026-12-14T13:30:00+07:00"
+    },
+    {
       "id": "google-oa",
       "priority": "high",
-      "title": "Google online assessment: start before Fri 11 Dec, 10:12 PM ICT",
-      "detail": "Untimed, about 30 minutes. Start it from the Google candidate portal yourself.",
-      "due": "2026-12-11T22:12:00+07:00"
+      "title": "Google online assessment: the Fri 11 Dec, 10:12 PM ICT deadline has passed",
+      "detail": "No completion or expiry mail found. Check the Google candidate portal for the status."
     },
     {
       "id": "strategy-oa",
@@ -4809,8 +5158,8 @@
     {
       "id": "veeam-coderpad",
       "priority": "high",
-      "title": "Veeam technical assessment (CoderPad): available until about Mon 14 Dec, 1:39 PM ICT",
-      "detail": "New invite 7 Dec, 1:38 PM ICT. About 40 minutes (6 multiple-choice questions and 2 coding tasks). Available 7 days from receipt. Start it yourself.",
+      "title": "Veeam technical assessment (CoderPad): due today, Mon 14 Dec, about 1:39 PM ICT",
+      "detail": "About 40 minutes (6 multiple-choice questions and 2 coding tasks). CoderPad reminder 10 Dec. Start it yourself.",
       "due": "2026-12-14T13:39:00+07:00"
     },
     {
@@ -4818,13 +5167,22 @@
       "priority": "high",
       "title": "Standard Chartered Global Skills Assessment, Senior Developer: no deadline given",
       "detail": "New invite 7 Dec, 3:42 PM ICT. Untimed, 15-20 minutes; complete as soon as possible. Start it yourself."
+    },
+    {
+      "id": "publicis",
+      "priority": "low",
+      "title": "Publicis Sapient Manager role (Bangalore): recruiter asks for CV and a details list",
+      "detail": "Mail of 9 Dec. No reply sent.",
+      "since": "2026-12-09"
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-08.md",
-    "tracker_rows_added_after_digest": 0,
+    "digest": "Job_Search_Digest_2026-12-14.md",
+    "tracker_rows_added_after_digest": 31,
     "tracker_status_changes": [
+      "Rejected: Eltropy Senior Backend Engineer",
+      "Interview scheduled: Toast Senior Software Engineer - Backend",
       "Rejected: Circle Senior SWE, Payments, Bengaluru",
       "Rejected: Checkout.com Staff Software Engineer - Payment Processing",
       "Rejected: Preply Senior Full-stack Engineer",
@@ -4833,7 +5191,7 @@
       "Rejected: IFS Authentication & Identity Engineer / Principal"
     ]
   },
-  "generated_at": "2026-12-08T08:32+07:00",
-  "generated_ict": "Tue 8 Dec 2026, 8:32 AM ICT",
-  "hash": "1646151db6c1b17b"
+  "generated_at": "2026-12-14T08:15+07:00",
+  "generated_ict": "Mon 14 Dec 2026, 8:15 AM ICT",
+  "hash": "5183b54fa8dc3092"
 }
