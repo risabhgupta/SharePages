@@ -2669,7 +2669,7 @@
       "applied": "2026-12-07",
       "status": "assessment",
       "status_label": "Assessment due",
-      "updated": "2026-12-14"
+      "updated": "2026-12-16"
     },
     {
       "n": 223,
@@ -6573,12 +6573,12 @@
       "auto": true
     },
     {
-      "id": "auto-oa-wise-2026-12-14",
+      "id": "auto-oa-wise-2026-12-16",
       "company": "Wise",
       "title": "Wise assessment due",
       "type": "assessment",
-      "start": "2026-12-14T23:59:00+07:00",
-      "end": "2026-12-14T23:59:00+07:00",
+      "start": "2026-12-16T23:59:00+07:00",
+      "end": "2026-12-16T23:59:00+07:00",
       "deadline": true,
       "note": "From tracker status",
       "auto": true
@@ -6586,7 +6586,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T19:48+07:00",
-  "generated_label": "Mon 14 Dec 2026, 7:48 PM UTC+7",
-  "hash": "cf5bb8033ea52566"
+  "generated_at": "2026-12-14T20:12+07:00",
+  "generated_label": "Mon 14 Dec 2026, 8:12 PM UTC+7",
+  "hash": "11958abc4525765e"
 }
