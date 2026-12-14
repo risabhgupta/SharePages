@@ -6405,14 +6405,14 @@
     },
     {
       "n": 534,
-      "company": "Albertsons Companies India",
-      "role": "Senior Engineer Software - Java and React [T500-31526]",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "LinkedIn",
+      "company": "Supabase",
+      "role": "Software Engineer - Spark (APAC)",
+      "location": "",
+      "country": "Not stated",
+      "source": "Ashby",
       "applied": "2026-12-14",
       "status": "submitted",
-      "status_label": "Submitted",
+      "status_label": "Held",
       "updated": "2026-12-14"
     }
   ],
@@ -6442,7 +6442,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T15:44+07:00",
-  "generated_label": "Mon 14 Dec 2026, 3:44 PM UTC+7",
-  "hash": "29e8e57d66d4ed98"
+  "generated_at": "2026-12-14T16:19+07:00",
+  "generated_label": "Mon 14 Dec 2026, 4:19 PM UTC+7",
+  "hash": "e7b696ca075f7e2c"
 }
