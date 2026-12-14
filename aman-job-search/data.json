@@ -6279,8 +6279,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -6291,8 +6291,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -6303,8 +6303,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -6339,8 +6339,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -6353,6 +6353,54 @@
       "applied": "2026-12-14",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 530,
+      "company": "Hevo Data",
+      "role": "SDE III",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 531,
+      "company": "Millennium",
+      "role": "AI Engineer 1",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 532,
+      "company": "HighLevel",
+      "role": "Sr. SDE - Platform",
+      "location": "India",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-14"
+    },
+    {
+      "n": 533,
+      "company": "HighLevel",
+      "role": "Staff Engineer - Backend",
+      "location": "India",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-14",
+      "status": "submitted",
+      "status_label": "Held",
       "updated": "2026-12-14"
     }
   ],
@@ -6382,7 +6430,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-14T14:50+07:00",
-  "generated_label": "Mon 14 Dec 2026, 2:50 PM UTC+7",
-  "hash": "7ce99a2e89c7e972"
+  "generated_at": "2026-12-14T15:21+07:00",
+  "generated_label": "Mon 14 Dec 2026, 3:21 PM UTC+7",
+  "hash": "5b43a55e8851e996"
 }
