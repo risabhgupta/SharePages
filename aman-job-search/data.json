@@ -6666,6 +6666,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 556,
+      "company": "Sytac",
+      "role": "Back End Developer",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -6694,7 +6706,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T00:32+07:00",
-  "generated_label": "Tue 15 Dec 2026, 12:32 AM UTC+7",
-  "hash": "a900df403513f9b3"
+  "generated_at": "2026-12-15T02:46+07:00",
+  "generated_label": "Tue 15 Dec 2026, 2:46 AM UTC+7",
+  "hash": "035c4f776e7a57e9"
 }
