@@ -6678,6 +6678,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 557,
+      "company": "Shopee",
+      "role": "Expert Backend Engineer, Business Security - Platform",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 558,
+      "company": "AvePoint",
+      "role": "Java Developer",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -6706,7 +6730,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T02:46+07:00",
-  "generated_label": "Tue 15 Dec 2026, 2:46 AM UTC+7",
-  "hash": "035c4f776e7a57e9"
+  "generated_at": "2026-12-15T03:44+07:00",
+  "generated_label": "Tue 15 Dec 2026, 3:44 AM UTC+7",
+  "hash": "ac7f76ed1c0f1556"
 }
