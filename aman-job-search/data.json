@@ -6894,6 +6894,66 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 575,
+      "company": "Cogna",
+      "role": "Platform Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 576,
+      "company": "Zscaler",
+      "role": "Sr. Staff Software Development Engineer - Go + Microservices",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 577,
+      "company": "Sierra",
+      "role": "Software Engineer, Agent",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 578,
+      "company": "BLP",
+      "role": "Software Engineer (Backend)",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 579,
+      "company": "Suitsupply",
+      "role": "Staff / Lead Engineer",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -6922,7 +6982,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T09:57+07:00",
-  "generated_label": "Tue 15 Dec 2026, 9:57 AM UTC+7",
-  "hash": "95d8331057a591b5"
+  "generated_at": "2026-12-15T10:19+07:00",
+  "generated_label": "Tue 15 Dec 2026, 10:19 AM UTC+7",
+  "hash": "9f73bb67be647def"
 }
