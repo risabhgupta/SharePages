@@ -7626,6 +7626,42 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 636,
+      "company": "Deutsche Börse Group",
+      "role": "Senior Associate – Lead Software Engineer [T500-31545]",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 637,
+      "company": "Thermo Fisher Scientific",
+      "role": "Engineer III, Artificial Intelligence",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "career site direct",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 638,
+      "company": "ByteDance",
+      "role": "Senior Backend Engineer - Payment",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -7663,7 +7699,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T01:14+07:00",
-  "generated_label": "Wed 16 Dec 2026, 1:14 AM UTC+7",
-  "hash": "0a0421d968c153c2"
+  "generated_at": "2026-12-16T02:47+07:00",
+  "generated_label": "Wed 16 Dec 2026, 2:47 AM UTC+7",
+  "hash": "cef59f884a40d53b"
 }
