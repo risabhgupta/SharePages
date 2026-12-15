@@ -7443,8 +7443,8 @@
       "country": "Portugal",
       "source": "Ashby",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7455,8 +7455,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7493,6 +7493,54 @@
       "applied": "2026-12-15",
       "status": "submitted",
       "status_label": "Need account",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 625,
+      "company": "Postman",
+      "role": "Senior Engineer, API Access and Sharing Platform",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 626,
+      "company": "Oracle NetSuite",
+      "role": "Senior Software Engineer (Java)",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 627,
+      "company": "Precisely",
+      "role": "Senior Software Engineer II",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 628,
+      "company": "PayPal",
+      "role": "Senior Software Engineer, AI Platform",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
       "updated": "2026-12-15"
     }
   ],
@@ -7531,7 +7579,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T22:53+07:00",
-  "generated_label": "Tue 15 Dec 2026, 10:53 PM UTC+7",
-  "hash": "109cd31aefe9f476"
+  "generated_at": "2026-12-15T23:23+07:00",
+  "generated_label": "Tue 15 Dec 2026, 11:23 PM UTC+7",
+  "hash": "0670c3af4ba973de"
 }
