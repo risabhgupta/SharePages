@@ -6807,8 +6807,44 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-15",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 568,
+      "company": "Tamasha.live (Gamepe Technologies)",
+      "role": "Senior/Staff AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 569,
+      "company": "Boltz",
+      "role": "Staff Software Engineer, Product",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 570,
+      "company": "Vyntelligence",
+      "role": "Senior Backend Engineer (Integrations)",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
       "updated": "2026-12-15"
     }
   ],
@@ -6838,7 +6874,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T07:13+07:00",
-  "generated_label": "Tue 15 Dec 2026, 7:13 AM UTC+7",
-  "hash": "53fe86f82250f6f2"
+  "generated_at": "2026-12-15T07:44+07:00",
+  "generated_label": "Tue 15 Dec 2026, 7:44 AM UTC+7",
+  "hash": "760d93e925866005"
 }
