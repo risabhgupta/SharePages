@@ -147,8 +147,8 @@
       "country": "India",
       "source": "ATS discovery 2026-12-06",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-06"
     },
     {
@@ -7026,6 +7026,18 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 586,
+      "company": "AutoScout24",
+      "role": "Senior Software Engineer (m/f/d), Autonex Tech Effectiveness (Python, AI agents)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -7054,7 +7066,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T13:17+07:00",
-  "generated_label": "Tue 15 Dec 2026, 1:17 PM UTC+7",
-  "hash": "87b3dfb0a51fb363"
+  "generated_at": "2026-12-15T15:20+07:00",
+  "generated_label": "Tue 15 Dec 2026, 3:20 PM UTC+7",
+  "hash": "55d924c0294a8558"
 }
