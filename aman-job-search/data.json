@@ -328,7 +328,7 @@
       "source": "Greenhouse",
       "applied": "2026-12-06",
       "status": "interview",
-      "status_label": "Interview invite",
+      "status_label": "Interview scheduled",
       "updated": "2026-12-06"
     },
     {
@@ -7062,11 +7062,20 @@
       "deadline": true,
       "note": "From tracker status",
       "auto": true
+    },
+    {
+      "id": "veeam-ta-2026-12-21",
+      "company": "Veeam",
+      "title": "Veeam TA screening (Senior Software Engineer)",
+      "type": "interview",
+      "start": "2026-12-21T17:00:00+07:00",
+      "end": "2026-12-21T17:15:00+07:00",
+      "note": "Microsoft Teams, 3:30-3:45 PM IST; interviewer Joel Sorna"
     }
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T15:20+07:00",
-  "generated_label": "Tue 15 Dec 2026, 3:20 PM UTC+7",
-  "hash": "55d924c0294a8558"
+  "generated_at": "2026-12-15T17:41+07:00",
+  "generated_label": "Tue 15 Dec 2026, 5:41 PM UTC+7",
+  "hash": "ca0bc0e329edb992"
 }
