@@ -5379,8 +5379,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-14",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-14"
     },
     {
@@ -6903,8 +6903,8 @@
       "country": "United Kingdom",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -6915,8 +6915,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -6954,6 +6954,42 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 580,
+      "company": "Monzo",
+      "role": "Backend Engineer III",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "career site direct",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 581,
+      "company": "SumUp",
+      "role": "Backend Engineer - Cards",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "career site direct",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 582,
+      "company": "Cohere Health",
+      "role": "Staff Platform Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -6982,7 +7018,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T10:19+07:00",
-  "generated_label": "Tue 15 Dec 2026, 10:19 AM UTC+7",
-  "hash": "9f73bb67be647def"
+  "generated_at": "2026-12-15T10:49+07:00",
+  "generated_label": "Tue 15 Dec 2026, 10:49 AM UTC+7",
+  "hash": "26be7e56421cceca"
 }
