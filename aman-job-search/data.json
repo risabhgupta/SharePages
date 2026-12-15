@@ -7647,8 +7647,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7698,6 +7698,66 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 642,
+      "company": "Autodesk",
+      "role": "Senior Software Engineer (Python/Node.JS , AWS) [26WD102170]",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 643,
+      "company": "American Express Global Business Travel",
+      "role": "Sr Engineer(JAVA & AWS)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 644,
+      "company": "Mizuho",
+      "role": "Lead-Developer Experience Team",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 645,
+      "company": "Synechron",
+      "role": "Lead Java Developer",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 646,
+      "company": "Birlasoft",
+      "role": "Development Specialist",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -7735,7 +7795,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T03:18+07:00",
-  "generated_label": "Wed 16 Dec 2026, 3:18 AM UTC+7",
-  "hash": "c545f11a35b789c0"
+  "generated_at": "2026-12-16T03:44+07:00",
+  "generated_label": "Wed 16 Dec 2026, 3:44 AM UTC+7",
+  "hash": "b0a674cfca98ebfb"
 }
