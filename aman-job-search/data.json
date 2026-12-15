@@ -7542,6 +7542,42 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 629,
+      "company": "Razorpay",
+      "role": "Lead Software Development Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 630,
+      "company": "NationsBenefits India",
+      "role": "Senior Java Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 631,
+      "company": "The Hartford India",
+      "role": "Staff Software Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -7579,7 +7615,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T23:23+07:00",
-  "generated_label": "Tue 15 Dec 2026, 11:23 PM UTC+7",
-  "hash": "0670c3af4ba973de"
+  "generated_at": "2026-12-15T23:47+07:00",
+  "generated_label": "Tue 15 Dec 2026, 11:47 PM UTC+7",
+  "hash": "a7283167ca95ff4e"
 }
