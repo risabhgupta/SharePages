@@ -7779,8 +7779,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7802,6 +7802,42 @@
       "location": "Bengaluru",
       "country": "India",
       "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 651,
+      "company": "OneTrust",
+      "role": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Duplicate",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 652,
+      "company": "Anthropic",
+      "role": "Applied AI Architect, Beneficial Deployment",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 653,
+      "company": "Blackstone",
+      "role": "Senior Software Engineer (VP, BXTi Liquidity Credit)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Need account",
@@ -7843,7 +7879,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T04:44+07:00",
-  "generated_label": "Wed 16 Dec 2026, 4:44 AM UTC+7",
-  "hash": "0e84c1ed7a5129e5"
+  "generated_at": "2026-12-16T05:18+07:00",
+  "generated_label": "Wed 16 Dec 2026, 5:18 AM UTC+7",
+  "hash": "ab447fa316db65e5"
 }
