@@ -7278,6 +7278,114 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 607,
+      "company": "Cloudflare",
+      "role": "Senior Software Engineer (Threat Intelligence), Cloudforce One",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 608,
+      "company": "Toast",
+      "role": "Senior Software Engineer-Timekeeping",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 609,
+      "company": "eBay",
+      "role": "Sr.Software Engineer Streaming",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 610,
+      "company": "QuantumBlack (McKinsey)",
+      "role": "Senior Software Engineer - QuantumBlack, AI by McKinsey",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 611,
+      "company": "Clearwater Analytics",
+      "role": "Senior Software Development Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 612,
+      "company": "Celonis",
+      "role": "Senior Software Engineer - AI Agent Platform",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 613,
+      "company": "Diligent",
+      "role": "Senior Software Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 614,
+      "company": "Box",
+      "role": "Senior Software Engineer, Admin Experiences",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 615,
+      "company": "Fever",
+      "role": "Senior Software Engineer - Java",
+      "location": "Barcelona",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-15",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-15"
     }
   ],
   "upcoming": [
@@ -7315,7 +7423,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T20:52+07:00",
-  "generated_label": "Tue 15 Dec 2026, 8:52 PM UTC+7",
-  "hash": "8ade7516aae92a7c"
+  "generated_at": "2026-12-15T21:52+07:00",
+  "generated_label": "Tue 15 Dec 2026, 9:52 PM UTC+7",
+  "hash": "05ac8053d34c4205"
 }
