@@ -5499,8 +5499,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-14",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-14"
     },
     {
@@ -6999,6 +6999,18 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-15",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-15"
+    },
+    {
+      "n": 584,
+      "company": "LogicMonitor",
+      "role": "Software Engineer - Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-15",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-15"
@@ -7030,7 +7042,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-15T12:11+07:00",
-  "generated_label": "Tue 15 Dec 2026, 12:11 PM UTC+7",
-  "hash": "e500bd0fef4b9b8a"
+  "generated_at": "2026-12-15T12:49+07:00",
+  "generated_label": "Tue 15 Dec 2026, 12:49 PM UTC+7",
+  "hash": "ef8a0b789347ff2d"
 }
