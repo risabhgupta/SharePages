@@ -2679,9 +2679,9 @@
       "country": "India",
       "source": "CAREER PILOT BATCH 2 priority",
       "applied": "2026-12-07",
-      "status": "assessment",
-      "status_label": "Assessment due",
-      "updated": "2026-12-16"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-07"
     },
     {
       "n": 224,
@@ -8622,6 +8622,66 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 719,
+      "company": "Datadog",
+      "role": "Senior Software Engineer - Distributed Systems",
+      "location": "Paris",
+      "country": "France",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 720,
+      "company": "Pigment",
+      "role": "Senior Fullstack Software Engineer",
+      "location": "Paris",
+      "country": "France",
+      "source": "Lever",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 721,
+      "company": "Syngenta",
+      "role": "Sr AI Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 722,
+      "company": "Circle",
+      "role": "Senior Software Engineer, Payments",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 723,
+      "company": "Okta",
+      "role": "Staff Software Engineer - Infra & Database",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8632,17 +8692,6 @@
       "type": "assessment",
       "start": "2026-12-14T23:59:00+07:00",
       "end": "2026-12-14T23:59:00+07:00",
-      "deadline": true,
-      "note": "From tracker status",
-      "auto": true
-    },
-    {
-      "id": "auto-oa-wise-2026-12-16",
-      "company": "Wise",
-      "title": "Wise assessment due",
-      "type": "assessment",
-      "start": "2026-12-16T23:59:00+07:00",
-      "end": "2026-12-16T23:59:00+07:00",
       "deadline": true,
       "note": "From tracker status",
       "auto": true
@@ -8670,7 +8719,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T19:53+07:00",
-  "generated_label": "Wed 16 Dec 2026, 7:53 PM UTC+7",
-  "hash": "2a1116057a5f0fae"
+  "generated_at": "2026-12-16T20:21+07:00",
+  "generated_label": "Wed 16 Dec 2026, 8:21 PM UTC+7",
+  "hash": "4f92575a58fdfc5f"
 }
