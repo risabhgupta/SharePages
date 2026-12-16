@@ -8163,8 +8163,8 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8175,8 +8175,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8187,8 +8187,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8199,8 +8199,92 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 684,
+      "company": "Esko (Veralto)",
+      "role": "Senior AI Platform Engineer Specialist - Security",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 685,
+      "company": "Inovalon",
+      "role": "Senior Software Development Engineer L4",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 686,
+      "company": "Airwallex",
+      "role": "Senior Software Engineer, Lending Platform",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 687,
+      "company": "Airwallex",
+      "role": "Staff Software Engineer, Lending Platform",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 688,
+      "company": "Amadeus",
+      "role": "Software Development Engineer 3",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 689,
+      "company": "Aptiv",
+      "role": "Senior Engineer - Software",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 690,
+      "company": "Pall (Danaher)",
+      "role": "Senior Software Engineer - AI & Agent Platform",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
       "updated": "2026-12-16"
     }
   ],
@@ -8239,7 +8323,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T11:53+07:00",
-  "generated_label": "Wed 16 Dec 2026, 11:53 AM UTC+7",
-  "hash": "b3e54719ee26b200"
+  "generated_at": "2026-12-16T12:21+07:00",
+  "generated_label": "Wed 16 Dec 2026, 12:21 PM UTC+7",
+  "hash": "52c78341d0db7087"
 }
