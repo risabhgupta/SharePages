@@ -8526,6 +8526,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 711,
+      "company": "Backbase",
+      "role": "Senior AI Applied Software Engineer (BE)",
+      "location": "",
+      "country": "Not stated",
+      "source": "unknown  not logged by a round",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 712,
+      "company": "PayPal",
+      "role": "Sr Software Engineer (Backend, recruiter outreach)",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Recruiter reach-out  email",
+      "applied": "2026-12-16",
+      "status": "assessment",
+      "status_label": "Assessment",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8574,7 +8598,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T18:09+07:00",
-  "generated_label": "Wed 16 Dec 2026, 6:09 PM UTC+7",
-  "hash": "b7e011ab48c6b360"
+  "generated_at": "2026-12-16T18:51+07:00",
+  "generated_label": "Wed 16 Dec 2026, 6:51 PM UTC+7",
+  "hash": "ee733fed4eaf6413"
 }
