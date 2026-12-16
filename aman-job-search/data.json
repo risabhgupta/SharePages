@@ -4743,8 +4743,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-09",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "closed",
+      "status_label": "Closed",
       "updated": "2026-12-09"
     },
     {
@@ -4888,7 +4888,7 @@
       "source": "LinkedIn",
       "applied": "2026-12-13",
       "status": "submitted",
-      "status_label": "Held",
+      "status_label": "Submitted",
       "updated": "2026-12-13"
     },
     {
@@ -4924,7 +4924,7 @@
       "source": "LinkedIn",
       "applied": "2026-12-13",
       "status": "submitted",
-      "status_label": "Held",
+      "status_label": "Uncertain - retry check next round",
       "updated": "2026-12-13"
     },
     {
@@ -5199,8 +5199,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -5211,20 +5211,20 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
       "n": 435,
       "company": "HighLevel",
       "role": "Staff Backend Engineer, Trust & Control",
-      "location": "",
-      "country": "Not stated",
+      "location": "India",
+      "country": "India",
       "source": "Lever",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -6399,8 +6399,8 @@
       "country": "India",
       "source": "Lever",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -6423,8 +6423,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -7576,7 +7576,7 @@
       "source": "LinkedIn",
       "applied": "2026-12-15",
       "status": "submitted",
-      "status_label": "Held",
+      "status_label": "Submitted",
       "updated": "2026-12-15"
     },
     {
@@ -7647,8 +7647,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7683,8 +7683,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7998,6 +7998,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 667,
+      "company": "Free",
+      "role": "Senior Java Software Engineer - Payment",
+      "location": "Paris",
+      "country": "France",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8035,7 +8047,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T08:23+07:00",
-  "generated_label": "Wed 16 Dec 2026, 8:23 AM UTC+7",
-  "hash": "bc4133995d128824"
+  "generated_at": "2026-12-16T08:27+07:00",
+  "generated_label": "Wed 16 Dec 2026, 8:27 AM UTC+7",
+  "hash": "243b42f2a2b6f628"
 }
