@@ -8754,6 +8754,54 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 730,
+      "company": "BJAK",
+      "role": "Lead Engineer - AI Payments App",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 731,
+      "company": "Perk",
+      "role": "Senior Software Engineer - London",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 732,
+      "company": "Toast",
+      "role": "Senior Software Engineer - BE",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 733,
+      "company": "Skillz",
+      "role": "Senior Software Engineer, Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8791,7 +8839,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T21:21+07:00",
-  "generated_label": "Wed 16 Dec 2026, 9:21 PM UTC+7",
-  "hash": "f4a6197ef6464859"
+  "generated_at": "2026-12-16T21:27+07:00",
+  "generated_label": "Wed 16 Dec 2026, 9:27 PM UTC+7",
+  "hash": "3eb90ec14b488b78"
 }
