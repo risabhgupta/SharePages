@@ -1596,7 +1596,7 @@
       "source": "Company site",
       "applied": "2026-11-24",
       "status": "interview",
-      "status_label": "Interview booked: 15 Dec 22:00 ICT",
+      "status_label": "Interview held 15 Dec 22:00 ICT, outcome pending",
       "updated": "2026-12-02"
     },
     {
@@ -1620,8 +1620,8 @@
       "source": "Lever",
       "applied": "2026-11-30",
       "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-11-30"
+      "status_label": "On hold (position paused by employer)",
+      "updated": "2026-12-15"
     },
     {
       "n": 136,
@@ -2485,7 +2485,7 @@
       "applied": "2026-12-04",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-15"
+      "updated": "2026-12-14"
     },
     {
       "n": 208,
@@ -3575,9 +3575,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-16"
     },
     {
       "n": 299,
@@ -4674,22 +4674,13 @@
   ],
   "upcoming": [
     {
-      "id": "monzo-interview",
-      "company": "Monzo",
-      "title": "Monzo interview, Senior Backend Engineer (London)",
-      "type": "interview",
-      "start": "2026-12-15T22:00:00+07:00",
-      "end": "2026-12-15T22:30:00+07:00",
-      "note": "Accepted; role-confirmation question sent to Monzo 15 Dec, no reply yet"
-    },
-    {
       "id": "auto-bjak-2026-12-18",
       "company": "BJAK",
       "title": "BJAK interview (Lead Engineer - AI Payments App (Singapore))",
       "type": "interview",
       "start": "2026-12-18T13:30:00+07:00",
       "end": "2026-12-18T14:00:00+07:00",
-      "note": "From tracker status",
+      "note": "Calendar invite shows accepted",
       "auto": true
     },
     {
@@ -4707,10 +4698,9 @@
   "actions": [
     {
       "id": "monzo-tonight",
-      "priority": "high",
-      "title": "Monzo interview tonight, Tue 15 Dec, 10:00-10:30 PM ICT",
-      "detail": "Accepted. A role-confirmation question was sent to Monzo on 15 Dec, 3:16 AM ICT; no reply found yet.",
-      "due": "2026-12-15T22:00:00+07:00"
+      "priority": "medium",
+      "title": "Monzo interview (Tue 15 Dec, 10:00 PM ICT) has passed: outcome pending",
+      "detail": "No Monzo outcome mail and no reply to the 15 Dec role-confirmation question."
     },
     {
       "id": "perk-intro",
@@ -4721,9 +4711,9 @@
     },
     {
       "id": "bjak-accept",
-      "priority": "medium",
-      "title": "BJAK Lead Engineer - AI Payments App: accept the calendar invite for Fri 18 Dec, 1:30 PM ICT",
-      "detail": "BJAK asked for the invite to be accepted at least 2 days before (by Wed 16 Dec). Their 10 Dec request to move it to 14 Dec has passed; no further mail.",
+      "priority": "low",
+      "title": "BJAK Lead Engineer - AI Payments App: interview Fri 18 Dec, 1:30 PM ICT",
+      "detail": "Calendar invite shows accepted. No new BJAK mail.",
       "due": "2026-12-16T13:30:00+07:00"
     },
     {
@@ -4801,7 +4791,7 @@
       "id": "veeam-coderpad",
       "priority": "high",
       "title": "Veeam technical assessment (CoderPad): new link, available until about Mon 21 Dec, 4:36 PM ICT",
-      "detail": "About 40 minutes (6 multiple-choice questions and 2 coding tasks). New link sent 14 Dec, 4:36 PM ICT. Veeam also sent a rejection for Senior Software Engineer on 14 Dec, so the application status is unclear. Start it yourself.",
+      "detail": "About 40 minutes (6 multiple-choice questions and 2 coding tasks). New link sent 14 Dec, 4:36 PM ICT. Veeam also sent a rejection for Senior Software Engineer on 14 Dec and a candidate portal invite on 15 Dec, so the application status is unclear. Start it yourself.",
       "due": "2026-12-21T16:36:00+07:00"
     },
     {
@@ -4827,15 +4817,13 @@
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-15.md",
+    "digest": "Job_Search_Digest_2026-12-16.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Rejected: DISCO Senior SWE, Gurugram",
-      "unmatched: Riverty Senior Software Engineer",
-      "Rejected: ABOUT YOU Lead Backend Engineer, Personalization"
+      "Rejected: iwoca Staff Backend Engineer Ledger Platform, London"
     ]
   },
-  "generated_at": "2026-12-15T08:15+07:00",
-  "generated_ict": "Tue 15 Dec 2026, 8:15 AM ICT",
-  "hash": "96d93582d5fe0033"
+  "generated_at": "2026-12-16T08:18+07:00",
+  "generated_ict": "Wed 16 Dec 2026, 8:18 AM ICT",
+  "hash": "439d455f4c3c4533"
 }
