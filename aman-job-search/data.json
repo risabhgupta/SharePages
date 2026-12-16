@@ -8811,8 +8811,8 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8822,6 +8822,18 @@
       "location": "Stockholm",
       "country": "Sweden",
       "source": "Teamtailor",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 736,
+      "company": "ARQ",
+      "role": "Senior Software Engineer | Security Platform",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Submitted",
@@ -8863,7 +8875,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T21:44+07:00",
-  "generated_label": "Wed 16 Dec 2026, 9:44 PM UTC+7",
-  "hash": "522e3f97b4e1e004"
+  "generated_at": "2026-12-16T22:22+07:00",
+  "generated_label": "Wed 16 Dec 2026, 10:22 PM UTC+7",
+  "hash": "0e639e0b706734f7"
 }
