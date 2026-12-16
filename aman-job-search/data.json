@@ -6735,8 +6735,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "NEEDS ACCOUNT",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7180,7 +7180,7 @@
       "source": "Workday",
       "applied": "2026-12-15",
       "status": "submitted",
-      "status_label": "Need account",
+      "status_label": "Submitted",
       "updated": "2026-12-15"
     },
     {
@@ -7215,8 +7215,8 @@
       "country": "Ireland",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "NEEDS ACCOUNT",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -8322,6 +8322,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 694,
+      "company": "Gartner",
+      "role": "Lead Software Engineer- Java/Python + Agentic AI skill",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 695,
+      "company": "Walmart Global Tech",
+      "role": "SENIOR, SOFTWARE ENGINEER",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8359,7 +8383,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T14:15+07:00",
-  "generated_label": "Wed 16 Dec 2026, 2:15 PM UTC+7",
-  "hash": "6b6e983933c351e2"
+  "generated_at": "2026-12-16T14:43+07:00",
+  "generated_label": "Wed 16 Dec 2026, 2:43 PM UTC+7",
+  "hash": "6efc55b3273a1cf3"
 }
