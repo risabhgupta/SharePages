@@ -8919,8 +8919,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8931,8 +8931,8 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8943,8 +8943,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8955,9 +8955,45 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 747,
+      "company": "EarnIn",
+      "role": "Senior Machine Learning Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
       "status": "submitted",
       "status_label": "Submitted",
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 748,
+      "company": "TikTok",
+      "role": "Backend Software Engineer (Transactions) - TikTok Local Services",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 749,
+      "company": "Affirm",
+      "role": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -8995,7 +9031,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T23:50+07:00",
-  "generated_label": "Wed 16 Dec 2026, 11:50 PM UTC+7",
-  "hash": "843aac0ab1f42d51"
+  "generated_at": "2026-12-17T00:27+07:00",
+  "generated_label": "Thu 17 Dec 2026, 12:27 AM UTC+7",
+  "hash": "6fe5b55a16715f61"
 }
