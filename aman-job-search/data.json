@@ -9198,6 +9198,18 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-17"
+    },
+    {
+      "n": 767,
+      "company": "ConnectWise",
+      "role": "Senior Software Engineer II",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -9235,7 +9247,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T05:47+07:00",
-  "generated_label": "Thu 17 Dec 2026, 5:47 AM UTC+7",
-  "hash": "a64f625176d0dce6"
+  "generated_at": "2026-12-17T06:20+07:00",
+  "generated_label": "Thu 17 Dec 2026, 6:20 AM UTC+7",
+  "hash": "03f9bed605b26caa"
 }
