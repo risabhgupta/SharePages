@@ -5817,18 +5817,6 @@
     },
     {
       "n": 485,
-      "company": "Allstate",
-      "role": "Java Backend Engineering Lead",
-      "location": "",
-      "country": "Not stated",
-      "source": "Hirist",
-      "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Held",
-      "updated": "2026-12-14"
-    },
-    {
-      "n": 486,
       "company": "HackerRank",
       "role": "Senior DevRel Engineer",
       "location": "Bengaluru",
@@ -5840,31 +5828,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 487,
-      "company": "Callaway Digital Technologies",
-      "role": "AI/ML Tech Lead",
-      "location": "Hyderabad",
-      "country": "India",
-      "source": "Hirist",
-      "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Held",
-      "updated": "2026-12-14"
-    },
-    {
-      "n": 488,
-      "company": "NatWest",
-      "role": "Python Engineer - Data & Application Solutions",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Hirist",
-      "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Held",
-      "updated": "2026-12-14"
-    },
-    {
-      "n": 489,
+      "n": 486,
       "company": "CommerceIQ",
       "role": "Software Development Engineer - III",
       "location": "Bengaluru",
@@ -5876,7 +5840,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 490,
+      "n": 487,
       "company": "Level AI",
       "role": "Lead Software Engineer (Noida / Bengaluru)",
       "location": "India",
@@ -5888,7 +5852,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 491,
+      "n": 488,
       "company": "Spreetail",
       "role": "Software Engineer-II",
       "location": "India",
@@ -5900,7 +5864,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 492,
+      "n": 489,
       "company": "Jeeves",
       "role": "Senior Backend Engineer",
       "location": "India",
@@ -5912,7 +5876,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 493,
+      "n": 490,
       "company": "Yugabyte",
       "role": "Staff Engineer",
       "location": "India",
@@ -5924,7 +5888,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 494,
+      "n": 491,
       "company": "Deel",
       "role": "Senior Full Stack Engineer - APAC/EMEA",
       "location": "",
@@ -5936,7 +5900,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 495,
+      "n": 492,
       "company": "Nokia",
       "role": "SW Engineer",
       "location": "India",
@@ -5948,7 +5912,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 496,
+      "n": 493,
       "company": "CSI - Landmark Group",
       "role": "Senior Application Developer",
       "location": "Bengaluru",
@@ -5960,7 +5924,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 497,
+      "n": 494,
       "company": "IQGeo",
       "role": "Senior Full Stack Software Engineer",
       "location": "Bengaluru",
@@ -5972,7 +5936,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 498,
+      "n": 495,
       "company": "Avathon",
       "role": "Senior AI Engineer - Product Engineering",
       "location": "Bengaluru",
@@ -5984,7 +5948,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 499,
+      "n": 496,
       "company": "ATOSS Software SE",
       "role": "AI & Integration Engineer (MTS)",
       "location": "Bengaluru",
@@ -5996,7 +5960,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 500,
+      "n": 497,
       "company": "Eightfold AI",
       "role": "Lead AI Engineer",
       "location": "Bengaluru",
@@ -6008,7 +5972,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 501,
+      "n": 498,
       "company": "PocketFM",
       "role": "AI Engineer",
       "location": "Bengaluru",
@@ -6020,7 +5984,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 502,
+      "n": 499,
       "company": "Emergent",
       "role": "Backend Developer",
       "location": "Bengaluru",
@@ -6032,7 +5996,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 503,
+      "n": 500,
       "company": "SciFin",
       "role": "Senior Backend Engineer",
       "location": "Bengaluru",
@@ -6044,7 +6008,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 504,
+      "n": 501,
       "company": "WirelessCar",
       "role": "Experienced Backend Engineer",
       "location": "Bengaluru",
@@ -6056,7 +6020,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 505,
+      "n": 502,
       "company": "Glean",
       "role": "Software Engineer, Backend",
       "location": "Bengaluru",
@@ -6068,7 +6032,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 506,
+      "n": 503,
       "company": "Druva",
       "role": "Senior Staff Software Engineer, Engineering Escalations",
       "location": "Pune",
@@ -6080,7 +6044,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 507,
+      "n": 504,
       "company": "Adobe",
       "role": "Machine Learning Engineer 4",
       "location": "Bengaluru",
@@ -6092,7 +6056,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 508,
+      "n": 505,
       "company": "Meesho",
       "role": "AI Engineer",
       "location": "Bengaluru",
@@ -6104,7 +6068,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 509,
+      "n": 506,
       "company": "PhonePe",
       "role": "Software Engineer (Instahyre, agency Pylon)",
       "location": "Bengaluru",
@@ -6116,7 +6080,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 510,
+      "n": 507,
       "company": "GoodScore",
       "role": "Staff Backend Engineer",
       "location": "Bengaluru",
@@ -6128,7 +6092,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 511,
+      "n": 508,
       "company": "Nasiko",
       "role": "Principal AI Engineer",
       "location": "Bengaluru",
@@ -6140,7 +6104,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 512,
+      "n": 509,
       "company": "Orvera AI",
       "role": "Technical Lead",
       "location": "Pune",
@@ -6152,7 +6116,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 513,
+      "n": 510,
       "company": "Wonderful",
       "role": "Forward Deployed Engineer",
       "location": "Bengaluru",
@@ -6164,7 +6128,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 514,
+      "n": 511,
       "company": "Wonderful",
       "role": "Forward Deployed Software Engineer",
       "location": "Bengaluru",
@@ -6176,7 +6140,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 515,
+      "n": 512,
       "company": "Arcana",
       "role": "Sr. Software Engineer",
       "location": "Bengaluru",
@@ -6188,7 +6152,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 516,
+      "n": 513,
       "company": "Arcana",
       "role": "Senior Backend Developer",
       "location": "Bengaluru",
@@ -6200,7 +6164,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 517,
+      "n": 514,
       "company": "Further AI",
       "role": "Backend Engineer",
       "location": "India",
@@ -6212,7 +6176,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 518,
+      "n": 515,
       "company": "Amazon",
       "role": "Backend Developer (Instahyre, agency Zyoin)",
       "location": "Bengaluru",
@@ -6224,7 +6188,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 519,
+      "n": 516,
       "company": "Loop AI",
       "role": "SDE 3",
       "location": "Bengaluru",
@@ -6236,7 +6200,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 520,
+      "n": 517,
       "company": "MerQube",
       "role": "Senior Full Stack Engineer",
       "location": "Bengaluru",
@@ -6248,7 +6212,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 521,
+      "n": 518,
       "company": "PineGap.ai",
       "role": "Backend Engineer (9-13 yrs band)",
       "location": "Bengaluru",
@@ -6260,7 +6224,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 522,
+      "n": 519,
       "company": "OpenFX",
       "role": "Backend Developer",
       "location": "Bengaluru",
@@ -6272,7 +6236,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 523,
+      "n": 520,
       "company": "Kahuna Labs",
       "role": "AI Research Engineer",
       "location": "India",
@@ -6284,7 +6248,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 524,
+      "n": 521,
       "company": "AppsForBharat",
       "role": "Senior Software Development Engineer II - Backend Technologies",
       "location": "Bengaluru",
@@ -6296,7 +6260,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 525,
+      "n": 522,
       "company": "Piramal Enterprises",
       "role": "Software Development Engineer III - Backend",
       "location": "Bengaluru",
@@ -6308,7 +6272,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 526,
+      "n": 523,
       "company": "Apexon",
       "role": "Senior Java Developer - Privacy Platform",
       "location": "Bengaluru",
@@ -6320,19 +6284,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 527,
-      "company": "Blink Health",
-      "role": "Senior/Staff Software Engineer - AI & Product Engineering",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Hirist",
-      "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Held",
-      "updated": "2026-12-14"
-    },
-    {
-      "n": 528,
+      "n": 524,
       "company": "Publicis Sapient",
       "role": "Senior Associate - Java/Microservices",
       "location": "Bengaluru",
@@ -6344,7 +6296,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 529,
+      "n": 525,
       "company": "Nirvana Insurance",
       "role": "Senior Software Engineer - Platform team",
       "location": "Bengaluru",
@@ -6356,7 +6308,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 530,
+      "n": 526,
       "company": "Roku",
       "role": "Senior Software Engineer - Machine Learning",
       "location": "Bengaluru",
@@ -6368,7 +6320,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 531,
+      "n": 527,
       "company": "Hevo Data",
       "role": "SDE III",
       "location": "Bengaluru",
@@ -6380,7 +6332,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 532,
+      "n": 528,
       "company": "Millennium",
       "role": "AI Engineer 1",
       "location": "Bengaluru",
@@ -6392,7 +6344,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 533,
+      "n": 529,
       "company": "HighLevel",
       "role": "Sr. SDE - Platform",
       "location": "India",
@@ -6404,7 +6356,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 534,
+      "n": 530,
       "company": "HighLevel",
       "role": "Staff Engineer - Backend",
       "location": "India",
@@ -6416,7 +6368,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 535,
+      "n": 531,
       "company": "Albertsons Companies India",
       "role": "Senior Engineer Software - Java and React [T500-31526]",
       "location": "Bengaluru",
@@ -6428,7 +6380,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 536,
+      "n": 532,
       "company": "Supabase",
       "role": "Software Engineer - Spark (APAC)",
       "location": "",
@@ -6440,7 +6392,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 537,
+      "n": 533,
       "company": "ICE (ICE Data Services)",
       "role": "Senior Java Developer",
       "location": "Hyderabad",
@@ -6452,7 +6404,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 538,
+      "n": 534,
       "company": "MobiKwik",
       "role": "Technical Lead - Backend",
       "location": "Gurugram",
@@ -6464,7 +6416,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 539,
+      "n": 535,
       "company": "Zynga",
       "role": "Senior Software Engineer I",
       "location": "Bengaluru",
@@ -6476,7 +6428,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 540,
+      "n": 536,
       "company": "Toast",
       "role": "Senior Software Engineer, Care Automation",
       "location": "Bengaluru",
@@ -6488,7 +6440,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 541,
+      "n": 537,
       "company": "Uber",
       "role": "Sr Software Engineer - Security (SSE IAM, L5A)",
       "location": "Bengaluru",
@@ -6500,7 +6452,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 542,
+      "n": 538,
       "company": "FalconX",
       "role": "Senior Software Engineer - AI",
       "location": "Bengaluru",
@@ -6512,19 +6464,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 543,
-      "company": "SAP",
-      "role": "Senior Java Platform Engineering Specialist - SAP Integration Suite - Integration Cell",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "SmartRecruiters",
-      "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Held",
-      "updated": "2026-12-14"
-    },
-    {
-      "n": 544,
+      "n": 539,
       "company": "Continental (ContiTech)",
       "role": "Scala Developer - Data Platform",
       "location": "Bengaluru",
@@ -6536,7 +6476,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 545,
+      "n": 540,
       "company": "Scopely",
       "role": "Senior Software Engineer - Web Full Stack",
       "location": "Bengaluru",
@@ -6548,7 +6488,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 546,
+      "n": 541,
       "company": "Intel",
       "role": "AI-Enabled Tools Development & Automation Engineer",
       "location": "Bengaluru",
@@ -6560,7 +6500,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 547,
+      "n": 542,
       "company": "Baker Tilly (Moss Adams)",
       "role": "Senior AI Platform Engineer",
       "location": "Bengaluru",
@@ -6572,7 +6512,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 548,
+      "n": 543,
       "company": "Ambient.ai",
       "role": "Senior Software Engineer, Backend",
       "location": "Bengaluru",
@@ -6584,7 +6524,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 549,
+      "n": 544,
       "company": "DataFlow Group",
       "role": "Senior Software Development Engineer",
       "location": "Bengaluru",
@@ -6596,7 +6536,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 550,
+      "n": 545,
       "company": "Simplismart",
       "role": "Backend Engineer",
       "location": "Bengaluru",
@@ -6608,7 +6548,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 551,
+      "n": 546,
       "company": "Weave",
       "role": "Senior Backend Engineer - India (Golang + Distributed Systems)",
       "location": "India",
@@ -6620,7 +6560,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 552,
+      "n": 547,
       "company": "GE HealthCare",
       "role": "Senior AI Engineer",
       "location": "Bengaluru",
@@ -6632,7 +6572,7 @@
       "updated": "2026-12-14"
     },
     {
-      "n": 553,
+      "n": 548,
       "company": "Quince",
       "role": "Staff Engineer - Backend",
       "location": "Bengaluru",
@@ -6644,7 +6584,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 554,
+      "n": 549,
       "company": "Grid Dynamics",
       "role": "Generative AI Engineer",
       "location": "Bengaluru",
@@ -6656,7 +6596,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 555,
+      "n": 550,
       "company": "Trane Technologies",
       "role": "Agentic AI Automation Developer",
       "location": "Bengaluru",
@@ -6668,19 +6608,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 556,
-      "company": "o9 Solutions",
-      "role": "Senior Data Engineer",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "LinkedIn",
-      "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Held",
-      "updated": "2026-12-15"
-    },
-    {
-      "n": 557,
+      "n": 551,
       "company": "Sytac",
       "role": "Back End Developer",
       "location": "Amsterdam",
@@ -6692,7 +6620,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 558,
+      "n": 552,
       "company": "Shopee",
       "role": "Expert Backend Engineer, Business Security - Platform",
       "location": "Singapore",
@@ -6704,7 +6632,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 559,
+      "n": 553,
       "company": "AvePoint",
       "role": "Java Developer",
       "location": "Singapore",
@@ -6716,7 +6644,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 560,
+      "n": 554,
       "company": "Marks and Spencer",
       "role": "Senior Software Engineer (Food Warehousing)",
       "location": "London",
@@ -6728,7 +6656,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 561,
+      "n": 555,
       "company": "IDFC FIRST Bank",
       "role": "Developer (Senior Developer/Developer)",
       "location": "Bengaluru",
@@ -6740,7 +6668,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 562,
+      "n": 556,
       "company": "JetBrains",
       "role": "Staff Software Developer (IAM)",
       "location": "Amsterdam",
@@ -6752,7 +6680,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 563,
+      "n": 557,
       "company": "Deliveroo (DoorDash group)",
       "role": "Senior Software Engineer, Event Streaming Systems - Germany",
       "location": "Berlin",
@@ -6764,7 +6692,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 564,
+      "n": 558,
       "company": "Autodesk",
       "role": "Principal Engineer",
       "location": "Singapore",
@@ -6776,7 +6704,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 565,
+      "n": 559,
       "company": "Epic Games",
       "role": "Senior Backend Engineer, Dedicated Server Platform",
       "location": "London",
@@ -6788,7 +6716,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 566,
+      "n": 560,
       "company": "Baidu",
       "role": "Backend software engineer",
       "location": "Singapore",
@@ -6800,7 +6728,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 567,
+      "n": 561,
       "company": "eBay",
       "role": "MTS 2, Distributed Databases (NuData)",
       "location": "Bengaluru",
@@ -6812,7 +6740,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 568,
+      "n": 562,
       "company": "AlphaSense",
       "role": "Staff Engineer, Software",
       "location": "India",
@@ -6824,7 +6752,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 569,
+      "n": 563,
       "company": "Tamasha.live (Gamepe Technologies)",
       "role": "Senior/Staff AI Engineer",
       "location": "Bengaluru",
@@ -6836,7 +6764,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 570,
+      "n": 564,
       "company": "Boltz",
       "role": "Staff Software Engineer, Product",
       "location": "London",
@@ -6848,7 +6776,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 571,
+      "n": 565,
       "company": "simplesurance (Allianz)",
       "role": "Team Lead Backend Golang / Java",
       "location": "Berlin",
@@ -6860,7 +6788,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 572,
+      "n": 566,
       "company": "Whatnot",
       "role": "Software Engineer, Financial Platform",
       "location": "Dublin",
@@ -6872,7 +6800,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 573,
+      "n": 567,
       "company": "HelloFresh",
       "role": "Backend Engineer - Marketing Automation",
       "location": "Berlin",
@@ -6884,7 +6812,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 574,
+      "n": 568,
       "company": "Benifex",
       "role": "Senior Backend Engineer (Java)",
       "location": "United Kingdom",
@@ -6896,7 +6824,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 575,
+      "n": 569,
       "company": "Cogna",
       "role": "Platform Engineer",
       "location": "London",
@@ -6908,7 +6836,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 576,
+      "n": 570,
       "company": "Zscaler",
       "role": "Sr. Staff Software Development Engineer - Go + Microservices",
       "location": "Bengaluru",
@@ -6920,7 +6848,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 577,
+      "n": 571,
       "company": "Suitsupply",
       "role": "Staff / Lead Engineer",
       "location": "Amsterdam",
@@ -6932,7 +6860,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 578,
+      "n": 572,
       "company": "Monzo",
       "role": "Backend Engineer III",
       "location": "London",
@@ -6944,7 +6872,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 579,
+      "n": 573,
       "company": "SumUp",
       "role": "Backend Engineer - Cards",
       "location": "Berlin",
@@ -6956,7 +6884,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 580,
+      "n": 574,
       "company": "Cohere Health",
       "role": "Staff Platform Engineer",
       "location": "Hyderabad",
@@ -6968,7 +6896,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 581,
+      "n": 575,
       "company": "Societe Generale GSC",
       "role": "Lead Software Engineer (GenAI/RAG)",
       "location": "Bengaluru",
@@ -6980,7 +6908,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 582,
+      "n": 576,
       "company": "LogicMonitor",
       "role": "Software Engineer - Backend",
       "location": "Bengaluru",
@@ -6992,7 +6920,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 583,
+      "n": 577,
       "company": "Intuit",
       "role": "Staff Software Engineer",
       "location": "Bengaluru",
@@ -7004,7 +6932,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 584,
+      "n": 578,
       "company": "AutoScout24",
       "role": "Senior Software Engineer (m/f/d), Autonex Tech Effectiveness (Python, AI agents)",
       "location": "Munich",
@@ -7016,7 +6944,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 585,
+      "n": 579,
       "company": "Vultr",
       "role": "Senior Software Engineer - Tooling & Automation",
       "location": "Chennai",
@@ -7028,7 +6956,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 586,
+      "n": 580,
       "company": "Netwrix Corporation",
       "role": "Senior Backend Engineer - 1Secure Platform",
       "location": "Pune",
@@ -7040,7 +6968,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 587,
+      "n": 581,
       "company": "Gong",
       "role": "Senior Backend Engineer",
       "location": "Dublin",
@@ -7052,7 +6980,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 588,
+      "n": 582,
       "company": "GoDaddy",
       "role": "Senior Infrastructure Platform Engineer",
       "location": "Pune",
@@ -7064,7 +6992,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 589,
+      "n": 583,
       "company": "Thought Machine",
       "role": "Senior Software Engineer II",
       "location": "Lisbon",
@@ -7076,7 +7004,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 590,
+      "n": 584,
       "company": "Back Market",
       "role": "Senior Software Engineer-Backend Major - Code Foundations",
       "location": "Barcelona",
@@ -7088,7 +7016,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 591,
+      "n": 585,
       "company": "Klarna",
       "role": "Senior Engineer - Global Underwriting Platform",
       "location": "Stockholm",
@@ -7100,7 +7028,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 592,
+      "n": 586,
       "company": "Box",
       "role": "Software Engineer III, Users & Groups",
       "location": "Warsaw",
@@ -7112,7 +7040,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 593,
+      "n": 587,
       "company": "Wise",
       "role": "Senior Software Engineer - Wise Platform",
       "location": "London",
@@ -7124,7 +7052,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 594,
+      "n": 588,
       "company": "Wise",
       "role": "Senior Software Engineer II - Cash Management",
       "location": "London",
@@ -7136,7 +7064,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 595,
+      "n": 589,
       "company": "Dun & Bradstreet",
       "role": "Software Engineer II",
       "location": "Dublin",
@@ -7148,7 +7076,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 596,
+      "n": 590,
       "company": "Truveta",
       "role": "Senior Software Engineer – Internal Platform",
       "location": "Hyderabad",
@@ -7160,7 +7088,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 597,
+      "n": 591,
       "company": "Distribusion Technologies",
       "role": "Staff/Senior Software Engineer, Supply Domain",
       "location": "Berlin",
@@ -7172,7 +7100,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 598,
+      "n": 592,
       "company": "Conductor",
       "role": "Staff Software Engineer, Applied AI & Data Systems",
       "location": "Berlin",
@@ -7184,7 +7112,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 599,
+      "n": 593,
       "company": "GitGuardian",
       "role": "Staff Software Engineer, Scanning Engine",
       "location": "Paris",
@@ -7196,7 +7124,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 600,
+      "n": 594,
       "company": "Sixt",
       "role": "(Senior) Backend Engineer (m/f/d)",
       "location": "Munich",
@@ -7208,7 +7136,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 601,
+      "n": 595,
       "company": "Acceldata",
       "role": "Staff Software Engineer- Backend",
       "location": "Bengaluru",
@@ -7220,7 +7148,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 602,
+      "n": 596,
       "company": "Carousell Group",
       "role": "Lead Software Engineer",
       "location": "Bengaluru",
@@ -7232,7 +7160,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 603,
+      "n": 597,
       "company": "Egnyte",
       "role": "Senior Software Engineer - Backend",
       "location": "India",
@@ -7244,7 +7172,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 604,
+      "n": 598,
       "company": "Qualys",
       "role": "Lead Software Engineer",
       "location": "Pune",
@@ -7256,7 +7184,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 605,
+      "n": 599,
       "company": "Cloudflare",
       "role": "Senior Software Engineer (Threat Intelligence), Cloudforce One",
       "location": "London",
@@ -7268,7 +7196,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 606,
+      "n": 600,
       "company": "Toast",
       "role": "Senior Software Engineer-Timekeeping",
       "location": "Dublin",
@@ -7280,7 +7208,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 607,
+      "n": 601,
       "company": "eBay",
       "role": "Sr.Software Engineer Streaming",
       "location": "Dublin",
@@ -7292,7 +7220,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 608,
+      "n": 602,
       "company": "QuantumBlack (McKinsey)",
       "role": "Senior Software Engineer - QuantumBlack, AI by McKinsey",
       "location": "London",
@@ -7304,7 +7232,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 609,
+      "n": 603,
       "company": "Clearwater Analytics",
       "role": "Senior Software Development Engineer",
       "location": "London",
@@ -7316,7 +7244,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 610,
+      "n": 604,
       "company": "Celonis",
       "role": "Senior Software Engineer - AI Agent Platform",
       "location": "Munich",
@@ -7328,7 +7256,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 611,
+      "n": 605,
       "company": "Diligent",
       "role": "Senior Software Engineer",
       "location": "London",
@@ -7340,7 +7268,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 612,
+      "n": 606,
       "company": "Box",
       "role": "Senior Software Engineer, Admin Experiences",
       "location": "Warsaw",
@@ -7352,7 +7280,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 613,
+      "n": 607,
       "company": "Fever",
       "role": "Senior Software Engineer - Java",
       "location": "Barcelona",
@@ -7364,7 +7292,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 614,
+      "n": 608,
       "company": "Shippeo (Logward)",
       "role": "Senior Software Engineer, Data",
       "location": "Bengaluru",
@@ -7376,7 +7304,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 615,
+      "n": 609,
       "company": "DoorDash (DoorDash India)",
       "role": "Senior Software Engineer, Backend",
       "location": "Hyderabad",
@@ -7388,7 +7316,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 616,
+      "n": 610,
       "company": "Flexport",
       "role": "Senior Software Engineer, Identity",
       "location": "Amsterdam",
@@ -7400,7 +7328,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 617,
+      "n": 611,
       "company": "Pleo",
       "role": "Senior Staff Engineer - Business Spend",
       "location": "Lisbon",
@@ -7412,7 +7340,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 618,
+      "n": 612,
       "company": "Pleo",
       "role": "Senior Staff Engineer - Business Spend",
       "location": "Lisbon",
@@ -7424,7 +7352,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 619,
+      "n": 613,
       "company": "Ebury",
       "role": "Staff Engineer (Money Flows: Payouts)",
       "location": "London",
@@ -7436,7 +7364,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 620,
+      "n": 614,
       "company": "Workday",
       "role": "Principal & Senior Forward Deployed Engineer (FDE), Software Development",
       "location": "Dublin",
@@ -7448,7 +7376,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 621,
+      "n": 615,
       "company": "D. E. Shaw India",
       "role": "Lead, Tech (Trading Systems)",
       "location": "Hyderabad",
@@ -7460,7 +7388,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 622,
+      "n": 616,
       "company": "Bain & Company",
       "role": "Staff Software Engineer (f/m/d) - Staff Architect II",
       "location": "Delhi",
@@ -7472,7 +7400,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 623,
+      "n": 617,
       "company": "Postman",
       "role": "Senior Engineer, API Access and Sharing Platform",
       "location": "Bengaluru",
@@ -7484,7 +7412,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 624,
+      "n": 618,
       "company": "Oracle NetSuite",
       "role": "Senior Software Engineer (Java)",
       "location": "Hyderabad",
@@ -7496,7 +7424,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 625,
+      "n": 619,
       "company": "Precisely",
       "role": "Senior Software Engineer II",
       "location": "Pune",
@@ -7508,7 +7436,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 626,
+      "n": 620,
       "company": "Razorpay",
       "role": "Lead Software Development Engineer",
       "location": "Bengaluru",
@@ -7520,7 +7448,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 627,
+      "n": 621,
       "company": "NationsBenefits India",
       "role": "Senior Java Engineer",
       "location": "Hyderabad",
@@ -7532,7 +7460,7 @@
       "updated": "2026-12-15"
     },
     {
-      "n": 628,
+      "n": 622,
       "company": "The Hartford India",
       "role": "Staff Software Engineer",
       "location": "Hyderabad",
@@ -7542,6 +7470,78 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-15"
+    },
+    {
+      "n": 623,
+      "company": "Allstate",
+      "role": "Java Backend Engineering Lead",
+      "location": "India",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 624,
+      "company": "Callaway Digital Technologies",
+      "role": "AI/ML Tech Lead",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 625,
+      "company": "NatWest",
+      "role": "Python Engineer - Data & Application Solutions",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 626,
+      "company": "Blink Health",
+      "role": "Senior/Staff Software Engineer - AI & Product Engineering",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 627,
+      "company": "SAP",
+      "role": "Senior Java Platform Engineering Specialist - SAP Integration Suite - Integration Cell",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 628,
+      "company": "o9 Solutions",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
     },
     {
       "n": 629,
@@ -8119,7 +8119,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T10:00+07:00",
-  "generated_label": "Wed 16 Dec 2026, 10:00 AM UTC+7",
-  "hash": "7740803dcf0b32da"
+  "generated_at": "2026-12-16T10:13+07:00",
+  "generated_label": "Wed 16 Dec 2026, 10:13 AM UTC+7",
+  "hash": "54273994185c9907"
 }
