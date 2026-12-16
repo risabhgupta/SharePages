@@ -5271,8 +5271,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-13",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-13"
     },
     {
@@ -6051,8 +6051,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -6075,8 +6075,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-14",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-14"
     },
     {
@@ -7155,8 +7155,8 @@
       "country": "United Kingdom",
       "source": "career site direct",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7179,8 +7179,8 @@
       "country": "Ireland",
       "source": "Lever",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7191,8 +7191,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7227,8 +7227,8 @@
       "country": "France",
       "source": "Teamtailor",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7299,8 +7299,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7311,8 +7311,8 @@
       "country": "Ireland",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7359,8 +7359,8 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7431,8 +7431,8 @@
       "country": "Netherlands",
       "source": "Greenhouse",
       "applied": "2026-12-15",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-15"
     },
     {
@@ -7899,8 +7899,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7911,8 +7911,8 @@
       "country": "Portugal",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7947,8 +7947,8 @@
       "country": "India",
       "source": "Workable",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7971,8 +7971,8 @@
       "country": "Spain",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7983,8 +7983,8 @@
       "country": "United Kingdom",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7995,8 +7995,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     }
   ],
@@ -8035,7 +8035,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T07:25+07:00",
-  "generated_label": "Wed 16 Dec 2026, 7:25 AM UTC+7",
-  "hash": "ea91da232c3a3e06"
+  "generated_at": "2026-12-16T08:23+07:00",
+  "generated_label": "Wed 16 Dec 2026, 8:23 AM UTC+7",
+  "hash": "bc4133995d128824"
 }
