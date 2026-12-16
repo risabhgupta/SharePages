@@ -8847,8 +8847,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8858,6 +8858,54 @@
       "location": "Bengaluru",
       "country": "India",
       "source": "iCIMS",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 739,
+      "company": "Ecolab",
+      "role": "Lead AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 740,
+      "company": "Intelex (Fortive)",
+      "role": "Senior Software Engineer (.NET, AWS, Microservices, AI) job 11422",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Oracle HCM guest",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 741,
+      "company": "AMBOSS",
+      "role": "Senior Platform Engineer",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 742,
+      "company": "AVEVA",
+      "role": "R&D Senior Member of Technical Staff, Cloud Operations & Infrastructure",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Workday",
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Need account",
@@ -8899,7 +8947,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T22:52+07:00",
-  "generated_label": "Wed 16 Dec 2026, 10:52 PM UTC+7",
-  "hash": "94ea27a1dfb5bc0a"
+  "generated_at": "2026-12-16T23:23+07:00",
+  "generated_label": "Wed 16 Dec 2026, 11:23 PM UTC+7",
+  "hash": "c0debfc18a139bc4"
 }
