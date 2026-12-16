@@ -7798,13 +7798,13 @@
     {
       "n": 650,
       "company": "Rapid7",
-      "role": "Senior Software Engineer - Integrations (Python) [R12708]",
+      "role": "Senior Software Engineer - Integrations (Python)",
       "location": "Pune",
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-16",
       "status": "submitted",
-      "status_label": "Need account",
+      "status_label": "Submitted",
       "updated": "2026-12-16"
     },
     {
@@ -8211,8 +8211,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8223,8 +8223,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8235,8 +8235,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8286,6 +8286,30 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 691,
+      "company": "DoorDash India",
+      "role": "Software Engineer, Backend",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 692,
+      "company": "Barclays",
+      "role": "AVP - Java + AWS Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8323,7 +8347,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T12:21+07:00",
-  "generated_label": "Wed 16 Dec 2026, 12:21 PM UTC+7",
-  "hash": "52c78341d0db7087"
+  "generated_at": "2026-12-16T13:24+07:00",
+  "generated_label": "Wed 16 Dec 2026, 1:24 PM UTC+7",
+  "hash": "56eaff87f090e7b1"
 }
