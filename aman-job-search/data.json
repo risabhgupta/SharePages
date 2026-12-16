@@ -7815,8 +7815,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8259,8 +8259,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8272,7 +8272,7 @@
       "source": "Workday",
       "applied": "2026-12-16",
       "status": "submitted",
-      "status_label": "Need account",
+      "status_label": "Submitted",
       "updated": "2026-12-16"
     },
     {
@@ -8283,8 +8283,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8319,8 +8319,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     }
   ],
@@ -8359,7 +8359,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T13:49+07:00",
-  "generated_label": "Wed 16 Dec 2026, 1:49 PM UTC+7",
-  "hash": "fb24935b2b02d1e2"
+  "generated_at": "2026-12-16T14:15+07:00",
+  "generated_label": "Wed 16 Dec 2026, 2:15 PM UTC+7",
+  "hash": "6b6e983933c351e2"
 }
