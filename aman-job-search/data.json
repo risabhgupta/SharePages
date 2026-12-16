@@ -8631,8 +8631,8 @@
       "country": "France",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8643,8 +8643,8 @@
       "country": "France",
       "source": "Lever",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8655,8 +8655,8 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8678,6 +8678,54 @@
       "location": "Bengaluru",
       "country": "India",
       "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 724,
+      "company": "Flow Traders",
+      "role": "Infrastructure Platform Engineer",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 725,
+      "company": "Commvault",
+      "role": "Backend - Senior Engineer (Clumio)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 726,
+      "company": "Quorum Software",
+      "role": "Lead AI Platform Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 727,
+      "company": "Signal AI",
+      "role": "Senior AI Native Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Submitted",
@@ -8719,7 +8767,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T20:21+07:00",
-  "generated_label": "Wed 16 Dec 2026, 8:21 PM UTC+7",
-  "hash": "4f92575a58fdfc5f"
+  "generated_at": "2026-12-16T20:59+07:00",
+  "generated_label": "Wed 16 Dec 2026, 8:59 PM UTC+7",
+  "hash": "522123d80eb57cdc"
 }
