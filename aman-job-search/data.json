@@ -8358,6 +8358,90 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 697,
+      "company": "Rippling",
+      "role": "Senior Software Engineer (AI Platform)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 698,
+      "company": "Autodesk",
+      "role": "Senior Software Engineer (Fullstack AI Assistant) [26WD102394]",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 699,
+      "company": "UKG",
+      "role": "Software Engineer III - .NET",
+      "location": "Noida",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 700,
+      "company": "MetLife",
+      "role": "Sr. Full Stack Software Engineer II",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 701,
+      "company": "Standard Chartered",
+      "role": "Lead, Development",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 702,
+      "company": "State Street",
+      "role": "Java Fullstack Developer, AVP",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 703,
+      "company": "Daxko (Grip Technologies)",
+      "role": "Senior Backend Developer (.Net) [R121]",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8406,7 +8490,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T15:13+07:00",
-  "generated_label": "Wed 16 Dec 2026, 3:13 PM UTC+7",
-  "hash": "be6739a89ae70ca7"
+  "generated_at": "2026-12-16T15:54+07:00",
+  "generated_label": "Wed 16 Dec 2026, 3:54 PM UTC+7",
+  "hash": "f4090283464cf950"
 }
