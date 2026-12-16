@@ -8871,8 +8871,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8883,8 +8883,8 @@
       "country": "India",
       "source": "Oracle HCM guest",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8909,6 +8909,54 @@
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 743,
+      "company": "Ampere Computing",
+      "role": "Software Engineer, Debug Tools",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 744,
+      "company": "Scope AI",
+      "role": "Senior Software Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 745,
+      "company": "Affirm",
+      "role": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "location": "Spain",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 746,
+      "company": "Ebury",
+      "role": "Staff Engineer (Credit & Underwriting)",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
       "updated": "2026-12-16"
     }
   ],
@@ -8947,7 +8995,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T23:23+07:00",
-  "generated_label": "Wed 16 Dec 2026, 11:23 PM UTC+7",
-  "hash": "c0debfc18a139bc4"
+  "generated_at": "2026-12-16T23:50+07:00",
+  "generated_label": "Wed 16 Dec 2026, 11:50 PM UTC+7",
+  "hash": "843aac0ab1f42d51"
 }
