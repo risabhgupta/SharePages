@@ -8550,6 +8550,54 @@
       "status": "assessment",
       "status_label": "Assessment",
       "updated": "2026-12-16"
+    },
+    {
+      "n": 713,
+      "company": "Just Eat Takeaway.com",
+      "role": "Senior Golang Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 714,
+      "company": "SAP",
+      "role": "Senior Cloud-Native Developer, SAP Business AI Platform Foundation",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 715,
+      "company": "Mastercard",
+      "role": "Lead Software Engineer (Java/Spring)",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 716,
+      "company": "Phorest Software",
+      "role": "Senior Software Engineer (Backend) - Active Customer",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
     }
   ],
   "upcoming": [
@@ -8598,7 +8646,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T18:51+07:00",
-  "generated_label": "Wed 16 Dec 2026, 6:51 PM UTC+7",
-  "hash": "ee733fed4eaf6413"
+  "generated_at": "2026-12-16T19:29+07:00",
+  "generated_label": "Wed 16 Dec 2026, 7:29 PM UTC+7",
+  "hash": "73196b8e7ea291ea"
 }
