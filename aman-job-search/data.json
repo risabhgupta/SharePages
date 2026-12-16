@@ -8139,8 +8139,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8150,6 +8150,54 @@
       "location": "Hyderabad",
       "country": "India",
       "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 680,
+      "company": "Celonis",
+      "role": "Senior Software Engineer - Engine Orchestration",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 681,
+      "company": "Toast",
+      "role": "Senior Software Engineer- International",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 682,
+      "company": "Toast",
+      "role": "Senior Software Engineer – Distributed Systems & Networking",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 683,
+      "company": "Toast",
+      "role": "Senior Software Engineer, International Payments",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Submitted",
@@ -8191,7 +8239,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T11:24+07:00",
-  "generated_label": "Wed 16 Dec 2026, 11:24 AM UTC+7",
-  "hash": "f3bde3b12cc8fe8e"
+  "generated_at": "2026-12-16T11:53+07:00",
+  "generated_label": "Wed 16 Dec 2026, 11:53 AM UTC+7",
+  "hash": "b3e54719ee26b200"
 }
