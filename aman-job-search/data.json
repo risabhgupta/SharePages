@@ -8103,8 +8103,8 @@
       "country": "United Kingdom",
       "source": "Teamtailor",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8115,8 +8115,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8126,6 +8126,30 @@
       "location": "Berlin",
       "country": "Germany",
       "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 678,
+      "company": "Teradata",
+      "role": "Senior Cloud & AI Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 679,
+      "company": "Oracle NetSuite",
+      "role": "Senior Application Software Engineer [353800]",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Submitted",
@@ -8167,7 +8191,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T10:57+07:00",
-  "generated_label": "Wed 16 Dec 2026, 10:57 AM UTC+7",
-  "hash": "565382e5a6437625"
+  "generated_at": "2026-12-16T11:24+07:00",
+  "generated_label": "Wed 16 Dec 2026, 11:24 AM UTC+7",
+  "hash": "f3bde3b12cc8fe8e"
 }
