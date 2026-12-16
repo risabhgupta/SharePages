@@ -7803,8 +7803,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8284,7 +8284,7 @@
       "source": "Workday",
       "applied": "2026-12-16",
       "status": "submitted",
-      "status_label": "Need account",
+      "status_label": "Submitted",
       "updated": "2026-12-16"
     },
     {
@@ -8295,8 +8295,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8309,6 +8309,18 @@
       "applied": "2026-12-16",
       "status": "submitted",
       "status_label": "Need account",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 693,
+      "company": "Reltio",
+      "role": "Sr. Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
       "updated": "2026-12-16"
     }
   ],
@@ -8347,7 +8359,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T13:24+07:00",
-  "generated_label": "Wed 16 Dec 2026, 1:24 PM UTC+7",
-  "hash": "56eaff87f090e7b1"
+  "generated_at": "2026-12-16T13:49+07:00",
+  "generated_label": "Wed 16 Dec 2026, 1:49 PM UTC+7",
+  "hash": "fb24935b2b02d1e2"
 }
