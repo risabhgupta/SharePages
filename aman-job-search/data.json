@@ -8559,8 +8559,8 @@
       "country": "United Kingdom",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8571,8 +8571,8 @@
       "country": "Germany",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8583,8 +8583,8 @@
       "country": "Ireland",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8593,6 +8593,30 @@
       "role": "Senior Software Engineer (Backend) - Active Customer",
       "location": "Dublin",
       "country": "Ireland",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 717,
+      "company": "Fivetran",
+      "role": "Senior Software Engineer, Developer Productivity",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-16",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-16"
+    },
+    {
+      "n": 718,
+      "company": "Databricks",
+      "role": "Senior Forward Deployed Engineer (Sr FDE)",
+      "location": "India",
+      "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
       "status": "submitted",
@@ -8646,7 +8670,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-16T19:29+07:00",
-  "generated_label": "Wed 16 Dec 2026, 7:29 PM UTC+7",
-  "hash": "73196b8e7ea291ea"
+  "generated_at": "2026-12-16T19:53+07:00",
+  "generated_label": "Wed 16 Dec 2026, 7:53 PM UTC+7",
+  "hash": "2a1116057a5f0fae"
 }
