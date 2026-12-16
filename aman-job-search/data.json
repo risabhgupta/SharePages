@@ -8991,6 +8991,30 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-17",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 750,
+      "company": "Electrolux Group",
+      "role": "Senior Data Platform Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 751,
+      "company": "Trading 212",
+      "role": "Senior Backend Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-17",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-17"
@@ -9031,7 +9055,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T00:27+07:00",
-  "generated_label": "Thu 17 Dec 2026, 12:27 AM UTC+7",
-  "hash": "6fe5b55a16715f61"
+  "generated_at": "2026-12-17T00:53+07:00",
+  "generated_label": "Thu 17 Dec 2026, 12:53 AM UTC+7",
+  "hash": "72fa1c06eca116e0"
 }
