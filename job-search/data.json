@@ -1595,9 +1595,9 @@
       "country": "United Kingdom",
       "source": "Company site",
       "applied": "2026-11-24",
-      "status": "interview",
-      "status_label": "Interview held 15 Dec 22:00 ICT, outcome pending",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-17"
     },
     {
       "n": 134,
@@ -2135,9 +2135,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "closed",
+      "status_label": "Closed",
+      "updated": "2026-12-17"
     },
     {
       "n": 179,
@@ -4355,9 +4355,9 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-17"
     },
     {
       "n": 364,
@@ -4368,7 +4368,7 @@
       "source": "Ashby",
       "applied": "2026-12-06",
       "status": "interview",
-      "status_label": "Interview booked: 18 Dec 13:30 ICT",
+      "status_label": "Interview booked: 18 Dec 12:00 IST",
       "updated": "2026-12-09"
     },
     {
@@ -4678,9 +4678,9 @@
       "company": "BJAK",
       "title": "BJAK interview (Lead Engineer - AI Payments App (Singapore))",
       "type": "interview",
-      "start": "2026-12-18T13:30:00+07:00",
-      "end": "2026-12-18T14:00:00+07:00",
-      "note": "Calendar invite shows accepted",
+      "start": "2026-12-18T12:00:00+05:30",
+      "end": "2026-12-18T12:30:00+05:30",
+      "note": "Fri 18 Dec, 12:00-12:30 PM IST. Google Meet https://meet.google.com/aps-otcu-ozv. Calendar invite accepted; reminder mail 17 Dec 12:00 PM IST.",
       "auto": true
     },
     {
@@ -4688,60 +4688,60 @@
       "company": "Perk",
       "title": "Perk intro call (Senior Software Engineer - London)",
       "type": "interview",
-      "start": "2026-12-18T17:00:00+07:00",
-      "end": "2026-12-18T17:30:00+07:00",
-      "note": "Booked; Google Meet https://meet.google.com/pcn-pqzh-hko. Calendar invitation 16 Dec 7:08 PM ICT; invite says it isn't in your calendar yet and attendance is optional"
+      "start": "2026-12-18T15:30:00+05:30",
+      "end": "2026-12-18T16:00:00+05:30",
+      "note": "Fri 18 Dec, 3:30-4:00 PM IST with Alan Lyons (booked via Calendly). Google Meet https://meet.google.com/pcn-pqzh-hko. On your calendar; both attendees accepted."
     },
     {
       "id": "veeam-coderpad",
       "company": "Veeam",
       "title": "Veeam technical assessment (CoderPad)",
       "type": "assessment",
-      "start": "2026-12-21T16:36:00+07:00",
-      "end": "2026-12-21T16:36:00+07:00",
+      "start": "2026-12-21T15:06:00+05:30",
+      "end": "2026-12-21T15:06:00+05:30",
       "deadline": true,
       "approx": true,
-      "note": "New link 14 Dec 4:36 PM ICT, available 7 days; about 40 minutes; not started; application status unclear"
+      "note": "New link 14 Dec 3:06 PM IST, available 7 days, so until about Mon 21 Dec 3:06 PM IST. Reminder 17 Dec 3:15 PM IST: not taken yet. About 40 minutes. Application status unclear (rejection 14 Dec vs re-sent test)."
     }
   ],
   "actions": [
     {
-      "id": "monzo-tonight",
-      "priority": "medium",
-      "title": "Monzo interview (Tue 15 Dec, 10:00 PM ICT) has passed: outcome pending",
-      "detail": "No Monzo outcome mail seen in the reviewed messages."
-    },
-    {
       "id": "perk-intro-booked",
       "priority": "medium",
-      "title": "Perk Senior Software Engineer (London): intro call booked Fri 18 Dec, 5:00 PM ICT",
-      "detail": "Calendar invitation from Perk Talent Acquisition, 16 Dec 7:08 PM ICT. Google Meet https://meet.google.com/pcn-pqzh-hko. The invite says it isn't in your calendar yet and your attendance is optional.",
-      "due": "2026-12-18T17:00:00+07:00"
+      "title": "Perk Senior Software Engineer (London): intro call Fri 18 Dec, 3:30-4:00 PM IST",
+      "detail": "With Alan Lyons. Google Meet https://meet.google.com/pcn-pqzh-hko (booked via Calendly). On your calendar; both attendees accepted.",
+      "due": "2026-12-18T15:30:00+05:30"
     },
     {
       "id": "bjak-accept",
       "priority": "low",
-      "title": "BJAK Lead Engineer - AI Payments App: interview Fri 18 Dec, 1:30 PM ICT",
-      "detail": "Calendar invite shows accepted. No new BJAK mail seen.",
-      "due": "2026-12-18T13:30:00+07:00"
+      "title": "BJAK Lead Engineer - AI Payments App: interview Fri 18 Dec, 12:00-12:30 PM IST",
+      "detail": "Google Meet https://meet.google.com/aps-otcu-ozv. Calendar invite accepted. BJAK reminder mail 17 Dec 12:00 PM IST.",
+      "due": "2026-12-18T12:00:00+05:30"
+    },
+    {
+      "id": "atob-cv-sent",
+      "priority": "low",
+      "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
+      "detail": "No reply from the recruiter since the CV was sent. Nothing needed now."
     },
     {
       "id": "google-oa",
       "priority": "high",
-      "title": "Google online assessment: the Fri 11 Dec, 10:12 PM ICT deadline has passed",
+      "title": "Google online assessment: the Fri 11 Dec, 8:42 PM IST deadline has passed",
       "detail": "No completion or expiry mail found. Check the Google candidate portal for the status."
     },
     {
       "id": "strategy-oa",
       "priority": "high",
-      "title": "Strategy (Canditech) assessment: the Mon 7 Dec, about 6 PM ICT target has passed",
+      "title": "Strategy (Canditech) assessment: the Mon 7 Dec, about 4:30 PM IST target has passed",
       "detail": "The invite gives no deadline; check the expiry on the Canditech page. No completion mail found."
     },
     {
       "id": "citi",
       "priority": "medium",
       "title": "Citi Software Engineering Lead, GenAI Platforms (Bengaluru): submitted; Workday \"Complete Questionnaire\" task waiting",
-      "detail": "Citi sent the task on 6 Dec, 5:22 PM ICT. Sign in to Citi Workday to complete it.",
+      "detail": "Citi sent the task on 6 Dec, 3:52 PM IST. Sign in to Citi Workday to complete it.",
       "since": "2026-12-06"
     },
     {
@@ -4799,22 +4799,15 @@
     {
       "id": "veeam-coderpad",
       "priority": "high",
-      "title": "Veeam technical assessment (CoderPad): new link, available until about Mon 21 Dec, 4:36 PM ICT",
-      "detail": "About 40 minutes (6 multiple-choice questions and 2 coding tasks). New link sent 14 Dec, 4:36 PM ICT. Veeam also sent a rejection for Senior Software Engineer on 14 Dec and a candidate portal invite on 15 Dec, so the application status is unclear. Start it yourself.",
-      "due": "2026-12-21T16:36:00+07:00"
+      "title": "Veeam technical assessment (CoderPad): still open until about Mon 21 Dec, 3:06 PM IST",
+      "detail": "About 40 minutes. Reminder 17 Dec 3:15 PM IST says the test is not taken yet. Veeam also sent a rejection for Senior Software Engineer on 14 Dec and a candidate portal invite on 15 Dec, so the application status is unclear. Start it yourself.",
+      "due": "2026-12-21T15:06:00+05:30"
     },
     {
       "id": "scb-gsa",
       "priority": "high",
       "title": "Standard Chartered Global Skills Assessment, Senior Developer: no deadline given",
-      "detail": "New invite 7 Dec, 3:42 PM ICT. Untimed, 15-20 minutes; complete as soon as possible. Start it yourself."
-    },
-    {
-      "id": "checkout-consent",
-      "priority": "low",
-      "title": "Checkout.com: data-privacy consent request, role unclear",
-      "detail": "Mail of 14 Dec, 4:07 PM ICT. The only Checkout.com application on file was rejected on 7 Dec.",
-      "since": "2026-12-14"
+      "detail": "Invite 7 Dec 2:12 PM IST; SHL reminders 9 and 11 Dec. No due date given in any of them. Untimed, 15-20 minutes; complete as soon as possible. Start it yourself."
     }
   ],
   "resolved_actions": [],
@@ -4823,10 +4816,13 @@
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
       "Rejected: bunch  Backend Engineer, Berlin",
-      "Rejected: Just Eat Takeaway Senior Java Software Engineer, Berlin R_052086"
+      "Rejected: Just Eat Takeaway Senior Java Software Engineer, Berlin R_052086",
+      "Rejected: Monzo Senior Backend Engineer, London",
+      "Closed: Equinix Senior Staff Engineer / Java AI, Bangalore JR-164822",
+      "Rejected: Pure Storage  Member of Technical Staff - Site Reliability Engineering, Bengaluru"
     ]
   },
-  "generated_at": "2026-12-17T08:24+07:00",
-  "generated_ict": "Thu 17 Dec 2026, 8:24 AM ICT",
-  "hash": "49154d8108405c86"
+  "generated_at": "2026-12-17T21:25+05:30",
+  "generated_ict": "Thu 17 Dec 2026, 9:25 PM IST",
+  "hash": "95bcf614a29f86ca"
 }

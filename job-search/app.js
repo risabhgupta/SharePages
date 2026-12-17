@@ -1,10 +1,10 @@
 (function () {
   "use strict";
-  var TZ = "Asia/Bangkok";
+  var TZ = "Asia/Kolkata";
   var VIEWS = ["overview", "upcoming", "applications", "insights", "actions", "digest"];
   var STATUS = [
     ["interview", "Interview / screen"], ["assessment", "Assessment"], ["acknowledged", "Acknowledged"],
-    ["submitted", "Submitted, awaiting"], ["rejected", "Rejected"], ["closed", "Closed"]
+    ["submitted", "Awaiting reply, not yet acknowledged"], ["rejected", "Rejected"], ["closed", "Closed"]
   ];
   var SLABEL = {}; STATUS.forEach(function (s) { SLABEL[s[0]] = s[1]; });
   var root = document.getElementById("view");
@@ -142,14 +142,14 @@
     var i = eventInfo(ev), rel = relative(ev);
     return h("li", { class: "item" + (i.day === TODAY ? " today" : "") },
       h("div", { class: "row" },
-        h("span", { class: "when", text: dayLabel(i.day) + ", " + i.when + " ICT" }),
+        h("span", { class: "when", text: dayLabel(i.day) + ", " + i.when + " IST" }),
         h("span", null, chip(ev.type === "assessment" ? "assessment" : "interview", ev.type === "assessment" ? (ev.deadline ? "Assessment due" : "Assessment") : "Interview"), " ", h("span", { class: "muted fine", text: rel }))),
       h("h3", { text: ev.title }), ev.note && !compact ? h("p", { text: ev.note }) : null);
   }
 
   function viewOverview() {
     var k = kpis();
-    var f = h("div", null, pageHead("Overview", "Where every application stands. Last updated " + D.generated_ict + ". Times are ICT (UTC+7)."));
+    var f = h("div", null, pageHead("Overview", "Where every application stands. Last updated " + D.generated_ict + ". Times are IST (UTC+5:30)."));
     var grid = h("div", { class: "kpis" },
       kpi("Total submitted", k.total, "unique roles", true),
       kpi("Applied today", k.today, dayLabel(TODAY)),
@@ -164,7 +164,7 @@
     var segs = STATUS.map(function (s) { return [s[0], s[1], k.c[s[0]] || 0]; });
     f.appendChild(h("section", { class: "panel hero-panel" }, h("h2", { text: "Status mix" }),
       h("div", { class: "stack", role: "img", "aria-label": "Status mix" }, segs.map(function (s) { return h("i", { class: "s-" + s[0], style: "width:" + (s[2] * 100 / k.total) + "%", title: s[1] + ": " + s[2] }); })),
-      h("ul", { class: "legend" }, segs.map(function (s) { return h("li", { class: "s-" + s[0], text: s[1] + " " + s[2] }); }))));
+      h("ul", { class: "legend" }, segs.map(function (s) { return h("li", { class: "s-" + s[0], text: s[1] + " " + s[2] }); })), h("p", { class: "muted fine", text: "Status mix splits all " + k.total + " submitted applications by where they stand now. \"Awaiting reply, not yet acknowledged\" counts only applications with no acknowledgement email yet; \"Awaiting a reply\" above adds the acknowledged ones." })));
     var up = futureEvents().slice(0, 3);
     var act = D.actions.filter(function (a) { return a.priority === "high"; }).slice(0, 3);
     f.appendChild(h("div", { class: "grid2" },
@@ -182,7 +182,7 @@
   }
 
   function viewUpcoming() {
-    var f = h("div", null, pageHead("Upcoming", "Interviews and assessments, in ICT (UTC+7)."));
+    var f = h("div", null, pageHead("Upcoming", "Interviews and assessments, in IST (UTC+5:30)."));
     var ev = futureEvents();
     if (!ev.length) f.appendChild(h("p", { class: "muted", text: "Nothing scheduled right now." }));
     var cur = "";
@@ -295,7 +295,7 @@
     var perDay = count(ROWS, function (r) { return r.applied; });
     var rejDay = count(ROWS.filter(function (r) { return r.status === "rejected" || r.status === "closed"; }), function (r) { return r.updated; });
     function sec(title, note, body) { return h("section", { class: "panel" }, h("h2", { text: title }), note ? h("p", { class: "muted fine", text: note }) : null, body); }
-    f.appendChild(sec("Applications per day", "By submission date (ICT).", columns(days.map(function (d) { return { label: dayLabel(d), short: d.slice(8) + "/" + d.slice(5, 7), value: perDay[d] || 0 }; }), { label: "Applications per day" })));
+    f.appendChild(sec("Applications per day", "By submission date (IST).", columns(days.map(function (d) { return { label: dayLabel(d), short: d.slice(8) + "/" + d.slice(5, 7), value: perDay[d] || 0 }; }), { label: "Applications per day" })));
     f.appendChild(sec("Rejections and closures over time", "By the date the rejection or closure was recorded.", columns(days.map(function (d) { return { label: dayLabel(d), short: d.slice(8) + "/" + d.slice(5, 7), value: rejDay[d] || 0 }; }), { cls: "rej", label: "Rejections per day" })));
     var byCountry = count(ROWS, function (r) { return r.country; });
     var byLoc = count(ROWS.filter(function (r) { return r.location && r.location !== r.country; }), function (r) { return r.location; });
@@ -345,7 +345,7 @@
     var cur = "", list;
     items.forEach(function (a) {
       if (a.priority !== cur) { cur = a.priority; f.appendChild(h("h2", { class: "day-h", text: names[cur] })); list = h("ul", { class: "list" }); f.appendChild(list); }
-      var due = a.due ? "Due " + dayLabel(ictDate(new Date(a.due))) + ", " + timeLabel(new Date(a.due)) + " ICT" : "";
+      var due = a.due ? "Due " + dayLabel(ictDate(new Date(a.due))) + ", " + timeLabel(new Date(a.due)) + " IST" : "";
       list.appendChild(h("li", { class: "item " + a.priority }, h("h3", { text: a.title }), a.detail ? h("p", { text: a.detail }) : null, due ? h("p", null, h("b", { text: due })) : null));
     });
     if (D.resolved_actions && D.resolved_actions.length) f.appendChild(h("p", { class: "muted fine", text: "Resolved automatically since the last list: " + D.resolved_actions.join("; ") }));
@@ -404,7 +404,7 @@
     var last = ROWS.reduce(function (m, r) { return r.applied > m ? r.applied : m; }, "");
     var b = document.getElementById("actions-badge");
     if (D.actions.length) { b.textContent = D.actions.length; b.hidden = false; }
-    document.getElementById("foot-updated").textContent = "Last updated " + D.generated_ict + ". Times are ICT (UTC+7).";
+    document.getElementById("foot-updated").textContent = "Last updated " + D.generated_ict + ". Times are IST (UTC+5:30).";
     route();
   }).catch(function (e) {
     root.replaceChildren(h("div", { class: "err", text: "Could not load the dashboard data (" + e.message + "). Try reloading." }));
