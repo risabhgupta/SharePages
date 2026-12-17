@@ -6975,8 +6975,8 @@
       "country": "Ireland",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-15"
     },
     {
@@ -9606,6 +9606,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-17"
+    },
+    {
+      "n": 801,
+      "company": "PhonePe",
+      "role": "Software Engineer, Backend (7 to 10 Years)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 802,
+      "company": "Ethos",
+      "role": "Senior Data Engineer (IC3, Data Platform)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -9643,7 +9667,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T16:55+07:00",
-  "generated_label": "Thu 17 Dec 2026, 4:55 PM UTC+7",
-  "hash": "bbadccb3bb1c3638"
+  "generated_at": "2026-12-17T17:18+07:00",
+  "generated_label": "Thu 17 Dec 2026, 5:18 PM UTC+7",
+  "hash": "bdca4b509083f602"
 }
