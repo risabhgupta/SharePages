@@ -8115,8 +8115,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -8595,8 +8595,8 @@
       "country": "Ireland",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -9639,8 +9639,8 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-17",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-17"
     },
     {
@@ -9651,14 +9651,50 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-17"
     },
     {
       "n": 805,
       "company": "Bosch Global Software Technologies",
       "role": "Sr. Developer - Python",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 806,
+      "company": "Okta",
+      "role": "Staff Data Platform Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 807,
+      "company": "Ethos",
+      "role": "Staff Software Engineer (Backend)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 808,
+      "company": "SAP",
+      "role": "Senior Machine Learning Engineering Specialist (SAP Concur)",
       "location": "Bengaluru",
       "country": "India",
       "source": "SmartRecruiters",
@@ -9703,7 +9739,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T17:50+07:00",
-  "generated_label": "Thu 17 Dec 2026, 5:50 PM UTC+7",
-  "hash": "639c2603468e02c8"
+  "generated_at": "2026-12-17T18:47+07:00",
+  "generated_label": "Thu 17 Dec 2026, 6:47 PM UTC+7",
+  "hash": "5ffa879696e79fd8"
 }
