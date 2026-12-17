@@ -9675,8 +9675,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-17"
     },
     {
@@ -9687,8 +9687,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-17"
     },
     {
@@ -9701,6 +9701,30 @@
       "applied": "2026-12-17",
       "status": "submitted",
       "status_label": "Held",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 809,
+      "company": "Capco",
+      "role": "AI Engineer (GenAI Developer/Engineer)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 810,
+      "company": "Five9",
+      "role": "AI Engineer, Agent Tuning",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
       "updated": "2026-12-17"
     }
   ],
@@ -9739,7 +9763,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T18:47+07:00",
-  "generated_label": "Thu 17 Dec 2026, 6:47 PM UTC+7",
-  "hash": "5ffa879696e79fd8"
+  "generated_at": "2026-12-17T19:14+07:00",
+  "generated_label": "Thu 17 Dec 2026, 7:14 PM UTC+7",
+  "hash": "03841bc01668c765"
 }
