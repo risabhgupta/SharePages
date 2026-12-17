@@ -8187,8 +8187,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -9546,6 +9546,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-17"
+    },
+    {
+      "n": 796,
+      "company": "NICE",
+      "role": "Senior Software Engineer (Java backend, CXone reporting)",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -9583,7 +9595,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T12:43+07:00",
-  "generated_label": "Thu 17 Dec 2026, 12:43 PM UTC+7",
-  "hash": "3fdf5b9801a75085"
+  "generated_at": "2026-12-17T13:14+07:00",
+  "generated_label": "Thu 17 Dec 2026, 1:14 PM UTC+7",
+  "hash": "5d9a07de446646c7"
 }
