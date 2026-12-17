@@ -3577,7 +3577,7 @@
       "applied": "2026-12-05",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-16"
+      "updated": "2026-12-15"
     },
     {
       "n": 299,
@@ -3587,9 +3587,9 @@
       "country": "Germany",
       "source": "Ashby",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-17"
     },
     {
       "n": 300,
@@ -4684,6 +4684,15 @@
       "auto": true
     },
     {
+      "id": "perk-intro-call",
+      "company": "Perk",
+      "title": "Perk intro call (Senior Software Engineer - London)",
+      "type": "interview",
+      "start": "2026-12-18T17:00:00+07:00",
+      "end": "2026-12-18T17:30:00+07:00",
+      "note": "Booked; calendar shows accepted. Calendar invitation 16 Dec 7:08 PM ICT"
+    },
+    {
       "id": "veeam-coderpad",
       "company": "Veeam",
       "title": "Veeam technical assessment (CoderPad)",
@@ -4700,21 +4709,27 @@
       "id": "monzo-tonight",
       "priority": "medium",
       "title": "Monzo interview (Tue 15 Dec, 10:00 PM ICT) has passed: outcome pending",
-      "detail": "No Monzo outcome mail and no reply to the 15 Dec role-confirmation question."
+      "detail": "No Monzo outcome mail seen in the reviewed messages."
     },
     {
-      "id": "perk-intro",
-      "priority": "high",
-      "title": "Perk Senior Software Engineer (London): pick a slot for the 30-minute intro call",
-      "detail": "Invite mail of 14 Dec, 8:22 PM ICT with a scheduling link. Nothing booked.",
-      "since": "2026-12-14"
+      "id": "perk-intro-booked",
+      "priority": "medium",
+      "title": "Perk Senior Software Engineer (London): intro call booked Fri 18 Dec, 5:00 PM ICT",
+      "detail": "Calendar invitation from Perk Talent Acquisition, 16 Dec 7:08 PM ICT. Calendar shows accepted.",
+      "due": "2026-12-18T17:00:00+07:00"
     },
     {
       "id": "bjak-accept",
       "priority": "low",
       "title": "BJAK Lead Engineer - AI Payments App: interview Fri 18 Dec, 1:30 PM ICT",
-      "detail": "Calendar invite shows accepted. No new BJAK mail.",
-      "due": "2026-12-16T13:30:00+07:00"
+      "detail": "Calendar invite shows accepted. No new BJAK mail seen.",
+      "due": "2026-12-18T13:30:00+07:00"
+    },
+    {
+      "id": "jet-update",
+      "priority": "medium",
+      "title": "Just Eat Takeaway Senior Java Software Engineer (Berlin): application update mail, 16 Dec 6:21 PM ICT",
+      "detail": "The mail says there is an update about your application. Its content was not read in today's digest; check it."
     },
     {
       "id": "google-oa",
@@ -4801,13 +4816,6 @@
       "detail": "New invite 7 Dec, 3:42 PM ICT. Untimed, 15-20 minutes; complete as soon as possible. Start it yourself."
     },
     {
-      "id": "publicis",
-      "priority": "low",
-      "title": "Publicis Sapient Manager role (Bangalore): recruiter asks for CV and a details list",
-      "detail": "Mail of 9 Dec. No reply sent.",
-      "since": "2026-12-09"
-    },
-    {
       "id": "checkout-consent",
       "priority": "low",
       "title": "Checkout.com: data-privacy consent request, role unclear",
@@ -4817,13 +4825,13 @@
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-16.md",
+    "digest": "Job_Search_Digest_2026-12-17.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Rejected: iwoca Staff Backend Engineer Ledger Platform, London"
+      "Rejected: bunch  Backend Engineer, Berlin"
     ]
   },
-  "generated_at": "2026-12-16T08:18+07:00",
-  "generated_ict": "Wed 16 Dec 2026, 8:18 AM ICT",
-  "hash": "439d455f4c3c4533"
+  "generated_at": "2026-12-17T08:14+07:00",
+  "generated_ict": "Thu 17 Dec 2026, 8:14 AM ICT",
+  "hash": "e942c6b1447a554b"
 }
