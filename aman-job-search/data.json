@@ -9330,6 +9330,90 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-17"
+    },
+    {
+      "n": 778,
+      "company": "Precisely",
+      "role": "Senior Software Engineer II (Java Microservices)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 779,
+      "company": "Reltio",
+      "role": "Sr. Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 780,
+      "company": "Toast",
+      "role": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 781,
+      "company": "Pearson",
+      "role": "Senior Software Engineer - VTS",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Manual",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 782,
+      "company": "Standard Chartered",
+      "role": "Senior Developer - Java Development",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 783,
+      "company": "Digit Insurance",
+      "role": "Senior Software Engineer - Java",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 784,
+      "company": "Walmart Global Tech",
+      "role": "Staff, Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -9367,7 +9451,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T07:47+07:00",
-  "generated_label": "Thu 17 Dec 2026, 7:47 AM UTC+7",
-  "hash": "da9c215d0231c65d"
+  "generated_at": "2026-12-17T08:19+07:00",
+  "generated_label": "Thu 17 Dec 2026, 8:19 AM UTC+7",
+  "hash": "6600591e9aa2b4a8"
 }
