@@ -3589,7 +3589,7 @@
       "applied": "2026-12-05",
       "status": "rejected",
       "status_label": "Rejected",
-      "updated": "2026-12-17"
+      "updated": "2026-12-16"
     },
     {
       "n": 300,
@@ -4831,7 +4831,7 @@
       "Rejected: bunch  Backend Engineer, Berlin"
     ]
   },
-  "generated_at": "2026-12-17T08:14+07:00",
-  "generated_ict": "Thu 17 Dec 2026, 8:14 AM ICT",
-  "hash": "e942c6b1447a554b"
+  "generated_at": "2026-12-17T08:16+07:00",
+  "generated_ict": "Thu 17 Dec 2026, 8:16 AM ICT",
+  "hash": "fda9361cd9778d82"
 }
