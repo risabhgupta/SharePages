@@ -2075,9 +2075,9 @@
       "country": "Germany",
       "source": "Workday",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-16"
     },
     {
       "n": 174,
@@ -4690,7 +4690,7 @@
       "type": "interview",
       "start": "2026-12-18T17:00:00+07:00",
       "end": "2026-12-18T17:30:00+07:00",
-      "note": "Booked; calendar shows accepted. Calendar invitation 16 Dec 7:08 PM ICT"
+      "note": "Booked; Google Meet https://meet.google.com/pcn-pqzh-hko. Calendar invitation 16 Dec 7:08 PM ICT; invite says it isn't in your calendar yet and attendance is optional"
     },
     {
       "id": "veeam-coderpad",
@@ -4715,7 +4715,7 @@
       "id": "perk-intro-booked",
       "priority": "medium",
       "title": "Perk Senior Software Engineer (London): intro call booked Fri 18 Dec, 5:00 PM ICT",
-      "detail": "Calendar invitation from Perk Talent Acquisition, 16 Dec 7:08 PM ICT. Calendar shows accepted.",
+      "detail": "Calendar invitation from Perk Talent Acquisition, 16 Dec 7:08 PM ICT. Google Meet https://meet.google.com/pcn-pqzh-hko. The invite says it isn't in your calendar yet and your attendance is optional.",
       "due": "2026-12-18T17:00:00+07:00"
     },
     {
@@ -4724,12 +4724,6 @@
       "title": "BJAK Lead Engineer - AI Payments App: interview Fri 18 Dec, 1:30 PM ICT",
       "detail": "Calendar invite shows accepted. No new BJAK mail seen.",
       "due": "2026-12-18T13:30:00+07:00"
-    },
-    {
-      "id": "jet-update",
-      "priority": "medium",
-      "title": "Just Eat Takeaway Senior Java Software Engineer (Berlin): application update mail, 16 Dec 6:21 PM ICT",
-      "detail": "The mail says there is an update about your application. Its content was not read in today's digest; check it."
     },
     {
       "id": "google-oa",
@@ -4828,10 +4822,11 @@
     "digest": "Job_Search_Digest_2026-12-17.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Rejected: bunch  Backend Engineer, Berlin"
+      "Rejected: bunch  Backend Engineer, Berlin",
+      "Rejected: Just Eat Takeaway Senior Java Software Engineer, Berlin R_052086"
     ]
   },
-  "generated_at": "2026-12-17T08:16+07:00",
-  "generated_ict": "Thu 17 Dec 2026, 8:16 AM ICT",
-  "hash": "fda9361cd9778d82"
+  "generated_at": "2026-12-17T08:24+07:00",
+  "generated_ict": "Thu 17 Dec 2026, 8:24 AM ICT",
+  "hash": "49154d8108405c86"
 }
