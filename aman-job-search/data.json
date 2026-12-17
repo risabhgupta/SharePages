@@ -9726,6 +9726,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-17"
+    },
+    {
+      "n": 811,
+      "company": "LinkedIn",
+      "role": "Sr Software Engineer (Data)",
+      "location": "",
+      "country": "Not stated",
+      "source": "submitted",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "note: Microsoft end date entered 01/31/2024 (day assumed)",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -9763,7 +9775,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T19:49+07:00",
-  "generated_label": "Thu 17 Dec 2026, 7:49 PM UTC+7",
-  "hash": "116ff19772ad1712"
+  "generated_at": "2026-12-17T20:50+07:00",
+  "generated_label": "Thu 17 Dec 2026, 8:50 PM UTC+7",
+  "hash": "9c3b38987a4cb5e4"
 }
