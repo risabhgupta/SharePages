@@ -9268,7 +9268,7 @@
       "source": "Lever",
       "applied": "2026-12-17",
       "status": "submitted",
-      "status_label": "Held",
+      "status_label": "Held (superseded below)",
       "updated": "2026-12-17"
     },
     {
@@ -9281,6 +9281,18 @@
       "applied": "2026-12-17",
       "status": "submitted",
       "status_label": "Held",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 774,
+      "company": "Scaleway",
+      "role": "Senior Software Engineer - Kubernetes Specialist",
+      "location": "Paris",
+      "country": "France",
+      "source": "Lever",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Held (superseded below)",
       "updated": "2026-12-17"
     }
   ],
@@ -9319,7 +9331,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T06:48+07:00",
-  "generated_label": "Thu 17 Dec 2026, 6:48 AM UTC+7",
-  "hash": "8e1805b54d25564c"
+  "generated_at": "2026-12-17T07:10+07:00",
+  "generated_label": "Thu 17 Dec 2026, 7:10 AM UTC+7",
+  "hash": "a202d7357a018419"
 }
