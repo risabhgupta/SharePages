@@ -9519,8 +9519,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -9557,6 +9557,30 @@
       "applied": "2026-12-17",
       "status": "acknowledged",
       "status_label": "Acknowledged",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 797,
+      "company": "PayPal",
+      "role": "Senior Software Engineer - Python",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 798,
+      "company": "Tesco",
+      "role": "Software Development Engineer II",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Need account",
       "updated": "2026-12-17"
     }
   ],
@@ -9595,7 +9619,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T13:35+07:00",
-  "generated_label": "Thu 17 Dec 2026, 1:35 PM UTC+7",
-  "hash": "52e6029898942467"
+  "generated_at": "2026-12-17T14:13+07:00",
+  "generated_label": "Thu 17 Dec 2026, 2:13 PM UTC+7",
+  "hash": "8e56b888f80dda92"
 }
