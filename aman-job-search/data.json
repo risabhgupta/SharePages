@@ -7971,8 +7971,8 @@
       "country": "Spain",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -9823,7 +9823,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-17T22:17+07:00",
-  "generated_label": "Thu 17 Dec 2026, 10:17 PM UTC+7",
-  "hash": "778f626c4e1cd859"
+  "generated_at": "2026-12-17T22:24+07:00",
+  "generated_label": "Thu 17 Dec 2026, 10:24 PM UTC+7",
+  "hash": "4eb556811208c236"
 }
