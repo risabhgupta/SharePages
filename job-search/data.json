@@ -1979,8 +1979,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-11-30",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-11-30"
     },
     {
@@ -4670,6 +4670,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-06"
+    },
+    {
+      "n": 390,
+      "company": "UiPath",
+      "role": "Senior Software Engineer, Bengaluru (Maestro)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-17"
+    },
+    {
+      "n": 391,
+      "company": "GE Vernova",
+      "role": "Staff AI Software Engineer, Bengaluru",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-17",
+      "status": "submitted",
+      "status_label": "Submitted, awaiting",
+      "updated": "2026-12-17"
     }
   ],
   "upcoming": [
@@ -4738,26 +4762,6 @@
       "detail": "The invite gives no deadline; check the expiry on the Canditech page. No completion mail found."
     },
     {
-      "id": "citi",
-      "priority": "medium",
-      "title": "Citi Software Engineering Lead, GenAI Platforms (Bengaluru): submitted; Workday \"Complete Questionnaire\" task waiting",
-      "detail": "Citi sent the task on 6 Dec, 3:52 PM IST. Sign in to Citi Workday to complete it.",
-      "since": "2026-12-06"
-    },
-    {
-      "id": "anyvan",
-      "priority": "medium",
-      "title": "AnyVan Senior Software Engineer (London): suitability disclosure question needs your answer",
-      "detail": "Waiting on your Yes or No.",
-      "since": "2026-12-06"
-    },
-    {
-      "id": "scalable",
-      "priority": "low",
-      "title": "Scalable Capital: which role are the requested documents for?",
-      "detail": "The Banking Payments application was rejected on 30 Nov, so please confirm."
-    },
-    {
       "id": "login-roles",
       "priority": "low",
       "title": "Roles blocked on your own sign-in: Delta Technology Hub, Teradata, Visa REF090926W, JioStar, Apple, Bank of America SG, OCBC",
@@ -4776,24 +4780,10 @@
       "detail": "Japan, excluded by default. No reply will be sent."
     },
     {
-      "id": "gevernova-staff-ai",
-      "priority": "medium",
-      "title": "GE Vernova Staff AI Software Engineer (Bengaluru): new Workday account needed",
-      "detail": "Needs a secure account sign-up on the GE Vernova careers site before applying. Say \"skip GE Vernova\" to drop it.",
-      "since": "2026-12-06"
-    },
-    {
       "id": "macquarie-java",
       "priority": "medium",
       "title": "Macquarie Manager - Java Developer (Hyderabad): new careers account needed",
       "detail": "Needs a new Macquarie careers account before applying. The posting asks for more years than you have; say \"skip Macquarie\" to drop it.",
-      "since": "2026-12-06"
-    },
-    {
-      "id": "uipath-consent",
-      "priority": "medium",
-      "title": "UiPath Senior Software Engineer (Bengaluru): interview-recording consent question",
-      "detail": "The form asks whether interviews may be recorded (Yes or opt out). Not yet approved for this employer; reply Yes or opt out.",
       "since": "2026-12-06"
     },
     {
@@ -4813,16 +4803,17 @@
   "resolved_actions": [],
   "sources": {
     "digest": "Job_Search_Digest_2026-12-17.md",
-    "tracker_rows_added_after_digest": 0,
+    "tracker_rows_added_after_digest": 2,
     "tracker_status_changes": [
       "Rejected: bunch  Backend Engineer, Berlin",
       "Rejected: Just Eat Takeaway Senior Java Software Engineer, Berlin R_052086",
       "Rejected: Monzo Senior Backend Engineer, London",
       "Closed: Equinix Senior Staff Engineer / Java AI, Bangalore JR-164822",
-      "Rejected: Pure Storage  Member of Technical Staff - Site Reliability Engineering, Bengaluru"
+      "Rejected: Pure Storage  Member of Technical Staff - Site Reliability Engineering, Bengaluru",
+      "Rejected: Scalable Capital  Kotlin/Java SWE - Clearing & Settlement, Berlin"
     ]
   },
-  "generated_at": "2026-12-17T21:25+05:30",
-  "generated_ict": "Thu 17 Dec 2026, 9:25 PM IST",
-  "hash": "95bcf614a29f86ca"
+  "generated_at": "2026-12-17T21:55+05:30",
+  "generated_ict": "Thu 17 Dec 2026, 9:55 PM IST",
+  "hash": "586657ad44fafc2c"
 }
