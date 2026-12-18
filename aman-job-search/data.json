@@ -7911,8 +7911,8 @@
       "country": "Portugal",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -11055,8 +11055,56 @@
       "country": "Portugal",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 922,
+      "company": "NICE",
+      "role": "Software Engineer (Business Intelligence)",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 923,
+      "company": "NielsenIQ",
+      "role": "Full Stack Software Engineer",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 924,
+      "company": "Grafana Labs",
+      "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML",
+      "location": "Ireland",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 925,
+      "company": "Endava",
+      "role": "Platform Engineer - DevOps",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-18"
     }
   ],
@@ -11095,7 +11143,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T22:53+07:00",
-  "generated_label": "Fri 18 Dec 2026, 10:53 PM UTC+7",
-  "hash": "e76791511a6405b9"
+  "generated_at": "2026-12-18T23:26+07:00",
+  "generated_label": "Fri 18 Dec 2026, 11:26 PM UTC+7",
+  "hash": "5081b79d6f87c2b6"
 }
