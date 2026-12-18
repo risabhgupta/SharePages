@@ -10863,6 +10863,54 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 906,
+      "company": "Capco",
+      "role": "Senior Java Backend - Pune",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 907,
+      "company": "Capco",
+      "role": "AI/ML Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 908,
+      "company": "Bosch Group",
+      "role": "Senior Full-Stack Software Engineer (w/m/div.)",
+      "location": "Germany",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 909,
+      "company": "Vonage",
+      "role": "Full Stack Software Engineer (Java/Vue.JS)",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-18"
@@ -10903,7 +10951,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T20:13+07:00",
-  "generated_label": "Fri 18 Dec 2026, 8:13 PM UTC+7",
-  "hash": "ad9ba7fc93bbcefa"
+  "generated_at": "2026-12-18T20:43+07:00",
+  "generated_label": "Fri 18 Dec 2026, 8:43 PM UTC+7",
+  "hash": "ce1c512ccd451ce1"
 }
