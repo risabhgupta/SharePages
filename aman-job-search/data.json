@@ -9219,8 +9219,8 @@
       "country": "France",
       "source": "Ashby",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -11007,8 +11007,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-18"
     }
   ],
@@ -11047,7 +11047,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T21:49+07:00",
-  "generated_label": "Fri 18 Dec 2026, 9:49 PM UTC+7",
-  "hash": "9b65eebfa25a8112"
+  "generated_at": "2026-12-18T22:23+07:00",
+  "generated_label": "Fri 18 Dec 2026, 10:23 PM UTC+7",
+  "hash": "e44448577298ff39"
 }
