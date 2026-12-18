@@ -11211,6 +11211,54 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 935,
+      "company": "NielsenIQ",
+      "role": "MLOps Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 936,
+      "company": "Thoughtworks",
+      "role": "Solution Architect - Data & AI",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 937,
+      "company": "Delivery Hero (efood)",
+      "role": "Software Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 938,
+      "company": "Coinbase",
+      "role": "Senior Software Engineer, Consumer - Onboarding",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-18"
@@ -11249,9 +11297,17 @@
       "auto": true
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "id": "handoff-openai-applied-ai-plugins-2026-12-18",
+      "priority": "low",
+      "title": "OpenAI Applied AI Engineer, Plugins (London, UK): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": null
+    }
+  ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T00:21+07:00",
-  "generated_label": "Sat 19 Dec 2026, 12:21 AM UTC+7",
-  "hash": "68af28fa1556b5da"
+  "generated_at": "2026-12-19T00:50+07:00",
+  "generated_label": "Sat 19 Dec 2026, 12:50 AM UTC+7",
+  "hash": "0f0dcedfdec4e6af"
 }
