@@ -59,9 +59,9 @@
       "country": "Not stated",
       "source": "Company site",
       "applied": "2026-11-20",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-11-20"
+      "status": "closed",
+      "status_label": "Closed",
+      "updated": "2026-12-18"
     },
     {
       "n": 6,
@@ -2136,7 +2136,7 @@
       "source": "Workday",
       "applied": "2026-12-02",
       "status": "closed",
-      "status_label": "Closed",
+      "status_label": "Closed (position cancelled)",
       "updated": "2026-12-17"
     },
     {
@@ -4679,8 +4679,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-17",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-17"
     },
     {
@@ -4691,8 +4691,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-17",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-17"
     }
   ],
@@ -4802,18 +4802,13 @@
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-17.md",
-    "tracker_rows_added_after_digest": 2,
+    "digest": "Job_Search_Digest_2026-12-18.md",
+    "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Rejected: bunch  Backend Engineer, Berlin",
-      "Rejected: Just Eat Takeaway Senior Java Software Engineer, Berlin R_052086",
-      "Rejected: Monzo Senior Backend Engineer, London",
-      "Closed: Equinix Senior Staff Engineer / Java AI, Bangalore JR-164822",
-      "Rejected: Pure Storage  Member of Technical Staff - Site Reliability Engineering, Bengaluru",
-      "Rejected: Scalable Capital  Kotlin/Java SWE - Clearing & Settlement, Berlin"
+      "Closed: Amazon role 10608525, Sr Software Development Engineer, AWS IoT Fleet Management"
     ]
   },
-  "generated_at": "2026-12-17T21:55+05:30",
-  "generated_ict": "Thu 17 Dec 2026, 9:55 PM IST",
-  "hash": "586657ad44fafc2c"
+  "generated_at": "2026-12-18T06:41+05:30",
+  "generated_ict": "Fri 18 Dec 2026, 6:41 AM IST",
+  "hash": "3a7a0745fbe51e1c"
 }
