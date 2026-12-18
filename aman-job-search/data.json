@@ -10818,6 +10818,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-18"
+    },
+    {
+      "n": 902,
+      "company": "Capco",
+      "role": "Java Full Stack Developer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 903,
+      "company": "Bosch Group",
+      "role": "Fullstack (Java) Developer",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 904,
+      "company": "Elastic",
+      "role": "Senior Software Engineer - Agent Framework",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 905,
+      "company": "GitLab",
+      "role": "Senior Backend Engineer",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
     }
   ],
   "upcoming": [
@@ -10855,7 +10903,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T19:51+07:00",
-  "generated_label": "Fri 18 Dec 2026, 7:51 PM UTC+7",
-  "hash": "2344003ad40c47ac"
+  "generated_at": "2026-12-18T20:13+07:00",
+  "generated_label": "Fri 18 Dec 2026, 8:13 PM UTC+7",
+  "hash": "ad9ba7fc93bbcefa"
 }
