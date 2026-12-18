@@ -11247,8 +11247,8 @@
       "country": "Not stated",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -11310,6 +11310,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-18"
+    },
+    {
+      "n": 943,
+      "company": "InMobi",
+      "role": "SDE IV - Engineering",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 944,
+      "company": "Wise",
+      "role": "Senior Software Engineer - Risk & Control Governance team",
+      "location": "Tallinn",
+      "country": "Estonia",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 945,
+      "company": "Delivery Hero (Glovo)",
+      "role": "Data Analytics Engineer II",
+      "location": "Barcelona",
+      "country": "Spain",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 946,
+      "company": "Perplexity",
+      "role": "Member of Technical Staff (Detection & Response Engineer)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -11355,7 +11403,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T01:53+07:00",
-  "generated_label": "Sat 19 Dec 2026, 1:53 AM UTC+7",
-  "hash": "5f9bbf147179ba93"
+  "generated_at": "2026-12-19T01:54+07:00",
+  "generated_label": "Sat 19 Dec 2026, 1:54 AM UTC+7",
+  "hash": "8adcec18540c3602"
 }
