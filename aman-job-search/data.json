@@ -11313,6 +11313,18 @@
     },
     {
       "n": 943,
+      "company": "Nightfall AI",
+      "role": "Senior Backend Engineer, AI Platform",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 944,
       "company": "InMobi",
       "role": "SDE IV - Engineering",
       "location": "India",
@@ -11324,7 +11336,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 944,
+      "n": 945,
       "company": "Wise",
       "role": "Senior Software Engineer - Risk & Control Governance team",
       "location": "Tallinn",
@@ -11336,7 +11348,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 945,
+      "n": 946,
       "company": "Delivery Hero (Glovo)",
       "role": "Data Analytics Engineer II",
       "location": "Barcelona",
@@ -11348,7 +11360,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 946,
+      "n": 947,
       "company": "Perplexity",
       "role": "Member of Technical Staff (Detection & Response Engineer)",
       "location": "London",
@@ -11360,7 +11372,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 947,
+      "n": 948,
       "company": "ServiceTitan",
       "role": "Senior Software Engineer, Data Platform",
       "location": "Bengaluru",
@@ -11372,7 +11384,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 948,
+      "n": 949,
       "company": "Bugcrowd",
       "role": "Staff Software Engineer",
       "location": "India",
@@ -11384,7 +11396,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 949,
+      "n": 950,
       "company": "Navan",
       "role": "Staff Software Engineer",
       "location": "Bengaluru",
@@ -11396,19 +11408,19 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 950,
+      "n": 951,
       "company": "Cognite",
       "role": "Data Engineer",
       "location": "Germany",
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     },
     {
-      "n": 951,
+      "n": 952,
       "company": "OpenAI",
       "role": "Applied AI Engineer, Plugins",
       "location": "London",
@@ -11420,7 +11432,7 @@
       "updated": "2026-12-19"
     },
     {
-      "n": 952,
+      "n": 953,
       "company": "Bandwidth",
       "role": "Sr. Software Engineer (Messaging Provisioning)",
       "location": "",
@@ -11429,6 +11441,18 @@
       "applied": "2026-12-19",
       "status": "submitted",
       "status_label": "Held",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 954,
+      "company": "Truecaller",
+      "role": "Senior Software Engineer, Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     }
   ],
@@ -11475,7 +11499,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T02:31+07:00",
-  "generated_label": "Sat 19 Dec 2026, 2:31 AM UTC+7",
-  "hash": "3fecf8db7e7d53b2"
+  "generated_at": "2026-12-19T02:40+07:00",
+  "generated_label": "Sat 19 Dec 2026, 2:40 AM UTC+7",
+  "hash": "26924481b69525a2"
 }
