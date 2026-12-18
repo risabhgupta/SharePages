@@ -9051,8 +9051,8 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -11010,6 +11010,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-18"
+    },
+    {
+      "n": 918,
+      "company": "DeliveryHero",
+      "role": "Engineer II Backend (Quick Commerce - Content)",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 919,
+      "company": "Thoughtworks",
+      "role": "Service Reliability Engineer Lead",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 920,
+      "company": "Bosch Group",
+      "role": "Data Engineer – Cybersecurity & AI (F/M)",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 921,
+      "company": "PagerDuty",
+      "role": "System Engineer II",
+      "location": "Lisbon",
+      "country": "Portugal",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
     }
   ],
   "upcoming": [
@@ -11047,7 +11095,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T22:23+07:00",
-  "generated_label": "Fri 18 Dec 2026, 10:23 PM UTC+7",
-  "hash": "e44448577298ff39"
+  "generated_at": "2026-12-18T22:53+07:00",
+  "generated_label": "Fri 18 Dec 2026, 10:53 PM UTC+7",
+  "hash": "e76791511a6405b9"
 }
