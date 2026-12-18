@@ -135,8 +135,8 @@
       "country": "India",
       "source": "ATS discovery 2026-12-06",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-06"
     },
     {
@@ -10386,6 +10386,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-18"
+    },
+    {
+      "n": 866,
+      "company": "PhonePe",
+      "role": "Software Engineer, Backend (7 to 10 years)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 867,
+      "company": "PhonePe",
+      "role": "Software Engineer, Backend (5 to 7 years)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 868,
+      "company": "Sixt",
+      "role": "(Senior) AI Engineer Pricing & Yield Management (m/w/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 869,
+      "company": "SAP",
+      "role": "Senior Cloud-Native Developer (f/m/d) SAP Business AI Platform Foundation",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
     }
   ],
   "upcoming": [
@@ -10423,7 +10471,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T15:18+07:00",
-  "generated_label": "Fri 18 Dec 2026, 3:18 PM UTC+7",
-  "hash": "f702d877fd2df725"
+  "generated_at": "2026-12-18T15:52+07:00",
+  "generated_label": "Fri 18 Dec 2026, 3:52 PM UTC+7",
+  "hash": "53466c345d30702d"
 }
