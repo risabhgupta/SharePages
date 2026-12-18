@@ -11787,8 +11787,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     },
     {
@@ -11799,8 +11799,32 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 984,
+      "company": "AlphaSense India",
+      "role": "Senior Software Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 985,
+      "company": "Faculty",
+      "role": "Senior Software Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     }
   ],
@@ -11847,7 +11871,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T05:52+07:00",
-  "generated_label": "Sat 19 Dec 2026, 5:52 AM UTC+7",
-  "hash": "7d57152527ef194d"
+  "generated_at": "2026-12-19T06:18+07:00",
+  "generated_label": "Sat 19 Dec 2026, 6:18 AM UTC+7",
+  "hash": "290c80c4a5331468"
 }
