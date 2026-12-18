@@ -5271,8 +5271,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-13",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-13"
     },
     {
@@ -10107,8 +10107,56 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 843,
+      "company": "SAP",
+      "role": "Senior Data and Applied Scientist",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 844,
+      "company": "Sixt",
+      "role": "Staff MLOps Engineer (m/f/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 845,
+      "company": "NielsenIQ",
+      "role": "Senior BI, Data & AI Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 846,
+      "company": "BoschGroup",
+      "role": "[BD] DevOps / Platform Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Held",
       "updated": "2026-12-18"
     }
   ],
@@ -10147,7 +10195,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T12:22+07:00",
-  "generated_label": "Fri 18 Dec 2026, 12:22 PM UTC+7",
-  "hash": "296321d039a8bbbf"
+  "generated_at": "2026-12-18T12:50+07:00",
+  "generated_label": "Fri 18 Dec 2026, 12:50 PM UTC+7",
+  "hash": "b63e7d36eacf2e79"
 }
