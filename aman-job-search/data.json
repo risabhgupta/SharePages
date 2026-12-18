@@ -9903,8 +9903,8 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10062,6 +10062,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-18"
+    },
+    {
+      "n": 839,
+      "company": "Sixt",
+      "role": "(Senior) AI Engineer Pricing & Yield Management (m/f/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 840,
+      "company": "SAP",
+      "role": "Senior Platform Engineering Specialist with ML/AI background for HANA Cloud Provisioning and HA/DR (m/f/d)",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 841,
+      "company": "SAP",
+      "role": "Senior Data Engineer (f/m/d) for Applied Research",
+      "location": "Germany",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 842,
+      "company": "Sixt",
+      "role": "Senior Full Stack Engineer — Fleet Management (m/f/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
     }
   ],
   "upcoming": [
@@ -10099,7 +10147,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T11:49+07:00",
-  "generated_label": "Fri 18 Dec 2026, 11:49 AM UTC+7",
-  "hash": "fa8fdecd823264b2"
+  "generated_at": "2026-12-18T12:22+07:00",
+  "generated_label": "Fri 18 Dec 2026, 12:22 PM UTC+7",
+  "hash": "296321d039a8bbbf"
 }
