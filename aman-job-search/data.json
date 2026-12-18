@@ -11343,8 +11343,8 @@
       "country": "Spain",
       "source": "SmartRecruiters",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     },
     {
@@ -11354,6 +11354,78 @@
       "location": "London",
       "country": "United Kingdom",
       "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 947,
+      "company": "ServiceTitan",
+      "role": "Senior Software Engineer, Data Platform",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 948,
+      "company": "Bugcrowd",
+      "role": "Staff Software Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 949,
+      "company": "Navan",
+      "role": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 950,
+      "company": "Cognite",
+      "role": "Data Engineer",
+      "location": "Germany",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 951,
+      "company": "OpenAI",
+      "role": "Applied AI Engineer, Plugins",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 952,
+      "company": "Bandwidth",
+      "role": "Sr. Software Engineer (Messaging Provisioning)",
+      "location": "",
+      "country": "Not stated",
+      "source": "Greenhouse",
       "applied": "2026-12-19",
       "status": "submitted",
       "status_label": "Held",
@@ -11403,7 +11475,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T01:54+07:00",
-  "generated_label": "Sat 19 Dec 2026, 1:54 AM UTC+7",
-  "hash": "8adcec18540c3602"
+  "generated_at": "2026-12-19T02:31+07:00",
+  "generated_label": "Sat 19 Dec 2026, 2:31 AM UTC+7",
+  "hash": "3fecf8db7e7d53b2"
 }
