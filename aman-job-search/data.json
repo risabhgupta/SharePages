@@ -11754,6 +11754,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 980,
+      "company": "Deliveroo",
+      "role": "Staff Software Engineer- (Market Accelerator)",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 981,
+      "company": "Isomorphic Labs",
+      "role": "Senior Software Engineer (Data Governance)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 982,
+      "company": "Affirm",
+      "role": "Senior Software Engineer, Backend (Identity International)",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 983,
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Trusted Agentic Development",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -11799,7 +11847,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T05:21+07:00",
-  "generated_label": "Sat 19 Dec 2026, 5:21 AM UTC+7",
-  "hash": "05eb512b46ba01d5"
+  "generated_at": "2026-12-19T05:52+07:00",
+  "generated_label": "Sat 19 Dec 2026, 5:52 AM UTC+7",
+  "hash": "7d57152527ef194d"
 }
