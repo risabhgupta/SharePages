@@ -11826,6 +11826,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 986,
+      "company": "EarnIn",
+      "role": "Senior Applied AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 987,
+      "company": "Elastic",
+      "role": "Senior Software Engineer - Agent Framework",
+      "location": "",
+      "country": "Not stated",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 988,
+      "company": "Tailscale",
+      "role": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -11871,7 +11907,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T06:18+07:00",
-  "generated_label": "Sat 19 Dec 2026, 6:18 AM UTC+7",
-  "hash": "290c80c4a5331468"
+  "generated_at": "2026-12-19T06:45+07:00",
+  "generated_label": "Sat 19 Dec 2026, 6:45 AM UTC+7",
+  "hash": "60ca351de955a8a7"
 }
