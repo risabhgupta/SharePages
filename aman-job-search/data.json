@@ -11679,8 +11679,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     },
     {
@@ -11717,6 +11717,42 @@
       "applied": "2026-12-19",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 977,
+      "company": "GitLab",
+      "role": "Senior Backend Engineer, GitLab Orbit",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 978,
+      "company": "Elastic",
+      "role": "Principal Software Engineer - Search Infra - Elasticsearch",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 979,
+      "company": "Oscilar",
+      "role": "Senior Software Engineer - Backend (India)",
+      "location": "India",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     }
   ],
@@ -11763,7 +11799,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T04:49+07:00",
-  "generated_label": "Sat 19 Dec 2026, 4:49 AM UTC+7",
-  "hash": "fe035292e1c7fd4a"
+  "generated_at": "2026-12-19T05:21+07:00",
+  "generated_label": "Sat 19 Dec 2026, 5:21 AM UTC+7",
+  "hash": "05eb512b46ba01d5"
 }
