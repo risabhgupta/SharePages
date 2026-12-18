@@ -10959,6 +10959,54 @@
       "country": "Poland",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 914,
+      "company": "Bosch Group",
+      "role": "Senior Fullstack Developer",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 915,
+      "company": "NICE",
+      "role": "Software Engineer, CX",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 916,
+      "company": "Elastic",
+      "role": "Senior Software Engineer, AI Observability",
+      "location": "Spain",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 917,
+      "company": "NICE",
+      "role": "Software Engineer, CX",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-18",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-18"
@@ -10999,7 +11047,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T21:25+07:00",
-  "generated_label": "Fri 18 Dec 2026, 9:25 PM UTC+7",
-  "hash": "ecdb36e81c3e84e4"
+  "generated_at": "2026-12-18T21:49+07:00",
+  "generated_label": "Fri 18 Dec 2026, 9:49 PM UTC+7",
+  "hash": "9b65eebfa25a8112"
 }
