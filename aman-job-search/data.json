@@ -6519,8 +6519,8 @@
       "country": "India",
       "source": "Wellfound",
       "applied": "2026-12-14",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-14"
     },
     {
@@ -9846,6 +9846,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-18"
+    },
+    {
+      "n": 821,
+      "company": "SAP",
+      "role": "Java Backend Developer (AI)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 822,
+      "company": "SAP",
+      "role": "Senior Machine Learning Engineer - INT ABS – API Business Services",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-18"
+    },
+    {
+      "n": 823,
+      "company": "SAP",
+      "role": "Senior Forward Deployed AI Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-18",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-18"
     }
   ],
   "upcoming": [
@@ -9883,7 +9919,7 @@
   ],
   "actions": [],
   "resolved_actions": [],
-  "generated_at": "2026-12-18T09:15+07:00",
-  "generated_label": "Fri 18 Dec 2026, 9:15 AM UTC+7",
-  "hash": "30f52871b012c98b"
+  "generated_at": "2026-12-18T09:53+07:00",
+  "generated_label": "Fri 18 Dec 2026, 9:53 AM UTC+7",
+  "hash": "2e5366a7d73de6b2"
 }
