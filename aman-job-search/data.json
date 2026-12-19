@@ -10815,8 +10815,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -12306,6 +12306,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1026,
+      "company": "PayPal",
+      "role": "Sr Software Engineer, Python",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1027,
+      "company": "ServiceTitan",
+      "role": "Staff Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1028,
+      "company": "Flix",
+      "role": "Senior DevOps / Cloud Infrastructure Engineer",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1029,
+      "company": "ElevenLabs",
+      "role": "Data Engineer",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12351,7 +12399,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T15:55+07:00",
-  "generated_label": "Sat 19 Dec 2026, 3:55 PM UTC+7",
-  "hash": "31ac95b3c6738c5a"
+  "generated_at": "2026-12-19T16:20+07:00",
+  "generated_label": "Sat 19 Dec 2026, 4:20 PM UTC+7",
+  "hash": "9b70ca74f7db6691"
 }
