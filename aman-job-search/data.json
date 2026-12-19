@@ -5151,8 +5151,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-13",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-13"
     },
     {
@@ -7623,8 +7623,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "rejected",
-      "status_label": "Rejected",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -7875,8 +7875,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "rejected",
-      "status_label": "Rejected",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-16"
     },
     {
@@ -8199,8 +8199,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -8955,8 +8955,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -10491,8 +10491,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10503,8 +10503,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -12027,7 +12027,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T08:17+07:00",
-  "generated_label": "Sat 19 Dec 2026, 8:17 AM UTC+7",
-  "hash": "e00d41c370473fee"
+  "generated_at": "2026-12-19T08:25+07:00",
+  "generated_label": "Sat 19 Dec 2026, 8:25 AM UTC+7",
+  "hash": "bfdeb58a89869a80"
 }
