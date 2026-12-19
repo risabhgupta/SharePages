@@ -12234,6 +12234,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1020,
+      "company": "Airwallex",
+      "role": "Engineering Lead, Billing",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1021,
+      "company": "OpenAI",
+      "role": "Technical Enablement Lead, AI Deployment, EMEA",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12279,7 +12303,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T14:48+07:00",
-  "generated_label": "Sat 19 Dec 2026, 2:48 PM UTC+7",
-  "hash": "3842f86de456017e"
+  "generated_at": "2026-12-19T14:50+07:00",
+  "generated_label": "Sat 19 Dec 2026, 2:50 PM UTC+7",
+  "hash": "668e734e17da4391"
 }
