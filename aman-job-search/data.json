@@ -13122,6 +13122,66 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1094,
+      "company": "SonicWall",
+      "role": "Principal Data Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1095,
+      "company": "Tide",
+      "role": "Staff Software Engineer, AI Foundations",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1096,
+      "company": "Lovable",
+      "role": "Tech Lead, Applied AI",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1097,
+      "company": "Thoughtworks",
+      "role": "Service Reliability Engineer Senior",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1098,
+      "company": "UiPath",
+      "role": "Principal Forward Deployed Engineer",
+      "location": "Paris",
+      "country": "France",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13167,7 +13227,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T04:24+07:00",
-  "generated_label": "Sun 20 Dec 2026, 4:24 AM UTC+7",
-  "hash": "b4cc055399fac0da"
+  "generated_at": "2026-12-20T04:49+07:00",
+  "generated_label": "Sun 20 Dec 2026, 4:49 AM UTC+7",
+  "hash": "735393a5ea7d4d55"
 }
