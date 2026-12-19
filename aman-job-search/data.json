@@ -12462,6 +12462,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1039,
+      "company": "Logz.io",
+      "role": "Senior Backend Engineer: Product Application Team",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Lever",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1040,
+      "company": "Oracle",
+      "role": "Senior Platform Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1041,
+      "company": "Oracle",
+      "role": "Senior Data Systems Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12507,7 +12543,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T20:33+07:00",
-  "generated_label": "Sat 19 Dec 2026, 8:33 PM UTC+7",
-  "hash": "276fb7ea41aad325"
+  "generated_at": "2026-12-19T20:47+07:00",
+  "generated_label": "Sat 19 Dec 2026, 8:47 PM UTC+7",
+  "hash": "8a57500aea4b126f"
 }
