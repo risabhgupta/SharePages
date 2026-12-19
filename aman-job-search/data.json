@@ -13182,6 +13182,78 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1099,
+      "company": "ixigo",
+      "role": "Technical Lead (Voice AI)",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1100,
+      "company": "Databricks",
+      "role": "Evergreen - AI Engineer, AI FDE",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1101,
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1102,
+      "company": "Nebius",
+      "role": "Site Reliability Engineer SRE - Agentic Search",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1103,
+      "company": "HelloFresh",
+      "role": "Senior Data Product Engineer",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1104,
+      "company": "Zopa",
+      "role": "Senior Platform Engineer - DevX",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Lever",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13227,7 +13299,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T04:49+07:00",
-  "generated_label": "Sun 20 Dec 2026, 4:49 AM UTC+7",
-  "hash": "735393a5ea7d4d55"
+  "generated_at": "2026-12-20T05:34+07:00",
+  "generated_label": "Sun 20 Dec 2026, 5:34 AM UTC+7",
+  "hash": "ccce66c270b2bb11"
 }
