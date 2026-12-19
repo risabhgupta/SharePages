@@ -60,7 +60,7 @@
       "source": "Company site",
       "applied": "2026-11-20",
       "status": "closed",
-      "status_label": "Closed",
+      "status_label": "Closed (position no longer available)",
       "updated": "2026-12-18"
     },
     {
@@ -1067,9 +1067,9 @@
       "country": "Singapore",
       "source": "Workday",
       "applied": "2026-11-21",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-11-21"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-18"
     },
     {
       "n": 90,
@@ -2243,9 +2243,9 @@
       "country": "India",
       "source": "Company site",
       "applied": "2026-12-03",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-03"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-19"
     },
     {
       "n": 188,
@@ -3287,9 +3287,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-18"
     },
     {
       "n": 275,
@@ -4367,9 +4367,9 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-06",
-      "status": "interview",
-      "status_label": "Interview booked: 18 Dec 12:00 IST",
-      "updated": "2026-12-09"
+      "status": "assessment",
+      "status_label": "Assessment",
+      "updated": "2026-12-18"
     },
     {
       "n": 365,
@@ -4439,9 +4439,9 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-06",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-06"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-18"
     },
     {
       "n": 371,
@@ -4698,50 +4698,41 @@
   ],
   "upcoming": [
     {
-      "id": "auto-bjak-2026-12-18",
-      "company": "BJAK",
-      "title": "BJAK interview (Lead Engineer - AI Payments App (Singapore))",
-      "type": "interview",
-      "start": "2026-12-18T12:00:00+05:30",
-      "end": "2026-12-18T12:30:00+05:30",
-      "note": "Fri 18 Dec, 12:00-12:30 PM IST. Google Meet https://meet.google.com/aps-otcu-ozv. Calendar invite accepted; reminder mail 17 Dec 12:00 PM IST.",
-      "auto": true
-    },
-    {
-      "id": "perk-intro-call",
-      "company": "Perk",
-      "title": "Perk intro call (Senior Software Engineer - London)",
-      "type": "interview",
-      "start": "2026-12-18T15:30:00+05:30",
-      "end": "2026-12-18T16:00:00+05:30",
-      "note": "Fri 18 Dec, 3:30-4:00 PM IST with Alan Lyons (booked via Calendly). Google Meet https://meet.google.com/pcn-pqzh-hko. On your calendar; both attendees accepted."
-    },
-    {
       "id": "veeam-coderpad",
       "company": "Veeam",
       "title": "Veeam technical assessment (CoderPad)",
       "type": "assessment",
-      "start": "2026-12-21T15:06:00+05:30",
-      "end": "2026-12-21T15:06:00+05:30",
+      "start": "2026-12-21T16:36:00+07:00",
+      "end": "2026-12-21T16:36:00+07:00",
       "deadline": true,
       "approx": true,
-      "note": "New link 14 Dec 3:06 PM IST, available 7 days, so until about Mon 21 Dec 3:06 PM IST. Reminder 17 Dec 3:15 PM IST: not taken yet. About 40 minutes. Application status unclear (rejection 14 Dec vs re-sent test)."
+      "note": "New link 14 Dec 4:36 PM ICT, available 7 days, so until about Mon 21 Dec 4:36 PM ICT (3:06 PM IST). Reminder 17 Dec 4:45 PM ICT: not taken yet. About 40 minutes. Application status unclear (rejection 14 Dec vs re-sent test)."
+    },
+    {
+      "id": "bjak-practical-exercise",
+      "company": "BJAK",
+      "title": "BJAK practical exercise (take-home), Lead Engineer - AI Payments App",
+      "type": "assessment",
+      "start": "2026-12-23T14:44:00+07:00",
+      "end": "2026-12-23T14:44:00+07:00",
+      "deadline": true,
+      "approx": true,
+      "note": "Sent 18 Dec 2:44 PM ICT (next stage after the 18 Dec interview). Submit within 5 calendar days of receiving the brief, so by about Wed 23 Dec 2:44 PM ICT (1:14 PM IST); BJAK will move the window if it doesn't work. GitHub repository, about 120 minutes of work, then a 30-minute review."
     }
   ],
   "actions": [
     {
-      "id": "perk-intro-booked",
-      "priority": "medium",
-      "title": "Perk Senior Software Engineer (London): intro call Fri 18 Dec, 3:30-4:00 PM IST",
-      "detail": "With Alan Lyons. Google Meet https://meet.google.com/pcn-pqzh-hko (booked via Calendly). On your calendar; both attendees accepted.",
-      "due": "2026-12-18T15:30:00+05:30"
+      "id": "bjak-practical-exercise",
+      "priority": "high",
+      "title": "BJAK Lead Engineer - AI Payments App: practical exercise (take-home), submit by about Wed 23 Dec, 2:44 PM ICT (1:14 PM IST)",
+      "detail": "BJAK sent the exercise 18 Dec, 2:44 PM ICT, inviting you to the next stage. Submit within 5 calendar days of receiving the brief; BJAK will move the window if it doesn't work. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review.",
+      "due": "2026-12-23T14:44:00+07:00"
     },
     {
-      "id": "bjak-accept",
-      "priority": "low",
-      "title": "BJAK Lead Engineer - AI Payments App: interview Fri 18 Dec, 12:00-12:30 PM IST",
-      "detail": "Google Meet https://meet.google.com/aps-otcu-ozv. Calendar invite accepted. BJAK reminder mail 17 Dec 12:00 PM IST.",
-      "due": "2026-12-18T12:00:00+05:30"
+      "id": "perk-intro-booked",
+      "priority": "high",
+      "title": "Perk Senior Software Engineer (London): intro call not held; book a new slot in the week commencing Mon 4 Jan 2027",
+      "detail": "You asked to reschedule on 18 Dec, 4:56 PM ICT. Perk replied 5:00 PM ICT: 18 Dec was the recruiter's last day; book something in the week commencing 4 Jan using the same Calendly link sent by Perk. No new slot booked."
     },
     {
       "id": "atob-cv-sent",
@@ -4789,7 +4780,7 @@
     {
       "id": "veeam-coderpad",
       "priority": "high",
-      "title": "Veeam technical assessment (CoderPad): still open until about Mon 21 Dec, 3:06 PM IST",
+      "title": "Veeam technical assessment (CoderPad): still open until about Mon 21 Dec, 4:36 PM ICT (3:06 PM IST)",
       "detail": "About 40 minutes. Reminder 17 Dec 3:15 PM IST says the test is not taken yet. Veeam also sent a rejection for Senior Software Engineer on 14 Dec and a candidate portal invite on 15 Dec, so the application status is unclear. Start it yourself.",
       "due": "2026-12-21T15:06:00+05:30"
     },
@@ -4802,13 +4793,17 @@
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-18.md",
+    "digest": "Job_Search_Digest_2026-12-19.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Closed: Amazon role 10608525, Sr Software Development Engineer, AWS IoT Fleet Management"
+      "Assessment: BJAK Lead Engineer - AI Payments App",
+      "Rejected: Lawhive Senior Platform Engineer",
+      "Rejected: Oracle Principal Application Software Engineer, Bengaluru",
+      "Rejected: Equinix Senior Staff SWE, Bangalore",
+      "Rejected: Visa Sr SW Engineer Singapore"
     ]
   },
-  "generated_at": "2026-12-18T06:41+05:30",
-  "generated_ict": "Fri 18 Dec 2026, 6:41 AM IST",
-  "hash": "3a7a0745fbe51e1c"
+  "generated_at": "2026-12-19T06:40+05:30",
+  "generated_ict": "Sat 19 Dec 2026, 6:40 AM IST",
+  "hash": "5fbab8570d813ced"
 }
