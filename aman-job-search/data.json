@@ -11907,8 +11907,32 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 993,
+      "company": "Addepar",
+      "role": "Software Engineer - Trading",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 994,
+      "company": "ServiceTitan",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     }
   ],
@@ -11955,7 +11979,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T07:19+07:00",
-  "generated_label": "Sat 19 Dec 2026, 7:19 AM UTC+7",
-  "hash": "98af8159c16d99fd"
+  "generated_at": "2026-12-19T07:48+07:00",
+  "generated_label": "Sat 19 Dec 2026, 7:48 AM UTC+7",
+  "hash": "6a34f363ec304d98"
 }
