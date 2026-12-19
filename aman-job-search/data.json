@@ -12402,6 +12402,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1034,
+      "company": "PayPal",
+      "role": "Staff ML Engineer, Foundation Models for Fraud and Risk",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1035,
+      "company": "PayPal",
+      "role": "Staff Machine Learning Engineer, Fraud (Crypto & Debit Card)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1036,
+      "company": "PayPal",
+      "role": "Staff Software Engineer, Python, AWS",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12447,7 +12483,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T19:25+07:00",
-  "generated_label": "Sat 19 Dec 2026, 7:25 PM UTC+7",
-  "hash": "6f25580f99d54860"
+  "generated_at": "2026-12-19T19:55+07:00",
+  "generated_label": "Sat 19 Dec 2026, 7:55 PM UTC+7",
+  "hash": "6dd6555228fd4ea1"
 }
