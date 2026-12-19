@@ -12954,6 +12954,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1080,
+      "company": "Parloa",
+      "role": "Principal Platform Engineer",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1081,
+      "company": "Faculty",
+      "role": "Senior Data Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1082,
+      "company": "Pure Storage (Everpure)",
+      "role": "Senior Software Engineer, Sizing & Metrics Services (SMS)",
+      "location": "Prague",
+      "country": "Czechia",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1083,
+      "company": "Datadog",
+      "role": "Staff Software Engineer - SRE",
+      "location": "Paris",
+      "country": "France",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -12999,7 +13047,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T02:49+07:00",
-  "generated_label": "Sun 20 Dec 2026, 2:49 AM UTC+7",
-  "hash": "7c6defb428ae49de"
+  "generated_at": "2026-12-20T03:18+07:00",
+  "generated_label": "Sun 20 Dec 2026, 3:18 AM UTC+7",
+  "hash": "d21fd84cd669f523"
 }
