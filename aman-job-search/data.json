@@ -12087,8 +12087,44 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1008,
+      "company": "Pure Storage (Everpure)",
+      "role": "Data Engineer for AI",
+      "location": "Prague",
+      "country": "Czechia",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1009,
+      "company": "Supercell",
+      "role": "Senior Machine Learning Engineer",
+      "location": "Helsinki",
+      "country": "Finland",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1010,
+      "company": "Hopper",
+      "role": "Staff Machine Learning Engineer, Pricing and Customization",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     }
   ],
@@ -12135,7 +12171,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T12:22+07:00",
-  "generated_label": "Sat 19 Dec 2026, 12:22 PM UTC+7",
-  "hash": "f3e9a9c917152910"
+  "generated_at": "2026-12-19T12:55+07:00",
+  "generated_label": "Sat 19 Dec 2026, 12:55 PM UTC+7",
+  "hash": "7b0ad88abe2d784d"
 }
