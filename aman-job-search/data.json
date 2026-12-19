@@ -13254,6 +13254,78 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1105,
+      "company": "Fastly",
+      "role": "Senior Site Reliability Engineer",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1106,
+      "company": "Pigment",
+      "role": "Senior GenAI Engineer - AI Backbone Community",
+      "location": "France",
+      "country": "France",
+      "source": "Lever",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1107,
+      "company": "Brevo",
+      "role": "Senior Platform Engineer - Data Storage",
+      "location": "Paris",
+      "country": "France",
+      "source": "Lever",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1108,
+      "company": "Planet Labs",
+      "role": "Senior Software Engineer, Platform",
+      "location": "Austria",
+      "country": "Austria",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1109,
+      "company": "LiveKit",
+      "role": "Staff Infrastructure Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1110,
+      "company": "Cognite",
+      "role": "Principal Software Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13299,7 +13371,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T05:34+07:00",
-  "generated_label": "Sun 20 Dec 2026, 5:34 AM UTC+7",
-  "hash": "ccce66c270b2bb11"
+  "generated_at": "2026-12-20T05:45+07:00",
+  "generated_label": "Sun 20 Dec 2026, 5:45 AM UTC+7",
+  "hash": "82ed06debb70c3c9"
 }
