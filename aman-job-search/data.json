@@ -12390,6 +12390,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1033,
+      "company": "PayPal",
+      "role": "Sr Software Engineer",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12435,7 +12447,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T18:55+07:00",
-  "generated_label": "Sat 19 Dec 2026, 6:55 PM UTC+7",
-  "hash": "7554be91c5ec0203"
+  "generated_at": "2026-12-19T19:25+07:00",
+  "generated_label": "Sat 19 Dec 2026, 7:25 PM UTC+7",
+  "hash": "6f25580f99d54860"
 }
