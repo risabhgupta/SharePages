@@ -12834,6 +12834,66 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1070,
+      "company": "Nasdaq",
+      "role": "Senior Data Engineer, Risk Technology",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1071,
+      "company": "NICE",
+      "role": "Senior Cloud SRE, CX",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1072,
+      "company": "Druva",
+      "role": "Senior Staff Software Engineer (Distributed Filesystem)",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1073,
+      "company": "Planet Labs",
+      "role": "Senior Software Engineer, Platform",
+      "location": "Austria",
+      "country": "Austria",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1074,
+      "company": "Truecaller",
+      "role": "Senior Staff Infrastructure Engineer",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -12879,7 +12939,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T01:47+07:00",
-  "generated_label": "Sun 20 Dec 2026, 1:47 AM UTC+7",
-  "hash": "5ffcfdb5ff67959f"
+  "generated_at": "2026-12-20T02:20+07:00",
+  "generated_label": "Sun 20 Dec 2026, 2:20 AM UTC+7",
+  "hash": "cd54a999909b83d1"
 }
