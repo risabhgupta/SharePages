@@ -12291,8 +12291,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-19"
     },
     {
@@ -12399,7 +12399,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T16:20+07:00",
-  "generated_label": "Sat 19 Dec 2026, 4:20 PM UTC+7",
-  "hash": "9b70ca74f7db6691"
+  "generated_at": "2026-12-19T17:40+07:00",
+  "generated_label": "Sat 19 Dec 2026, 5:40 PM UTC+7",
+  "hash": "9fef69b703469ca8"
 }
