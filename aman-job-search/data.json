@@ -12006,6 +12006,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1001,
+      "company": "ServiceTitan",
+      "role": "Senior Staff Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1002,
+      "company": "Flix",
+      "role": "Senior Cloud Infrastructure Engineer (m/f/d)",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1003,
+      "company": "Snowflake",
+      "role": "Principal Technical Architect, Frontier Engineering",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12051,7 +12087,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T10:57+07:00",
-  "generated_label": "Sat 19 Dec 2026, 10:57 AM UTC+7",
-  "hash": "43ba403cd25f82b8"
+  "generated_at": "2026-12-19T11:18+07:00",
+  "generated_label": "Sat 19 Dec 2026, 11:18 AM UTC+7",
+  "hash": "c208c0ecc48b87a0"
 }
