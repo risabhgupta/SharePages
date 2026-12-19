@@ -12774,6 +12774,66 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1065,
+      "company": "AlphaSense India",
+      "role": "Staff Engineer, Software",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1066,
+      "company": "Asana",
+      "role": "Senior Software Engineer, Search Infrastructure",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1067,
+      "company": "Zeta Global",
+      "role": "Senior Software Engineer, Data Platform",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1068,
+      "company": "DriveWealth",
+      "role": "Senior Data Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1069,
+      "company": "Plane",
+      "role": "Staff Software Engineer, Backend (Python)",
+      "location": "India",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -12819,7 +12879,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T00:12+07:00",
-  "generated_label": "Sun 20 Dec 2026, 12:12 AM UTC+7",
-  "hash": "ea19c32353261a5a"
+  "generated_at": "2026-12-20T01:47+07:00",
+  "generated_label": "Sun 20 Dec 2026, 1:47 AM UTC+7",
+  "hash": "5ffcfdb5ff67959f"
 }
