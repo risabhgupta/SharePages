@@ -13326,6 +13326,66 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1111,
+      "company": "Nebius",
+      "role": "Senior Software Developer: Inference Infrastructure",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1112,
+      "company": "Nebius",
+      "role": "Senior Software Engineer (AI Tooling Platform)",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1113,
+      "company": "Nebius",
+      "role": "Senior Software Engineer (Internal Developer Platform team)",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1114,
+      "company": "Affirm",
+      "role": "Staff Machine Learning Engineer (Credit International ML)",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1115,
+      "company": "Solidgate",
+      "role": "Lead Backend Engineer (Card Integrations)",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13371,7 +13431,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T05:45+07:00",
-  "generated_label": "Sun 20 Dec 2026, 5:45 AM UTC+7",
-  "hash": "82ed06debb70c3c9"
+  "generated_at": "2026-12-20T06:16+07:00",
+  "generated_label": "Sun 20 Dec 2026, 6:16 AM UTC+7",
+  "hash": "d7746488b4104f7b"
 }
