@@ -12762,6 +12762,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1064,
+      "company": "Oracle",
+      "role": "Senior Platform Software Engineer (OCI Cloud Hardware Support)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12807,7 +12819,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T23:51+07:00",
-  "generated_label": "Sat 19 Dec 2026, 11:51 PM UTC+7",
-  "hash": "7b5802d598ba7605"
+  "generated_at": "2026-12-20T00:12+07:00",
+  "generated_label": "Sun 20 Dec 2026, 12:12 AM UTC+7",
+  "hash": "ea19c32353261a5a"
 }
