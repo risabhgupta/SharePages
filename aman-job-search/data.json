@@ -12999,8 +12999,56 @@
       "country": "France",
       "source": "Greenhouse",
       "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1084,
+      "company": "Zeta Global",
+      "role": "Senior Software Engineer, Data Platform",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1085,
+      "company": "Lovable",
+      "role": "Staff/Principal Software Engineer, Coding Agents",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1086,
+      "company": "DeliveryHero (foodpanda)",
+      "role": "Senior AI Engineer",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1087,
+      "company": "Doctolib",
+      "role": "Principal AI Engineer (x/f/m)",
+      "location": "Paris",
+      "country": "France",
+      "source": "Ashby",
+      "applied": "2026-12-20",
       "status": "submitted",
-      "status_label": "Submitted",
+      "status_label": "Held",
       "updated": "2026-12-20"
     }
   ],
@@ -13047,7 +13095,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T03:18+07:00",
-  "generated_label": "Sun 20 Dec 2026, 3:18 AM UTC+7",
-  "hash": "d21fd84cd669f523"
+  "generated_at": "2026-12-20T03:49+07:00",
+  "generated_label": "Sun 20 Dec 2026, 3:49 AM UTC+7",
+  "hash": "2b2d9edcca1f3562"
 }
