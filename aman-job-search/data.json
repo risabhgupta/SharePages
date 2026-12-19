@@ -12438,6 +12438,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1037,
+      "company": "Nasdaq",
+      "role": "Sr. Specialist, Data & AI Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1038,
+      "company": "Nasdaq",
+      "role": "Principal AI Solutions Architect",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12483,7 +12507,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T19:55+07:00",
-  "generated_label": "Sat 19 Dec 2026, 7:55 PM UTC+7",
-  "hash": "6dd6555228fd4ea1"
+  "generated_at": "2026-12-19T20:33+07:00",
+  "generated_label": "Sat 19 Dec 2026, 8:33 PM UTC+7",
+  "hash": "276fb7ea41aad325"
 }
