@@ -11862,6 +11862,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 989,
+      "company": "HighRadius",
+      "role": "Senior Architect (Platform Backend)",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 990,
+      "company": "ServiceTitan",
+      "role": "Staff Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 991,
+      "company": "The Economist Group",
+      "role": "AI Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 992,
+      "company": "Take-Two Interactive",
+      "role": "Cloud Platform Architect",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -11907,7 +11955,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T06:45+07:00",
-  "generated_label": "Sat 19 Dec 2026, 6:45 AM UTC+7",
-  "hash": "60ca351de955a8a7"
+  "generated_at": "2026-12-19T07:19+07:00",
+  "generated_label": "Sat 19 Dec 2026, 7:19 AM UTC+7",
+  "hash": "98af8159c16d99fd"
 }
