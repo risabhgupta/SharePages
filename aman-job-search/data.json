@@ -10239,8 +10239,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10251,8 +10251,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -11934,6 +11934,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 995,
+      "company": "ServiceTitan",
+      "role": "Staff Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 996,
+      "company": "Western Digital",
+      "role": "Principal Engineer - Data Engineering",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 997,
+      "company": "Experian",
+      "role": "Principal Data Architect",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 998,
+      "company": "Pure Storage (Everpure)",
+      "role": "Senior Platform Engineer – Data Streaming (Go / Java)",
+      "location": "Prague",
+      "country": "Czechia",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -11979,7 +12027,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T07:48+07:00",
-  "generated_label": "Sat 19 Dec 2026, 7:48 AM UTC+7",
-  "hash": "6a34f363ec304d98"
+  "generated_at": "2026-12-19T08:17+07:00",
+  "generated_label": "Sat 19 Dec 2026, 8:17 AM UTC+7",
+  "hash": "e00d41c370473fee"
 }
