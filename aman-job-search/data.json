@@ -12042,6 +12042,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1004,
+      "company": "OneTrust",
+      "role": "Senior Staff Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1005,
+      "company": "Epic Games",
+      "role": "Software Engineer - ML Infrastructure",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12087,7 +12111,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T11:18+07:00",
-  "generated_label": "Sat 19 Dec 2026, 11:18 AM UTC+7",
-  "hash": "c208c0ecc48b87a0"
+  "generated_at": "2026-12-19T11:55+07:00",
+  "generated_label": "Sat 19 Dec 2026, 11:55 AM UTC+7",
+  "hash": "1ad94d1779cb6b5c"
 }
