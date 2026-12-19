@@ -10743,8 +10743,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -12222,6 +12222,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1019,
+      "company": "lululemon India Tech Hub",
+      "role": "Staff Software Engineer - Data & AI Platform",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Email alert / Job portal  Tale",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12267,7 +12279,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T14:23+07:00",
-  "generated_label": "Sat 19 Dec 2026, 2:23 PM UTC+7",
-  "hash": "db5d3fb76486c65f"
+  "generated_at": "2026-12-19T14:48+07:00",
+  "generated_label": "Sat 19 Dec 2026, 2:48 PM UTC+7",
+  "hash": "3842f86de456017e"
 }
