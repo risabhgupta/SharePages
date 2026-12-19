@@ -10659,8 +10659,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10695,8 +10695,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -11055,8 +11055,8 @@
       "country": "Portugal",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -12498,6 +12498,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1042,
+      "company": "Oracle",
+      "role": "Senior Core Infrastructure Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1043,
+      "company": "Oracle",
+      "role": "Senior Platform Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1044,
+      "company": "Oracle",
+      "role": "Principal Core Infrastructure Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12543,7 +12579,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T20:47+07:00",
-  "generated_label": "Sat 19 Dec 2026, 8:47 PM UTC+7",
-  "hash": "8a57500aea4b126f"
+  "generated_at": "2026-12-19T21:17+07:00",
+  "generated_label": "Sat 19 Dec 2026, 9:17 PM UTC+7",
+  "hash": "51de8c90c571ca56"
 }
