@@ -9783,8 +9783,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -12354,6 +12354,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1030,
+      "company": "PayPal",
+      "role": "Senior Software Engineer (Credit Risk Platform)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1031,
+      "company": "PayPal",
+      "role": "Sr Software Engineer (Venmo Risk Platform)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12399,7 +12423,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T17:40+07:00",
-  "generated_label": "Sat 19 Dec 2026, 5:40 PM UTC+7",
-  "hash": "9fef69b703469ca8"
+  "generated_at": "2026-12-19T18:31+07:00",
+  "generated_label": "Sat 19 Dec 2026, 6:31 PM UTC+7",
+  "hash": "ccc50c7ec3c55d69"
 }
