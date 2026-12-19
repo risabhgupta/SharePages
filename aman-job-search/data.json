@@ -11415,8 +11415,8 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -12630,6 +12630,66 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 1053,
+      "company": "Oracle",
+      "role": "Senior Platform Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1054,
+      "company": "Oracle",
+      "role": "Principal Platform Software Engineer (OCI Cloud Hardware Support)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1055,
+      "company": "Oracle",
+      "role": "Senior Platform Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1056,
+      "company": "Oracle",
+      "role": "Principal Core Infrastructure Engineer (AI/ML Forward Deployed Infrastructure)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1057,
+      "company": "Oracle",
+      "role": "Principal Systems Engineer - AI/GPU Infrastructure",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12675,7 +12735,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T22:15+07:00",
-  "generated_label": "Sat 19 Dec 2026, 10:15 PM UTC+7",
-  "hash": "40c9a409c4ce9e4c"
+  "generated_at": "2026-12-19T22:48+07:00",
+  "generated_label": "Sat 19 Dec 2026, 10:48 PM UTC+7",
+  "hash": "5559277659a212ed"
 }
