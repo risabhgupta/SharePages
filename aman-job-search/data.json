@@ -9111,8 +9111,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -11982,6 +11982,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-19"
+    },
+    {
+      "n": 999,
+      "company": "Smartsheet",
+      "role": "Sr AI Automation Engineer (Hybrid)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
+    },
+    {
+      "n": 1000,
+      "company": "Preply",
+      "role": "Senior II Platform Cloud Engineer",
+      "location": "Barcelona",
+      "country": "Spain",
+      "source": "Ashby",
+      "applied": "2026-12-19",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-19"
     }
   ],
   "upcoming": [
@@ -12027,7 +12051,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-19T09:08+07:00",
-  "generated_label": "Sat 19 Dec 2026, 9:08 AM UTC+7",
-  "hash": "e48559abfeb0f4ed"
+  "generated_at": "2026-12-19T10:57+07:00",
+  "generated_label": "Sat 19 Dec 2026, 10:57 AM UTC+7",
+  "hash": "43ba403cd25f82b8"
 }
