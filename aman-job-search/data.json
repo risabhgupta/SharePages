@@ -14214,6 +14214,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1185,
+      "company": "Freshworks",
+      "role": "Senior Staff Engineer - Site Reliability",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1186,
+      "company": "Mattel",
+      "role": "Sr Data Engineer - Platform & Tools",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1187,
+      "company": "Sysdig",
+      "role": "Staff Software Engineer (Monitor Team)",
+      "location": "",
+      "country": "Not stated",
+      "source": "Lever",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1188,
+      "company": "Check Point Software Technologies",
+      "role": "Senior / Staff ML Engineer, AI Security (Runtime Defenses)",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14259,7 +14307,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T17:19+07:00",
-  "generated_label": "Sun 20 Dec 2026, 5:19 PM UTC+7",
-  "hash": "a8c3d428cdfea7df"
+  "generated_at": "2026-12-20T17:51+07:00",
+  "generated_label": "Sun 20 Dec 2026, 5:51 PM UTC+7",
+  "hash": "609c5f05c6fd6287"
 }
