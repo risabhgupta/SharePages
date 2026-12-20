@@ -14163,8 +14163,56 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1181,
+      "company": "NICE",
+      "role": "Senior DevOps Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1182,
+      "company": "Wolt",
+      "role": "Software Engineer III (Backend) - Wolt+",
+      "location": "Helsinki",
+      "country": "Finland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1183,
+      "company": "Check Point Software Technologies",
+      "role": "Senior Software Engineer, Agentic Risk & Posture",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1184,
+      "company": "Constructor",
+      "role": "Senior Backend Engineer: Core",
+      "location": "",
+      "country": "Not stated",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     }
   ],
@@ -14211,7 +14259,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T16:56+07:00",
-  "generated_label": "Sun 20 Dec 2026, 4:56 PM UTC+7",
-  "hash": "e7c320e5d24dafd1"
+  "generated_at": "2026-12-20T17:19+07:00",
+  "generated_label": "Sun 20 Dec 2026, 5:19 PM UTC+7",
+  "hash": "a8c3d428cdfea7df"
 }
