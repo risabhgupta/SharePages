@@ -13530,6 +13530,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1128,
+      "company": "NielsenIQ",
+      "role": "Software engineer (NodeJS, Java spring boot)",
+      "location": "Chennai",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1129,
+      "company": "Toast",
+      "role": "Backend Software Engineer II, Funds Management",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1130,
+      "company": "Elastic",
+      "role": "Senior Software Developer - Storage Engine, Database Internals - Elasticsearch",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1131,
+      "company": "GitLab",
+      "role": "Intermediate Backend Engineer",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13575,7 +13623,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T07:52+07:00",
-  "generated_label": "Sun 20 Dec 2026, 7:52 AM UTC+7",
-  "hash": "58f8a8c9a9d18cbd"
+  "generated_at": "2026-12-20T08:20+07:00",
+  "generated_label": "Sun 20 Dec 2026, 8:20 AM UTC+7",
+  "hash": "862dee76b036f17e"
 }
