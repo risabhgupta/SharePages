@@ -13410,6 +13410,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1118,
+      "company": "Elastic",
+      "role": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+      "location": "Ireland",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1119,
+      "company": "Cloudflare",
+      "role": "Senior Systems Engineer, Zaraz and Tagging",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1120,
+      "company": "Check Point Software Technologies",
+      "role": "Senior Software Engineer, AI Security, Post Runtime Experience Team",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1121,
+      "company": "Ping Identity",
+      "role": "Site Reliability Engineer",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13455,7 +13503,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T06:48+07:00",
-  "generated_label": "Sun 20 Dec 2026, 6:48 AM UTC+7",
-  "hash": "f2cfc3f0b7018314"
+  "generated_at": "2026-12-20T07:24+07:00",
+  "generated_label": "Sun 20 Dec 2026, 7:24 AM UTC+7",
+  "hash": "167eb57baa3dd2dc"
 }
