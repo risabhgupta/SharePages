@@ -14358,6 +14358,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1197,
+      "company": "Finom",
+      "role": "Data Platform Lead",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1198,
+      "company": "Finom",
+      "role": "Senior Backend Engineer - Product (Remote)",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1199,
+      "company": "Tripadvisor",
+      "role": "Senior Machine Learning Scientist (Viator)",
+      "location": "Kraków",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14403,7 +14439,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T18:47+07:00",
-  "generated_label": "Sun 20 Dec 2026, 6:47 PM UTC+7",
-  "hash": "71a8b1393fe4aa6f"
+  "generated_at": "2026-12-20T19:15+07:00",
+  "generated_label": "Sun 20 Dec 2026, 7:15 PM UTC+7",
+  "hash": "c124a9774095b601"
 }
