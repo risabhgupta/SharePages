@@ -11079,8 +11079,8 @@
       "country": "Spain",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -14658,6 +14658,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1222,
+      "company": "Affirm",
+      "role": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1223,
+      "company": "Perplexity",
+      "role": "Member of Technical Staff (Software Engineer, Privacy)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14703,7 +14727,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T23:19+07:00",
-  "generated_label": "Sun 20 Dec 2026, 11:19 PM UTC+7",
-  "hash": "4f71b2f58a940880"
+  "generated_at": "2026-12-20T23:48+07:00",
+  "generated_label": "Sun 20 Dec 2026, 11:48 PM UTC+7",
+  "hash": "dd97c59f1128f327"
 }
