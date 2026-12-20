@@ -13683,8 +13683,8 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     },
     {
@@ -13695,8 +13695,56 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1142,
+      "company": "Deutsche Bank",
+      "role": "Senior Java Developer, AVP",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1143,
+      "company": "Deutsche Bank",
+      "role": "StreamSet Developer, AVP",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1144,
+      "company": "Deutsche Bank",
+      "role": "Engineering Lead (Market Data), D",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1145,
+      "company": "Deutsche Bank",
+      "role": "LDAP Engineer (Ping DS, GCP Cloud), AVP",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     }
   ],
@@ -13743,7 +13791,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T09:45+07:00",
-  "generated_label": "Sun 20 Dec 2026, 9:45 AM UTC+7",
-  "hash": "390c8a1685a4766b"
+  "generated_at": "2026-12-20T10:31+07:00",
+  "generated_label": "Sun 20 Dec 2026, 10:31 AM UTC+7",
+  "hash": "5bbeee066ba72bd9"
 }
