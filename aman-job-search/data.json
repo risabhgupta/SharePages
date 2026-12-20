@@ -14262,6 +14262,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1189,
+      "company": "Sixt",
+      "role": "Site Reliability Engineer II (AI Engineer)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1190,
+      "company": "Check Point Software Technologies",
+      "role": "Senior / Staff ML Engineer, AI Security (Red Team)",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1191,
+      "company": "trivago",
+      "role": "Senior Platform Engineer",
+      "location": "Dusseldorf",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1192,
+      "company": "HelloFresh",
+      "role": "Senior Data Platform Engineer, Intelligent Platforms",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14307,7 +14355,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T17:51+07:00",
-  "generated_label": "Sun 20 Dec 2026, 5:51 PM UTC+7",
-  "hash": "609c5f05c6fd6287"
+  "generated_at": "2026-12-20T18:20+07:00",
+  "generated_label": "Sun 20 Dec 2026, 6:20 PM UTC+7",
+  "hash": "924861a369e607cc"
 }
