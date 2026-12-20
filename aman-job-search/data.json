@@ -14538,6 +14538,42 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1212,
+      "company": "Binance",
+      "role": "Recommendation Engine & Audio Backend Engineer (Golang) (APAC Remote)",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1213,
+      "company": "Agoda",
+      "role": "Principal Platform Engineer, Backend (Bangkok based, Relocation provided)",
+      "location": "Bangkok",
+      "country": "Thailand",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1214,
+      "company": "Endava",
+      "role": "Applications Management-Senior DevOps Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14583,7 +14619,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T21:20+07:00",
-  "generated_label": "Sun 20 Dec 2026, 9:20 PM UTC+7",
-  "hash": "e8acdcb41170cc84"
+  "generated_at": "2026-12-20T21:54+07:00",
+  "generated_label": "Sun 20 Dec 2026, 9:54 PM UTC+7",
+  "hash": "08ccb63e3dafa0a9"
 }
