@@ -14007,8 +14007,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     },
     {
@@ -14042,6 +14042,42 @@
       "location": "Poland",
       "country": "Poland",
       "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1171,
+      "company": "Netradyne",
+      "role": "Senior Staff Engineer - Backend & Data Engineering",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1172,
+      "company": "UiPath",
+      "role": "Senior Principal Software Engineer, Security",
+      "location": "",
+      "country": "Not stated",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1173,
+      "company": "Circle.so",
+      "role": "Lead Engineer, Growth",
+      "location": "",
+      "country": "Not stated",
+      "source": "Ashby",
       "applied": "2026-12-20",
       "status": "acknowledged",
       "status_label": "Acknowledged",
@@ -14091,7 +14127,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T15:18+07:00",
-  "generated_label": "Sun 20 Dec 2026, 3:18 PM UTC+7",
-  "hash": "c9f2ba2c9cbeda59"
+  "generated_at": "2026-12-20T15:51+07:00",
+  "generated_label": "Sun 20 Dec 2026, 3:51 PM UTC+7",
+  "hash": "938180be1ba2bdae"
 }
