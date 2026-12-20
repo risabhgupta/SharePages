@@ -14754,6 +14754,78 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1230,
+      "company": "FloQast",
+      "role": "Staff Data Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1231,
+      "company": "Shift Technology",
+      "role": "Senior Data Engineer - Databricks & Spark",
+      "location": "Paris",
+      "country": "France",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1232,
+      "company": "Airwallex",
+      "role": "Senior Software Engineer, Growth",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Ashby",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1233,
+      "company": "Beamery",
+      "role": "Staff Data Engineer, Data Foundry",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1234,
+      "company": "Grafana Labs",
+      "role": "AI Staff Application Security Engineer (UK, Remote)",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1235,
+      "company": "Canonical",
+      "role": "Senior Site Reliability Engineer - Public Cloud",
+      "location": "",
+      "country": "Not stated",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -14799,7 +14871,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T01:19+07:00",
-  "generated_label": "Mon 21 Dec 2026, 1:19 AM UTC+7",
-  "hash": "5ed6416ce668bc83"
+  "generated_at": "2026-12-21T01:55+07:00",
+  "generated_label": "Mon 21 Dec 2026, 1:55 AM UTC+7",
+  "hash": "371a5418a889cdef"
 }
