@@ -13746,6 +13746,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1146,
+      "company": "Deutsche Bank",
+      "role": "TM Data Engineering & Reconciliation Specialist, AVP",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13791,7 +13803,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T10:31+07:00",
-  "generated_label": "Sun 20 Dec 2026, 10:31 AM UTC+7",
-  "hash": "5bbeee066ba72bd9"
+  "generated_at": "2026-12-20T10:54+07:00",
+  "generated_label": "Sun 20 Dec 2026, 10:54 AM UTC+7",
+  "hash": "f83ab41fb6beb3fa"
 }
