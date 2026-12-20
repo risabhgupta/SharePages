@@ -13947,6 +13947,54 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1163,
+      "company": "Sarvam AI",
+      "role": "Software Development Engineer 2",
+      "location": "Delhi",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1164,
+      "company": "MongoDB",
+      "role": "Staff Engineer",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1165,
+      "company": "Elastic",
+      "role": "Senior Software Engineer - Agent Framework",
+      "location": "Portugal",
+      "country": "Portugal",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1166,
+      "company": "MongoDB",
+      "role": "Senior Software Engineer",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-20"
@@ -13995,7 +14043,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T14:17+07:00",
-  "generated_label": "Sun 20 Dec 2026, 2:17 PM UTC+7",
-  "hash": "f94ca80acaf4067a"
+  "generated_at": "2026-12-20T14:48+07:00",
+  "generated_label": "Sun 20 Dec 2026, 2:48 PM UTC+7",
+  "hash": "5f4cf711461967b6"
 }
