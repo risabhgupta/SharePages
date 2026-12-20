@@ -14667,8 +14667,8 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     },
     {
@@ -14681,6 +14681,30 @@
       "applied": "2026-12-20",
       "status": "submitted",
       "status_label": "Held",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1224,
+      "company": "Netskope",
+      "role": "Staff Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1225,
+      "company": "Karat",
+      "role": "Senior DevOps Engineer (India)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     }
   ],
@@ -14727,7 +14751,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T23:48+07:00",
-  "generated_label": "Sun 20 Dec 2026, 11:48 PM UTC+7",
-  "hash": "dd97c59f1128f327"
+  "generated_at": "2026-12-21T00:22+07:00",
+  "generated_label": "Mon 21 Dec 2026, 12:22 AM UTC+7",
+  "hash": "8669b95f9143d863"
 }
