@@ -14706,6 +14706,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1226,
+      "company": "Endava",
+      "role": "Senior AI Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1227,
+      "company": "Endava",
+      "role": "Senior Data Engineer with Python and Databricks",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14751,7 +14775,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T00:22+07:00",
-  "generated_label": "Mon 21 Dec 2026, 12:22 AM UTC+7",
-  "hash": "8669b95f9143d863"
+  "generated_at": "2026-12-21T00:44+07:00",
+  "generated_label": "Mon 21 Dec 2026, 12:44 AM UTC+7",
+  "hash": "e0a31b9f372e82e9"
 }
