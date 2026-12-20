@@ -13599,8 +13599,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -13635,8 +13635,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -13815,8 +13815,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -13875,8 +13875,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -14583,8 +14583,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -14634,6 +14634,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1220,
+      "company": "Tigera",
+      "role": "Senior Software Engineer - Agentic AI Security",
+      "location": "Cork",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1221,
+      "company": "ICEYE",
+      "role": "Staff Software Engineer (Tasking and Planning)",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14679,7 +14703,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T22:53+07:00",
-  "generated_label": "Sun 20 Dec 2026, 10:53 PM UTC+7",
-  "hash": "d7c4df445e2b0467"
+  "generated_at": "2026-12-20T23:19+07:00",
+  "generated_label": "Sun 20 Dec 2026, 11:19 PM UTC+7",
+  "hash": "4f71b2f58a940880"
 }
