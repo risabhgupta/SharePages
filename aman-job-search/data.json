@@ -14886,6 +14886,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1241,
+      "company": "Endava",
+      "role": "Senior Java Developer",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -14931,7 +14943,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T03:56+07:00",
-  "generated_label": "Mon 21 Dec 2026, 3:56 AM UTC+7",
-  "hash": "79fffb28aaa09404"
+  "generated_at": "2026-12-21T04:19+07:00",
+  "generated_label": "Mon 21 Dec 2026, 4:19 AM UTC+7",
+  "hash": "150b1a5bf506fec8"
 }
