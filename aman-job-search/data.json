@@ -14490,6 +14490,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1208,
+      "company": "AutoScout24",
+      "role": "Principal Engineer (m/f/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1209,
+      "company": "Wrike",
+      "role": "Staff Software Engineer (Backend Reliability)",
+      "location": "Estonia",
+      "country": "Estonia",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1210,
+      "company": "Doctolib",
+      "role": "Senior/Staff AI Engineer - Python (x/f/m)",
+      "location": "Paris",
+      "country": "France",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14535,7 +14571,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T20:18+07:00",
-  "generated_label": "Sun 20 Dec 2026, 8:18 PM UTC+7",
-  "hash": "0bcda59f2eb08a4a"
+  "generated_at": "2026-12-20T20:47+07:00",
+  "generated_label": "Sun 20 Dec 2026, 8:47 PM UTC+7",
+  "hash": "e6dddf262938a608"
 }
