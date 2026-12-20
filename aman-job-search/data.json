@@ -14946,6 +14946,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1246,
+      "company": "DRW",
+      "role": "Staff Engineer, Data Platform",
+      "location": "Chicago",
+      "country": "United States",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1247,
+      "company": "DRW",
+      "role": "Software Engineer - Unified Platform - Business Experience",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1248,
+      "company": "DRW",
+      "role": "Senior Software Engineer, Trading Team",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -14991,7 +15027,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T05:47+07:00",
-  "generated_label": "Mon 21 Dec 2026, 5:47 AM UTC+7",
-  "hash": "b54fda005551682c"
+  "generated_at": "2026-12-21T06:18+07:00",
+  "generated_label": "Mon 21 Dec 2026, 6:18 AM UTC+7",
+  "hash": "87193ad973e451d7"
 }
