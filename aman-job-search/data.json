@@ -14598,6 +14598,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1217,
+      "company": "Zapier",
+      "role": "Sr. Backend Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1218,
+      "company": "Epic Games",
+      "role": "Senior Backend Engineer, Dedicated Server Platform",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1219,
+      "company": "MongoDB",
+      "role": "Staff Forward Deployed AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14643,7 +14679,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T22:20+07:00",
-  "generated_label": "Sun 20 Dec 2026, 10:20 PM UTC+7",
-  "hash": "4b31c5705b9f0df7"
+  "generated_at": "2026-12-20T22:53+07:00",
+  "generated_label": "Sun 20 Dec 2026, 10:53 PM UTC+7",
+  "hash": "d7c4df445e2b0467"
 }
