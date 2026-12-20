@@ -13578,6 +13578,66 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1132,
+      "company": "Zscaler",
+      "role": "Staff Software Development Engineer - Java/Go + Distributed Systems",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1133,
+      "company": "Zscaler",
+      "role": "Staff Production Engineer (SRE / Dev-Python)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1134,
+      "company": "Fivetran",
+      "role": "Staff Software Engineer, dbt core",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1135,
+      "company": "Fivetran",
+      "role": "Senior Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1136,
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer - Agentic Systems",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -13623,7 +13683,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T08:52+07:00",
-  "generated_label": "Sun 20 Dec 2026, 8:52 AM UTC+7",
-  "hash": "9a2c9fbecd11ea7e"
+  "generated_at": "2026-12-20T09:26+07:00",
+  "generated_label": "Sun 20 Dec 2026, 9:26 AM UTC+7",
+  "hash": "5c3e592c2c70bdb7"
 }
