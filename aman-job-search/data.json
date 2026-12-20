@@ -14310,6 +14310,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-20"
+    },
+    {
+      "n": 1193,
+      "company": "NICE",
+      "role": "Senior Devops Engineer , CX",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1194,
+      "company": "HelloFresh",
+      "role": "Senior Machine Learning Product Engineer, Growth Alliance (all genders)",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1195,
+      "company": "Ripple",
+      "role": "Senior Software Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1196,
+      "company": "Epidemic Sound",
+      "role": "Senior AI Enablement Engineer",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "Ashby",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
     }
   ],
   "upcoming": [
@@ -14355,7 +14403,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T18:20+07:00",
-  "generated_label": "Sun 20 Dec 2026, 6:20 PM UTC+7",
-  "hash": "924861a369e607cc"
+  "generated_at": "2026-12-20T18:47+07:00",
+  "generated_label": "Sun 20 Dec 2026, 6:47 PM UTC+7",
+  "hash": "71a8b1393fe4aa6f"
 }
