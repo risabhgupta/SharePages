@@ -4368,7 +4368,7 @@
       "source": "Ashby",
       "applied": "2026-12-06",
       "status": "assessment",
-      "status_label": "Assessment",
+      "status_label": "Assessment: practical exercise",
       "updated": "2026-12-18"
     },
     {
@@ -4706,7 +4706,7 @@
       "end": "2026-12-21T16:36:00+07:00",
       "deadline": true,
       "approx": true,
-      "note": "New link 14 Dec 4:36 PM ICT, available 7 days, so until about Mon 21 Dec 4:36 PM ICT (3:06 PM IST). Reminder 17 Dec 4:45 PM ICT: not taken yet. About 40 minutes. Application status unclear (rejection 14 Dec vs re-sent test)."
+      "note": "New link 14 Dec 4:36 PM ICT, available 7 days, so until about Mon 21 Dec 4:36 PM ICT (3:06 PM IST). Reminder 17 Dec 4:45 PM ICT: not taken yet. About 40 minutes. Application status unclear (rejection 14 Dec vs re-sent test). No new Veeam mail since (checked 20 Dec morning)."
     },
     {
       "id": "bjak-practical-exercise",
@@ -4717,7 +4717,7 @@
       "end": "2026-12-23T14:44:00+07:00",
       "deadline": true,
       "approx": true,
-      "note": "Sent 18 Dec 2:44 PM ICT (next stage after the 18 Dec interview). Submit within 5 calendar days of receiving the brief, so by about Wed 23 Dec 2:44 PM ICT (1:14 PM IST); BJAK will move the window if it doesn't work. GitHub repository, about 120 minutes of work, then a 30-minute review."
+      "note": "Sent 18 Dec 2:44 PM ICT (next stage after the 18 Dec interview). Submit within 5 calendar days of receiving the brief, so by about Wed 23 Dec 2:44 PM ICT (1:14 PM IST); BJAK will move the window if it doesn't work. GitHub repository, about 120 minutes of work, then a 30-minute review. No new BJAK mail and no submission mail found since (checked 20 Dec morning)."
     }
   ],
   "actions": [
@@ -4732,13 +4732,13 @@
       "id": "perk-intro-booked",
       "priority": "high",
       "title": "Perk Senior Software Engineer (London): intro call not held; book a new slot in the week commencing Mon 4 Jan 2027",
-      "detail": "You asked to reschedule on 18 Dec, 4:56 PM ICT. Perk replied 5:00 PM ICT: 18 Dec was the recruiter's last day; book something in the week commencing 4 Jan using the same Calendly link sent by Perk. No new slot booked."
+      "detail": "You asked to reschedule on 18 Dec, 4:56 PM ICT. Perk replied 5:00 PM ICT: 18 Dec was the recruiter's last day; book something in the week commencing 4 Jan using the same Calendly link sent by Perk. No new slot booked. No new Perk mail or calendar slot since (checked 20 Dec morning)."
     },
     {
       "id": "atob-cv-sent",
       "priority": "low",
       "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
-      "detail": "No reply from the recruiter since the CV was sent. Nothing needed now."
+      "detail": "No reply from the recruiter since the CV was sent (checked 20 Dec morning). Nothing needed now."
     },
     {
       "id": "google-oa",
@@ -4793,17 +4793,11 @@
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-19.md",
+    "digest": "Job_Search_Digest_2026-12-20.md",
     "tracker_rows_added_after_digest": 0,
-    "tracker_status_changes": [
-      "Assessment: BJAK Lead Engineer - AI Payments App",
-      "Rejected: Lawhive Senior Platform Engineer",
-      "Rejected: Oracle Principal Application Software Engineer, Bengaluru",
-      "Rejected: Equinix Senior Staff SWE, Bangalore",
-      "Rejected: Visa Sr SW Engineer Singapore"
-    ]
+    "tracker_status_changes": []
   },
-  "generated_at": "2026-12-19T06:40+05:30",
-  "generated_ict": "Sat 19 Dec 2026, 6:40 AM IST",
-  "hash": "5fbab8570d813ced"
+  "generated_at": "2026-12-20T06:42+05:30",
+  "generated_ict": "Sun 20 Dec 2026, 6:42 AM IST",
+  "hash": "f261f7e026016325"
 }
