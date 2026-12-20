@@ -14379,8 +14379,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-20"
     },
     {
@@ -14389,6 +14389,54 @@
       "role": "Senior Machine Learning Scientist (Viator)",
       "location": "Kraków",
       "country": "Poland",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1200,
+      "company": "Dataiku",
+      "role": "Sr Data Platform Engineer",
+      "location": "France",
+      "country": "France",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1201,
+      "company": "OKX",
+      "role": "Staff / Senior Staff Engineer, BOSS Operation Platform",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1202,
+      "company": "Binance",
+      "role": "Senior Software Engineer (Security) – Platform & Supply Chain Security (Fully Remote)",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-20",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-20"
+    },
+    {
+      "n": 1203,
+      "company": "Elastic",
+      "role": "Principal Software Engineer (Java) - Security - Elasticsearch",
+      "location": "Spain",
+      "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-20",
       "status": "submitted",
@@ -14439,7 +14487,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-20T19:15+07:00",
-  "generated_label": "Sun 20 Dec 2026, 7:15 PM UTC+7",
-  "hash": "c124a9774095b601"
+  "generated_at": "2026-12-20T19:52+07:00",
+  "generated_label": "Sun 20 Dec 2026, 7:52 PM UTC+7",
+  "hash": "7ed70b69f9002650"
 }
