@@ -6783,8 +6783,8 @@
       "country": "Germany",
       "source": "LinkedIn",
       "applied": "2026-12-15",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-15"
     },
     {
@@ -7575,8 +7575,8 @@
       "country": "Germany",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -9591,8 +9591,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "submitted",
+      "status_label": "Recruiter reply",
       "updated": "2026-12-17"
     },
     {
@@ -14307,8 +14307,8 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15150,6 +15150,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1263,
+      "company": "Doctolib",
+      "role": "Senior Software Engineer - Python (x/f/m)",
+      "location": "Paris",
+      "country": "France",
+      "source": "Ashby",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15202,7 +15214,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T15:49+07:00",
-  "generated_label": "Mon 21 Dec 2026, 3:49 PM UTC+7",
-  "hash": "2149fde0a642294e"
+  "generated_at": "2026-12-21T16:23+07:00",
+  "generated_label": "Mon 21 Dec 2026, 4:23 PM UTC+7",
+  "hash": "c20d2b11497f9c35"
 }
