@@ -14019,8 +14019,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -14811,8 +14811,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-21",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-21"
     },
     {
@@ -15202,7 +15202,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T12:23+07:00",
-  "generated_label": "Mon 21 Dec 2026, 12:23 PM UTC+7",
-  "hash": "ebf5c4a7cd7cab68"
+  "generated_at": "2026-12-21T13:16+07:00",
+  "generated_label": "Mon 21 Dec 2026, 1:16 PM UTC+7",
+  "hash": "89e0e2a38edebd1c"
 }
