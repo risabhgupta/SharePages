@@ -10299,8 +10299,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10311,8 +10311,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10323,8 +10323,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -15291,6 +15291,30 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1275,
+      "company": "GitLab",
+      "role": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1276,
+      "company": "Okta",
+      "role": "Staff Software Engineer, Security Engineering",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-21"
@@ -15346,7 +15370,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T19:16+07:00",
-  "generated_label": "Mon 21 Dec 2026, 7:16 PM UTC+7",
-  "hash": "b622f53ccc25a413"
+  "generated_at": "2026-12-21T19:46+07:00",
+  "generated_label": "Mon 21 Dec 2026, 7:46 PM UTC+7",
+  "hash": "3446c7fafde48578"
 }
