@@ -10263,8 +10263,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10275,8 +10275,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -12147,8 +12147,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "interview",
+      "status_label": "Interview",
       "updated": "2026-12-19"
     },
     {
@@ -15186,6 +15186,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1266,
+      "company": "Okta",
+      "role": "Senior Software Engineer, Security",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1267,
+      "company": "BoschGroup",
+      "role": "Senior Data Engineer - AI",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15238,7 +15262,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T16:53+07:00",
-  "generated_label": "Mon 21 Dec 2026, 4:53 PM UTC+7",
-  "hash": "c821390d0be84cc8"
+  "generated_at": "2026-12-21T17:18+07:00",
+  "generated_label": "Mon 21 Dec 2026, 5:18 PM UTC+7",
+  "hash": "dfe33d74064a0946"
 }
