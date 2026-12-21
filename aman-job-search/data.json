@@ -11199,8 +11199,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -11523,8 +11523,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-19",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -15267,6 +15267,30 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1273,
+      "company": "HG Insights",
+      "role": "Senior/Staff Applied AI/ML Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1274,
+      "company": "Okta",
+      "role": "Staff Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-21"
@@ -15322,7 +15346,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T18:44+07:00",
-  "generated_label": "Mon 21 Dec 2026, 6:44 PM UTC+7",
-  "hash": "31b913dd3ac186cc"
+  "generated_at": "2026-12-21T19:16+07:00",
+  "generated_label": "Mon 21 Dec 2026, 7:16 PM UTC+7",
+  "hash": "b622f53ccc25a413"
 }
