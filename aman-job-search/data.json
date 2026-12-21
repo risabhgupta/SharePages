@@ -15018,6 +15018,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1252,
+      "company": "AutoScout24",
+      "role": "Principal Engineer (m/f/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1253,
+      "company": "DRW",
+      "role": "Platform Engineer",
+      "location": "Chicago",
+      "country": "United States",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15063,7 +15087,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T06:46+07:00",
-  "generated_label": "Mon 21 Dec 2026, 6:46 AM UTC+7",
-  "hash": "839be62923c4b897"
+  "generated_at": "2026-12-21T07:18+07:00",
+  "generated_label": "Mon 21 Dec 2026, 7:18 AM UTC+7",
+  "hash": "18c7137dd76cfaeb"
 }
