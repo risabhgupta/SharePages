@@ -15501,10 +15501,17 @@
       "title": "GE Vernova Senior software Engineer (R5061147, Bengaluru): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-09b8b8658ac0",
+      "priority": "medium",
+      "title": "Palo Alto Networks Principal Engineer Software, AI & Cloud Infra (Prisma SD WAN - NetSec, Bengaluru East): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T04:16+07:00",
-  "generated_label": "Tue 22 Dec 2026, 4:16 AM UTC+7",
-  "hash": "8c14c2c51a39d9c9"
+  "generated_at": "2026-12-22T04:46+07:00",
+  "generated_label": "Tue 22 Dec 2026, 4:46 AM UTC+7",
+  "hash": "ed3fe9f524389b3f"
 }
