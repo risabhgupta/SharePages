@@ -10179,8 +10179,8 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -13107,8 +13107,8 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15438,6 +15438,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1287,
+      "company": "Deliveroo",
+      "role": "Software Platform Engineer, EU Traffic",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15511,7 +15523,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T04:46+07:00",
-  "generated_label": "Tue 22 Dec 2026, 4:46 AM UTC+7",
-  "hash": "ed3fe9f524389b3f"
+  "generated_at": "2026-12-22T06:16+07:00",
+  "generated_label": "Tue 22 Dec 2026, 6:16 AM UTC+7",
+  "hash": "afc15dc3e5d9a348"
 }
