@@ -13527,8 +13527,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -13551,8 +13551,8 @@
       "country": "Ireland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -14391,8 +14391,8 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15354,6 +15354,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1280,
+      "company": "PayPal",
+      "role": "Staff Software Engineer",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15406,7 +15418,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T21:53+07:00",
-  "generated_label": "Mon 21 Dec 2026, 9:53 PM UTC+7",
-  "hash": "de67e8d153c04171"
+  "generated_at": "2026-12-21T22:26+07:00",
+  "generated_label": "Mon 21 Dec 2026, 10:26 PM UTC+7",
+  "hash": "c6b3c3b8fead30c2"
 }
