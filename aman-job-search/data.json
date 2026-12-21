@@ -15487,10 +15487,24 @@
       "title": "NetApp Software Engineer (Cloud / Distributed / Java / Python) (135949-en_US, Bengaluru): portal account needs a sign-up with you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-21"
+    },
+    {
+      "id": "handoff-83cd5f944549",
+      "priority": "medium",
+      "title": "Workday Sr Software Development Engineer (JR-IC-000019, Dublin): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-7247de7460eb",
+      "priority": "medium",
+      "title": "GE Vernova Senior software Engineer (R5061147, Bengaluru): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T03:17+07:00",
-  "generated_label": "Tue 22 Dec 2026, 3:17 AM UTC+7",
-  "hash": "e3f2315edb284d85"
+  "generated_at": "2026-12-22T04:16+07:00",
+  "generated_label": "Tue 22 Dec 2026, 4:16 AM UTC+7",
+  "hash": "8c14c2c51a39d9c9"
 }
