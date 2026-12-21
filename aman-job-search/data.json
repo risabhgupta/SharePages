@@ -8043,8 +8043,8 @@
       "country": "Netherlands",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -15202,7 +15202,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T13:47+07:00",
-  "generated_label": "Mon 21 Dec 2026, 1:47 PM UTC+7",
-  "hash": "8b51eadc43e66406"
+  "generated_at": "2026-12-21T14:16+07:00",
+  "generated_label": "Mon 21 Dec 2026, 2:16 PM UTC+7",
+  "hash": "f2665e8d2612e10a"
 }
