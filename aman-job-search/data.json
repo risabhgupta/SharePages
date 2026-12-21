@@ -11271,8 +11271,8 @@
       "country": "Not stated",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -15366,6 +15366,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1281,
+      "company": "DeliveryHero (Glovo)",
+      "role": "Senior Backend Engineer, Golang - Quick Commerce",
+      "location": "Barcelona",
+      "country": "Spain",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15418,7 +15430,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T23:17+07:00",
-  "generated_label": "Mon 21 Dec 2026, 11:17 PM UTC+7",
-  "hash": "66768e10d31d9d1d"
+  "generated_at": "2026-12-21T23:57+07:00",
+  "generated_label": "Mon 21 Dec 2026, 11:57 PM UTC+7",
+  "hash": "a3f0a54464ce6321"
 }
