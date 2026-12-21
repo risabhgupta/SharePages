@@ -7551,8 +7551,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -8031,8 +8031,8 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -12903,8 +12903,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15210,6 +15210,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1268,
+      "company": "DeepL",
+      "role": "Site Reliability Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15262,7 +15274,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T17:18+07:00",
-  "generated_label": "Mon 21 Dec 2026, 5:18 PM UTC+7",
-  "hash": "dfe33d74064a0946"
+  "generated_at": "2026-12-21T17:44+07:00",
+  "generated_label": "Mon 21 Dec 2026, 5:44 PM UTC+7",
+  "hash": "02766dfa27b5c052"
 }
