@@ -15090,6 +15090,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1258,
+      "company": "Mollie",
+      "role": "Analytics Engineer II",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Ashby",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1259,
+      "company": "DeepIntent",
+      "role": "Senior Platform Engineer, DevOps",
+      "location": "",
+      "country": "Not stated",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1260,
+      "company": "Dynatrace",
+      "role": "Sr Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15135,7 +15171,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T09:50+07:00",
-  "generated_label": "Mon 21 Dec 2026, 9:50 AM UTC+7",
-  "hash": "969a84794ef59c6c"
+  "generated_at": "2026-12-21T10:23+07:00",
+  "generated_label": "Mon 21 Dec 2026, 10:23 AM UTC+7",
+  "hash": "6ee579435662f926"
 }
