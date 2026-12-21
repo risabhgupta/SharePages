@@ -5187,8 +5187,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-13",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-13"
     },
     {
@@ -15378,6 +15378,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1282,
+      "company": "Capco",
+      "role": "Data & AI Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15430,7 +15442,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T23:57+07:00",
-  "generated_label": "Mon 21 Dec 2026, 11:57 PM UTC+7",
-  "hash": "a3f0a54464ce6321"
+  "generated_at": "2026-12-22T00:22+07:00",
+  "generated_label": "Tue 22 Dec 2026, 12:22 AM UTC+7",
+  "hash": "b401e3ee67315a4f"
 }
