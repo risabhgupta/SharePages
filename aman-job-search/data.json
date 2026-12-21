@@ -15387,8 +15387,20 @@
       "country": "Not stated",
       "source": "Greenhouse",
       "applied": "2026-12-21",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1283,
+      "company": "Fin (Intercom / Salesforce)",
+      "role": "Senior Principal Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-21"
     }
   ],
@@ -15442,7 +15454,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T00:22+07:00",
-  "generated_label": "Tue 22 Dec 2026, 12:22 AM UTC+7",
-  "hash": "b401e3ee67315a4f"
+  "generated_at": "2026-12-22T00:53+07:00",
+  "generated_label": "Tue 22 Dec 2026, 12:53 AM UTC+7",
+  "hash": "7c5afb38028cedc0"
 }
