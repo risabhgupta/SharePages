@@ -10923,8 +10923,8 @@
       "country": "Not stated",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -14403,8 +14403,8 @@
       "country": "France",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15315,6 +15315,18 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1277,
+      "company": "Okta",
+      "role": "Senior Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-21"
@@ -15370,7 +15382,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T19:46+07:00",
-  "generated_label": "Mon 21 Dec 2026, 7:46 PM UTC+7",
-  "hash": "3446c7fafde48578"
+  "generated_at": "2026-12-21T20:17+07:00",
+  "generated_label": "Mon 21 Dec 2026, 8:17 PM UTC+7",
+  "hash": "17ce43ea4f6965d3"
 }
