@@ -15126,6 +15126,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1261,
+      "company": "Pure Storage (Everpure)",
+      "role": "Devops Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1262,
+      "company": "Endava",
+      "role": "Senior Python Developer",
+      "location": "",
+      "country": "Not stated",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15171,7 +15195,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T10:23+07:00",
-  "generated_label": "Mon 21 Dec 2026, 10:23 AM UTC+7",
-  "hash": "6ee579435662f926"
+  "generated_at": "2026-12-21T10:53+07:00",
+  "generated_label": "Mon 21 Dec 2026, 10:53 AM UTC+7",
+  "hash": "85361fd8e8425467"
 }
