@@ -11031,8 +11031,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -13407,8 +13407,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -13755,8 +13755,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15222,6 +15222,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1269,
+      "company": "QAD, Inc.",
+      "role": "Senior Software AI Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1270,
+      "company": "Arcesium",
+      "role": "Staff Engineer - Platform",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15274,7 +15298,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T17:44+07:00",
-  "generated_label": "Mon 21 Dec 2026, 5:44 PM UTC+7",
-  "hash": "02766dfa27b5c052"
+  "generated_at": "2026-12-21T18:21+07:00",
+  "generated_label": "Mon 21 Dec 2026, 6:21 PM UTC+7",
+  "hash": "1ba8a8371ff5cc9b"
 }
