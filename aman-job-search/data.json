@@ -15426,6 +15426,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1286,
+      "company": "DPG Media",
+      "role": "Backend Engineer, GenAI Platform",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Recruitee",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15478,7 +15490,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T01:49+07:00",
-  "generated_label": "Tue 22 Dec 2026, 1:49 AM UTC+7",
-  "hash": "6194a1b04904a678"
+  "generated_at": "2026-12-22T03:17+07:00",
+  "generated_label": "Tue 22 Dec 2026, 3:17 AM UTC+7",
+  "hash": "e3f2315edb284d85"
 }
