@@ -15066,6 +15066,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-21"
+    },
+    {
+      "n": 1256,
+      "company": "Netradyne",
+      "role": "Senior Staff Engineer - Infrastructure Software",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
+    },
+    {
+      "n": 1257,
+      "company": "PubMatic",
+      "role": "Architect, Machine Learning Platform",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-21",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-21"
     }
   ],
   "upcoming": [
@@ -15111,7 +15135,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T08:53+07:00",
-  "generated_label": "Mon 21 Dec 2026, 8:53 AM UTC+7",
-  "hash": "86ce211324a193dd"
+  "generated_at": "2026-12-21T09:50+07:00",
+  "generated_label": "Mon 21 Dec 2026, 9:50 AM UTC+7",
+  "hash": "969a84794ef59c6c"
 }
