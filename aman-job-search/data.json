@@ -15192,10 +15192,17 @@
       "title": "OpenAI Applied AI Engineer, Plugins (London, UK): needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": null
+    },
+    {
+      "id": "handoff-04f9c48964f2",
+      "priority": "medium",
+      "title": "NetApp Software Engineer (Cloud / Distributed / Java / Python) (135949-en_US, Bengaluru): portal account needs a sign-up with you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-21"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-21T10:53+07:00",
-  "generated_label": "Mon 21 Dec 2026, 10:53 AM UTC+7",
-  "hash": "85361fd8e8425467"
+  "generated_at": "2026-12-21T11:18+07:00",
+  "generated_label": "Mon 21 Dec 2026, 11:18 AM UTC+7",
+  "hash": "712b1abd2b578a9b"
 }
