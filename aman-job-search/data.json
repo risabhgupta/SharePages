@@ -16141,10 +16141,17 @@
       "title": "Accenture Custom Software Engineer, Spring Boot (ATCI-5783442-S2071439): no saved login for this portal",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-a327f6eb5b76",
+      "priority": "medium",
+      "title": "Omnissa Staff Engineer - Python (Backend) (R-101232): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T22:47+07:00",
-  "generated_label": "Tue 22 Dec 2026, 10:47 PM UTC+7",
-  "hash": "95424bd6c2e05914"
+  "generated_at": "2026-12-22T23:16+07:00",
+  "generated_label": "Tue 22 Dec 2026, 11:16 PM UTC+7",
+  "hash": "1f44920a50565a20"
 }
