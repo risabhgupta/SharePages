@@ -8571,8 +8571,8 @@
       "country": "Germany",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -10227,8 +10227,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10431,8 +10431,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -14043,8 +14043,8 @@
       "country": "Poland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15834,6 +15834,90 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1320,
+      "company": "Citi",
+      "role": "Applications Development Sr Programmer Analyst",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1321,
+      "company": "Citi",
+      "role": "FX Risk Tech - Senior Java Analyst Developer, AVP",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1322,
+      "company": "Citi",
+      "role": "Java Developer with Kotlin",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1323,
+      "company": "Citi",
+      "role": "Java Developer with Kotlin",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1324,
+      "company": "Citi",
+      "role": "Senior Spark Software Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1325,
+      "company": "Citi",
+      "role": "Senior Platform Engineer, Vice President",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1326,
+      "company": "Citi",
+      "role": "Finance Desk Technology Lead (Java Engineer) - VP",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15962,17 +16046,10 @@
       "title": "Allstate Java Backend Developer Consultant/Senior Consultant (R34065): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-70bae8ba87a7",
-      "priority": "medium",
-      "title": "Citi 5 roles: 261014923, 261015632, 261016697, 261016110, 261017431: Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T19:21+07:00",
-  "generated_label": "Tue 22 Dec 2026, 7:21 PM UTC+7",
-  "hash": "25a9586a72a00d59"
+  "generated_at": "2026-12-22T19:58+07:00",
+  "generated_label": "Tue 22 Dec 2026, 7:58 PM UTC+7",
+  "hash": "510409d6b7214205"
 }
