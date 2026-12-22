@@ -15681,15 +15681,6 @@
       "auto": true
     },
     {
-      "id": "veeam-ta-2026-12-21",
-      "company": "Veeam",
-      "title": "Veeam TA screening (Senior Software Engineer)",
-      "type": "interview",
-      "start": "2026-12-21T17:00:00+07:00",
-      "end": "2026-12-21T17:15:00+07:00",
-      "note": "Microsoft Teams, 3:30-3:45 PM IST; interviewer Joel Sorna"
-    },
-    {
       "id": "auto-oa-walmart-global-tech-2026-12-23",
       "company": "Walmart Global Tech",
       "title": "Walmart Global Tech assessment due",
@@ -15699,6 +15690,24 @@
       "deadline": true,
       "note": "From tracker status",
       "auto": true
+    },
+    {
+      "id": "veeam-ta-2026-12-21",
+      "company": "Veeam",
+      "title": "Veeam TA screening (Senior Software Engineer)",
+      "type": "interview",
+      "start": "2027-01-04T16:15:00+07:00",
+      "end": "2027-01-04T16:35:00+07:00",
+      "note": "Microsoft Teams, 2:45-3:05 PM IST; interviewer Joel Sorna"
+    },
+    {
+      "id": "voy-2027-01-05",
+      "company": "Voy",
+      "title": "Voy interview (Senior Backend Engineer)",
+      "type": "interview",
+      "start": "2027-01-05T18:30:00+07:00",
+      "end": "2027-01-05T19:00:00+07:00",
+      "note": "Video interview, 5:00-5:30 PM IST"
     }
   ],
   "actions": [
@@ -15820,10 +15829,17 @@
       "title": "Arctic Wolf Senior Developer 1 (R26_1373): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-e683bc43d818",
+      "priority": "medium",
+      "title": "Microsoft Senior Software Engineer - Agentic AI & Backend (200056110): no saved login for this portal",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T16:17+07:00",
-  "generated_label": "Tue 22 Dec 2026, 4:17 PM UTC+7",
-  "hash": "e13c71e9112ac38b"
+  "generated_at": "2026-12-22T16:18+07:00",
+  "generated_label": "Tue 22 Dec 2026, 4:18 PM UTC+7",
+  "hash": "4b2590286e15c326"
 }
