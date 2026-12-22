@@ -8619,8 +8619,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -13707,8 +13707,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15582,6 +15582,30 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1299,
+      "company": "Autodesk",
+      "role": "Principal Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1300,
+      "company": "Morgan Stanley",
+      "role": "Principal Software Engineer - Vice President",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15715,10 +15739,17 @@
       "title": "Microsoft Senior Software Engineer (200070679): no saved login for this portal",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-cc9b9b426e0a",
+      "priority": "medium",
+      "title": "Morgan Stanley Principal Software Engineer - VP (PT-JR047448): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T13:13+07:00",
-  "generated_label": "Tue 22 Dec 2026, 1:13 PM UTC+7",
-  "hash": "99e993623344b5b7"
+  "generated_at": "2026-12-22T13:46+07:00",
+  "generated_label": "Tue 22 Dec 2026, 1:46 PM UTC+7",
+  "hash": "877c988f47b2d9db"
 }
