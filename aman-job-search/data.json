@@ -15582,10 +15582,17 @@
       "title": "Optum Senior Software Engineer I, Pune (req 2388057): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-987bcecec25a",
+      "priority": "medium",
+      "title": "Atlassian Senior Software Engineer - Trusted Data Platform, Bengaluru/remote: portal account needs a sign-up with you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T09:46+07:00",
-  "generated_label": "Tue 22 Dec 2026, 9:46 AM UTC+7",
-  "hash": "ae0b6ae0e1454210"
+  "generated_at": "2026-12-22T10:13+07:00",
+  "generated_label": "Tue 22 Dec 2026, 10:13 AM UTC+7",
+  "hash": "f5f4f3d6022cd420"
 }
