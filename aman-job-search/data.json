@@ -16101,10 +16101,24 @@
       "title": "Micron ESI AI Data Engineer (JR119806): a required question needs your answer",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-9aa1c3ab00b4",
+      "priority": "medium",
+      "title": "Citi Java Springboot Senior Developer (261011229): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-981e1d670064",
+      "priority": "medium",
+      "title": "Morgan Stanley Lead Software Engineering, Japan Operations Technology (JR045739): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T20:45+07:00",
-  "generated_label": "Tue 22 Dec 2026, 8:45 PM UTC+7",
-  "hash": "fabfd458336fee96"
+  "generated_at": "2026-12-22T21:14+07:00",
+  "generated_label": "Tue 22 Dec 2026, 9:14 PM UTC+7",
+  "hash": "35c1838f8fe1479d"
 }
