@@ -3191,9 +3191,9 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "submitted",
-      "status_label": "Unclear",
-      "updated": "2026-12-14"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-21"
     },
     {
       "n": 267,
@@ -4706,16 +4706,16 @@
       "end": "2026-12-23T14:44:00+07:00",
       "deadline": true,
       "approx": true,
-      "note": "Sent 18 Dec 2:44 PM ICT (next stage after the 18 Dec interview). Submit within 5 calendar days of receiving the brief, so by about Wed 23 Dec 2:44 PM ICT (1:14 PM IST); BJAK will move the window if it doesn't work. GitHub repository, about 120 minutes of work, then a 30-minute review. BJAK reminder 21 Dec 9:00 AM ICT (7:30 AM IST). No submission mail found (checked 22 Dec morning)."
+      "note": "URGENT: BJAK reminder 21 Dec 9:00 AM ICT (7:30 AM IST) says the application will be withdrawn if the completed assessment or a response is not received within 24 hours, i.e. about Tue 22 Dec 9:00 AM ICT (7:30 AM IST). Original brief (18 Dec 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT. GitHub repository, about 120 minutes of work, then a 30-minute review. No submission mail found (checked 22 Dec morning)."
     }
   ],
   "actions": [
     {
       "id": "bjak-practical-exercise",
       "priority": "high",
-      "title": "BJAK Lead Engineer - AI Payments App: practical exercise (take-home), submit by about tomorrow, Wed 23 Dec, 2:44 PM ICT (1:14 PM IST)",
-      "detail": "BJAK sent the exercise 18 Dec, 2:44 PM ICT, inviting you to the next stage. Submit within 5 calendar days of receiving the brief; BJAK will move the window if it doesn't work. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review. BJAK sent a reminder on 21 Dec, 9:00 AM ICT (7:30 AM IST).",
-      "due": "2026-12-23T14:44:00+07:00"
+      "title": "BJAK Lead Engineer - AI Payments App: practical exercise, URGENT: reminder says submit or respond within 24 hours, by about today, Tue 22 Dec, 9:00 AM ICT (7:30 AM IST)",
+      "detail": "BJAK reminder 21 Dec, 9:00 AM ICT (7:30 AM IST): \"if we do not receive your completed assessment or a response within the next 24 hours, we will proceed to withdraw your application from consideration.\" It adds: \"If you require additional time, please let us know.\" The original brief (18 Dec, 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review.",
+      "due": "2026-12-22T09:00:00+07:00"
     },
     {
       "id": "perk-intro-booked",
@@ -4767,13 +4767,6 @@
       "since": "2026-12-06"
     },
     {
-      "id": "veeam-coderpad",
-      "priority": "medium",
-      "title": "Veeam technical assessment (CoderPad): the deadline, about Mon 21 Dec, 4:36 PM ICT (3:06 PM IST), has passed",
-      "detail": "CoderPad reminder 21 Dec 4:45 PM ICT. Veeam then sent \"Thank you for your interest in Veeam Software\" 21 Dec 6:23 PM ICT (\"After careful consideration, we've decided to ...\", preview cut off), so the application status stays unclear. Check your Veeam mail or candidate portal.",
-      "due": "2026-12-21T15:06:00+05:30"
-    },
-    {
       "id": "scb-gsa",
       "priority": "high",
       "title": "Standard Chartered Global Skills Assessment, Senior Developer: no deadline given",
@@ -4793,10 +4786,11 @@
     "tracker_status_changes": [
       "Closed: PPRO Senior Software Engineer - Local payments",
       "Closed: Visa Staff SW Engineer",
-      "Rejected: Hive Autonomy Senior / Staff Machine Learning Engineer"
+      "Rejected: Hive Autonomy Senior / Staff Machine Learning Engineer",
+      "Rejected: Veeam Senior SWE"
     ]
   },
-  "generated_at": "2026-12-22T06:48+05:30",
-  "generated_ict": "Tue 22 Dec 2026, 6:48 AM IST",
-  "hash": "47ca9427a6f82369"
+  "generated_at": "2026-12-22T06:52+05:30",
+  "generated_ict": "Tue 22 Dec 2026, 6:52 AM IST",
+  "hash": "3793eb7dd4171594"
 }
