@@ -8151,8 +8151,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -9771,8 +9771,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "assessment",
+      "status_label": "Assessment",
       "updated": "2026-12-17"
     },
     {
@@ -9987,8 +9987,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -14247,8 +14247,8 @@
       "country": "Not stated",
       "source": "Lever",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15666,6 +15666,66 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1306,
+      "company": "Citi",
+      "role": "Senior Java Developer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1307,
+      "company": "Citi",
+      "role": "Senior Java Springboot Developer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1308,
+      "company": "Citi",
+      "role": "Senior Java Developer - Assistant Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1309,
+      "company": "Citi",
+      "role": "Java Solutions Engineer - Assistant Vice President",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1310,
+      "company": "Citi",
+      "role": "Senior Applications Developer, Java and Python",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15783,7 +15843,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T17:23+07:00",
-  "generated_label": "Tue 22 Dec 2026, 5:23 PM UTC+7",
-  "hash": "5447c42a237d7583"
+  "generated_at": "2026-12-22T17:54+07:00",
+  "generated_label": "Tue 22 Dec 2026, 5:54 PM UTC+7",
+  "hash": "48eb5e2cb1e7dce3"
 }
