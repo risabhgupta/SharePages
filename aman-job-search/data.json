@@ -15747,8 +15747,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     },
     {
@@ -15758,6 +15758,78 @@
       "location": "Pune",
       "country": "India",
       "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1314,
+      "company": "Citi",
+      "role": "Pyspark Databricks Data Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1315,
+      "company": "Vodafone (VOIS)",
+      "role": "Cloud ML Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1316,
+      "company": "Vodafone (VOIS)",
+      "role": "Machine Learning Engineer - Generative AI & Agentic AI",
+      "location": "Pune",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1317,
+      "company": "Druva",
+      "role": "Senior Staff Software Engineer (Product Platform)",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1318,
+      "company": "Netspend",
+      "role": "Sr. Software Engineer",
+      "location": "Noida",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1319,
+      "company": "Netskope",
+      "role": "Staff Engineer, DSPM",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
       "applied": "2026-12-22",
       "status": "acknowledged",
       "status_label": "Acknowledged",
@@ -15883,10 +15955,17 @@
       "title": "Societe Generale Lead Software Engineer - MLOps Engineer (26000IAE): a required question needs your answer",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-7d70f5c6fc41",
+      "priority": "medium",
+      "title": "Allstate Java Backend Developer Consultant/Senior Consultant (R34065): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T18:36+07:00",
-  "generated_label": "Tue 22 Dec 2026, 6:36 PM UTC+7",
-  "hash": "0e0cfb7cefb5e0a1"
+  "generated_at": "2026-12-22T18:50+07:00",
+  "generated_label": "Tue 22 Dec 2026, 6:50 PM UTC+7",
+  "hash": "d9e2fb841181196b"
 }
