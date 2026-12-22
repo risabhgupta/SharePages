@@ -16134,10 +16134,17 @@
       "title": "Wells Fargo Lead Software Engineer (R-593710): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-9dc8a82a3c5c",
+      "priority": "medium",
+      "title": "Accenture Custom Software Engineer, Spring Boot (ATCI-5783442-S2071439): no saved login for this portal",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T22:31+07:00",
-  "generated_label": "Tue 22 Dec 2026, 10:31 PM UTC+7",
-  "hash": "d147a38b909c511f"
+  "generated_at": "2026-12-22T22:47+07:00",
+  "generated_label": "Tue 22 Dec 2026, 10:47 PM UTC+7",
+  "hash": "95424bd6c2e05914"
 }
