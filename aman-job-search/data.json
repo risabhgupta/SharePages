@@ -15954,6 +15954,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1330,
+      "company": "Dun & Bradstreet",
+      "role": "Java Developer II",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -16082,10 +16094,17 @@
       "title": "Allstate Java Backend Developer Consultant/Senior Consultant (R34065): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-44474f07cd7d",
+      "priority": "medium",
+      "title": "Micron ESI AI Data Engineer (JR119806): a required question needs your answer",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T20:18+07:00",
-  "generated_label": "Tue 22 Dec 2026, 8:18 PM UTC+7",
-  "hash": "7978bdae05c95656"
+  "generated_at": "2026-12-22T20:45+07:00",
+  "generated_label": "Tue 22 Dec 2026, 8:45 PM UTC+7",
+  "hash": "fabfd458336fee96"
 }
