@@ -14511,8 +14511,8 @@
       "country": "Estonia",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15498,6 +15498,30 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1292,
+      "company": "PayPal",
+      "role": "Sr Software Engineer (EDM Rule Operations Tools)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1293,
+      "company": "NVIDIA",
+      "role": "Senior System Software Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15596,10 +15620,17 @@
       "title": "Citi Java Applications Development - Assistant Vice President, Pune: Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-5bda432948c5",
+      "priority": "medium",
+      "title": "NVIDIA Senior System Software Engineer (JR2032146): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T11:44+07:00",
-  "generated_label": "Tue 22 Dec 2026, 11:44 AM UTC+7",
-  "hash": "164d22289f2f200b"
+  "generated_at": "2026-12-22T12:16+07:00",
+  "generated_label": "Tue 22 Dec 2026, 12:16 PM UTC+7",
+  "hash": "8baec7edda86b22b"
 }
