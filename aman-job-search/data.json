@@ -16002,6 +16002,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1334,
+      "company": "Autodesk",
+      "role": "Data Engineer with AI, Technical Advisory",
+      "location": "Kraków",
+      "country": "Poland",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -16172,10 +16184,17 @@
       "title": "Omnissa Staff Engineer - Python (Backend) (R-101232): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-9254011d4ef5",
+      "priority": "medium",
+      "title": "Palo Alto Networks Staff IT Software Engineer: Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T00:15+07:00",
-  "generated_label": "Wed 23 Dec 2026, 12:15 AM UTC+7",
-  "hash": "803af4f9893a43e5"
+  "generated_at": "2026-12-23T00:44+07:00",
+  "generated_label": "Wed 23 Dec 2026, 12:44 AM UTC+7",
+  "hash": "90a9b4b46acb466c"
 }
