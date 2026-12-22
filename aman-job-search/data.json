@@ -4599,8 +4599,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-08",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-08"
     },
     {
@@ -13119,8 +13119,8 @@
       "country": "Netherlands",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -13179,8 +13179,8 @@
       "country": "France",
       "source": "Ashby",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15918,6 +15918,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1327,
+      "company": "Citi",
+      "role": "Senior Python Developer - Assistant Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1328,
+      "company": "Citi",
+      "role": "Senior Product Engineer (AI-first, Forward-Deployed), VP",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1329,
+      "company": "Citi",
+      "role": "Senior FX Cross Border Payments and AI Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -16049,7 +16085,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T19:58+07:00",
-  "generated_label": "Tue 22 Dec 2026, 7:58 PM UTC+7",
-  "hash": "510409d6b7214205"
+  "generated_at": "2026-12-22T20:18+07:00",
+  "generated_label": "Tue 22 Dec 2026, 8:18 PM UTC+7",
+  "hash": "7978bdae05c95656"
 }
