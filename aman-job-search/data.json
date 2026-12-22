@@ -15589,10 +15589,17 @@
       "title": "Atlassian Senior Software Engineer - Trusted Data Platform, Bengaluru/remote: portal account needs a sign-up with you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-fa07697bdeeb",
+      "priority": "medium",
+      "title": "Citi Java Applications Development - Assistant Vice President, Pune: Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T10:43+07:00",
-  "generated_label": "Tue 22 Dec 2026, 10:43 AM UTC+7",
-  "hash": "46d5f9c4fc57b9b0"
+  "generated_at": "2026-12-22T11:44+07:00",
+  "generated_label": "Tue 22 Dec 2026, 11:44 AM UTC+7",
+  "hash": "164d22289f2f200b"
 }
