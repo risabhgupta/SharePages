@@ -15486,6 +15486,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1291,
+      "company": "Optum (UnitedHealth Group)",
+      "role": "Senior Software Engineer I",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15556,10 +15568,24 @@
       "title": "Palo Alto Networks Principal Engineer Software, AI & Cloud Infra (Prisma SD WAN - NetSec, Bengaluru East): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-326ceff2b95d",
+      "priority": "low",
+      "title": "JPMorgan Chase Lead Software Engineer - Java, Bengaluru: captcha could not be solved",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-53c4d355af5b",
+      "priority": "medium",
+      "title": "Optum Senior Software Engineer I, Pune (req 2388057): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T08:55+07:00",
-  "generated_label": "Tue 22 Dec 2026, 8:55 AM UTC+7",
-  "hash": "77e345ad8a598ee0"
+  "generated_at": "2026-12-22T09:46+07:00",
+  "generated_label": "Tue 22 Dec 2026, 9:46 AM UTC+7",
+  "hash": "ae0b6ae0e1454210"
 }
