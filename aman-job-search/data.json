@@ -6435,8 +6435,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-14",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-14"
     },
     {
@@ -10059,8 +10059,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -11763,8 +11763,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -14343,8 +14343,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15726,6 +15726,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1311,
+      "company": "Citi",
+      "role": "Senior Java Developer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1312,
+      "company": "Citi",
+      "role": "Java Springboot Senior Developer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1313,
+      "company": "Citi",
+      "role": "Senior Platform Engineer (Python/AI) - Assistant Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15852,5 +15888,5 @@
   "resolved_actions": [],
   "generated_at": "2026-12-22T18:36+07:00",
   "generated_label": "Tue 22 Dec 2026, 6:36 PM UTC+7",
-  "hash": "423ff4444e418058"
+  "hash": "0e0cfb7cefb5e0a1"
 }
