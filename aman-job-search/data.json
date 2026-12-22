@@ -16074,6 +16074,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1340,
+      "company": "Netflix",
+      "role": "Senior Software Engineer 5, Java Platform Team",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1341,
+      "company": "Netflix",
+      "role": "Senior Software Engineer 5 - Change Systems",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Career site  Eightfold",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16247,7 +16271,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T02:41+07:00",
-  "generated_label": "Wed 23 Dec 2026, 2:41 AM UTC+7",
-  "hash": "b419ef588e677adb"
+  "generated_at": "2026-12-23T03:54+07:00",
+  "generated_label": "Wed 23 Dec 2026, 3:54 AM UTC+7",
+  "hash": "596defeb12565c37"
 }
