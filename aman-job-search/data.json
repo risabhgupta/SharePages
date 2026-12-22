@@ -15840,10 +15840,17 @@
       "title": "Autodesk Principal Software Engineer (26WD103012): a required question needs your answer",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-c34c07ccb359",
+      "priority": "medium",
+      "title": "Societe Generale Lead Software Engineer - MLOps Engineer (26000IAE): a required question needs your answer",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T17:54+07:00",
-  "generated_label": "Tue 22 Dec 2026, 5:54 PM UTC+7",
-  "hash": "48eb5e2cb1e7dce3"
+  "generated_at": "2026-12-22T18:36+07:00",
+  "generated_label": "Tue 22 Dec 2026, 6:36 PM UTC+7",
+  "hash": "423ff4444e418058"
 }
