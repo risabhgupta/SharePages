@@ -14379,8 +14379,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -16137,7 +16137,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T22:30+07:00",
-  "generated_label": "Tue 22 Dec 2026, 10:30 PM UTC+7",
-  "hash": "fb4effb96efde84d"
+  "generated_at": "2026-12-22T22:31+07:00",
+  "generated_label": "Tue 22 Dec 2026, 10:31 PM UTC+7",
+  "hash": "d147a38b909c511f"
 }
