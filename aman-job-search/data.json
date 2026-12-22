@@ -2500,7 +2500,7 @@
       "source": "career site direct",
       "applied": "2026-12-07",
       "status": "interview",
-      "status_label": "Interview invite",
+      "status_label": "Interview scheduled",
       "updated": "2026-12-07"
     },
     {
@@ -15522,6 +15522,66 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1294,
+      "company": "Everbridge",
+      "role": "Senior Software Engineer I – Backend & AI-Enabled",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1295,
+      "company": "Citi",
+      "role": "Java Backend Developer-Legacy Application",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1296,
+      "company": "Citi",
+      "role": "Backend Java Developer - Assistant Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1297,
+      "company": "Microsoft",
+      "role": "Senior Software Engineer - Distributed System",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1298,
+      "company": "Microsoft",
+      "role": "Senior Software Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15627,10 +15687,38 @@
       "title": "NVIDIA Senior System Software Engineer (JR2032146): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-ce18fc72d75c",
+      "priority": "medium",
+      "title": "Citi Java Backend Developer-Legacy Application (261012853): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-9215fb73ab58",
+      "priority": "medium",
+      "title": "Citi Backend Java Developer - AVP (26995392): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-739e95b39be2",
+      "priority": "medium",
+      "title": "Microsoft Senior Software Engineer - Distributed System (200071634): no saved login for this portal",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-1b332326b5a7",
+      "priority": "medium",
+      "title": "Microsoft Senior Software Engineer (200070679): no saved login for this portal",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T12:16+07:00",
-  "generated_label": "Tue 22 Dec 2026, 12:16 PM UTC+7",
-  "hash": "8baec7edda86b22b"
+  "generated_at": "2026-12-22T13:13+07:00",
+  "generated_label": "Tue 22 Dec 2026, 1:13 PM UTC+7",
+  "hash": "99e993623344b5b7"
 }
