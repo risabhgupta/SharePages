@@ -16062,6 +16062,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1339,
+      "company": "DriveWealth",
+      "role": "Senior Software Engineer, Execution Services",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16235,7 +16247,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T02:09+07:00",
-  "generated_label": "Wed 23 Dec 2026, 2:09 AM UTC+7",
-  "hash": "5f9ca5b5f564c934"
+  "generated_at": "2026-12-23T02:41+07:00",
+  "generated_label": "Wed 23 Dec 2026, 2:41 AM UTC+7",
+  "hash": "b419ef588e677adb"
 }
