@@ -8691,8 +8691,8 @@
       "country": "Netherlands",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -15519,8 +15519,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     },
     {
@@ -15543,8 +15543,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     },
     {
@@ -15555,36 +15555,12 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "closed",
+      "status_label": "Closed",
       "updated": "2026-12-22"
     },
     {
       "n": 1297,
-      "company": "Microsoft",
-      "role": "Senior Software Engineer - Distributed System",
-      "location": "Bengaluru",
-      "country": "India",
-      "source": "Employer career site  Eightfol",
-      "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
-      "updated": "2026-12-22"
-    },
-    {
-      "n": 1298,
-      "company": "Microsoft",
-      "role": "Senior Software Engineer",
-      "location": "Hyderabad",
-      "country": "India",
-      "source": "Employer career site  Eightfol",
-      "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
-      "updated": "2026-12-22"
-    },
-    {
-      "n": 1299,
       "company": "Autodesk",
       "role": "Principal Data Engineer",
       "location": "Bengaluru",
@@ -15596,19 +15572,19 @@
       "updated": "2026-12-22"
     },
     {
-      "n": 1300,
+      "n": 1298,
       "company": "Morgan Stanley",
       "role": "Principal Software Engineer - Vice President",
       "location": "Mumbai",
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     },
     {
-      "n": 1301,
+      "n": 1299,
       "company": "Sonar",
       "role": "Senior Site Reliability Engineer - Code Security",
       "location": "Geneva",
@@ -15620,7 +15596,7 @@
       "updated": "2026-12-22"
     },
     {
-      "n": 1302,
+      "n": 1300,
       "company": "Farfetch (Luxclusif)",
       "role": "Senior Data Engineer",
       "location": "Porto",
@@ -15632,7 +15608,7 @@
       "updated": "2026-12-22"
     },
     {
-      "n": 1303,
+      "n": 1301,
       "company": "Arctic Wolf",
       "role": "Senior Developer 1",
       "location": "Bengaluru",
@@ -15644,7 +15620,7 @@
       "updated": "2026-12-22"
     },
     {
-      "n": 1304,
+      "n": 1302,
       "company": "Sysdig",
       "role": "Senior Infrastructure Engineer",
       "location": "India",
@@ -15656,15 +15632,39 @@
       "updated": "2026-12-22"
     },
     {
-      "n": 1305,
-      "company": "Microsoft",
-      "role": "Senior Software Engineer - Agentic AI & Backend",
-      "location": "Hyderabad",
+      "n": 1303,
+      "company": "Autodesk",
+      "role": "Principal Data Engineer (PySpark, AI)",
+      "location": "Bengaluru",
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Need account",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1304,
+      "company": "Citi",
+      "role": "Core Java Backend Developer - Assistant Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1305,
+      "company": "Citi",
+      "role": "Senior Java Developer - Assistant Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     }
   ],
@@ -15775,64 +15775,15 @@
       "since": "2026-12-22"
     },
     {
-      "id": "handoff-5bda432948c5",
-      "priority": "medium",
-      "title": "NVIDIA Senior System Software Engineer (JR2032146): Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-ce18fc72d75c",
-      "priority": "medium",
-      "title": "Citi Java Backend Developer-Legacy Application (261012853): Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-9215fb73ab58",
-      "priority": "medium",
-      "title": "Citi Backend Java Developer - AVP (26995392): Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-739e95b39be2",
-      "priority": "medium",
-      "title": "Microsoft Senior Software Engineer - Distributed System (200071634): no saved login for this portal",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-1b332326b5a7",
-      "priority": "medium",
-      "title": "Microsoft Senior Software Engineer (200070679): no saved login for this portal",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-cc9b9b426e0a",
-      "priority": "medium",
-      "title": "Morgan Stanley Principal Software Engineer - VP (PT-JR047448): Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
       "id": "handoff-a900662bd017",
       "priority": "medium",
       "title": "Autodesk Principal Software Engineer (26WD103012): a required question needs your answer",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
-    },
-    {
-      "id": "handoff-e683bc43d818",
-      "priority": "medium",
-      "title": "Microsoft Senior Software Engineer - Agentic AI & Backend (200056110): no saved login for this portal",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T16:42+07:00",
-  "generated_label": "Tue 22 Dec 2026, 4:42 PM UTC+7",
-  "hash": "f5cfd893cbd4419a"
+  "generated_at": "2026-12-22T17:23+07:00",
+  "generated_label": "Tue 22 Dec 2026, 5:23 PM UTC+7",
+  "hash": "5447c42a237d7583"
 }
