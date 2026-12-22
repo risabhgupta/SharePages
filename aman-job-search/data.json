@@ -15783,8 +15783,8 @@
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     },
     {
@@ -15795,8 +15795,8 @@
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2026-12-22",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-22"
     },
     {
@@ -15962,10 +15962,17 @@
       "title": "Allstate Java Backend Developer Consultant/Senior Consultant (R34065): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-70bae8ba87a7",
+      "priority": "medium",
+      "title": "Citi 5 roles: 261014923, 261015632, 261016697, 261016110, 261017431: Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T18:50+07:00",
-  "generated_label": "Tue 22 Dec 2026, 6:50 PM UTC+7",
-  "hash": "d9e2fb841181196b"
+  "generated_at": "2026-12-22T19:21+07:00",
+  "generated_label": "Tue 22 Dec 2026, 7:21 PM UTC+7",
+  "hash": "25a9586a72a00d59"
 }
