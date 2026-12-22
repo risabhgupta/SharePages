@@ -16050,6 +16050,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1338,
+      "company": "LemFi",
+      "role": "Staff Engineer - Credit",
+      "location": "India",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16223,7 +16235,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T01:44+07:00",
-  "generated_label": "Wed 23 Dec 2026, 1:44 AM UTC+7",
-  "hash": "d6c1fe9e60fe1344"
+  "generated_at": "2026-12-23T02:09+07:00",
+  "generated_label": "Wed 23 Dec 2026, 2:09 AM UTC+7",
+  "hash": "5f9ca5b5f564c934"
 }
