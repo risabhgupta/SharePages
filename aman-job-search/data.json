@@ -11979,8 +11979,8 @@
       "country": "Czechia",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -13335,8 +13335,8 @@
       "country": "Netherlands",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -16127,10 +16127,17 @@
       "title": "Morgan Stanley Lead Software Engineering, Japan Operations Technology (JR045739): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-70905baf5666",
+      "priority": "medium",
+      "title": "Wells Fargo Lead Software Engineer (R-593710): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-22"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T21:54+07:00",
-  "generated_label": "Tue 22 Dec 2026, 9:54 PM UTC+7",
-  "hash": "10e0498862f07d21"
+  "generated_at": "2026-12-22T22:30+07:00",
+  "generated_label": "Tue 22 Dec 2026, 10:30 PM UTC+7",
+  "hash": "fb4effb96efde84d"
 }
