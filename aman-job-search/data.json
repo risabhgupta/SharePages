@@ -15966,6 +15966,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1331,
+      "company": "UKG",
+      "role": "Staff Software Engineer- Eng",
+      "location": "Pune",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -16118,7 +16130,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T21:14+07:00",
-  "generated_label": "Tue 22 Dec 2026, 9:14 PM UTC+7",
-  "hash": "35c1838f8fe1479d"
+  "generated_at": "2026-12-22T21:54+07:00",
+  "generated_label": "Tue 22 Dec 2026, 9:54 PM UTC+7",
+  "hash": "10e0498862f07d21"
 }
