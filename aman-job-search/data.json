@@ -3303,8 +3303,8 @@
       "country": "Portugal",
       "source": "swe_pool  round 21:10, career ",
       "applied": "2026-12-07",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -11607,8 +11607,8 @@
       "country": "Thailand",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -12111,8 +12111,8 @@
       "country": "Finland",
       "source": "Ashby",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -15756,7 +15756,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T13:47+07:00",
-  "generated_label": "Tue 22 Dec 2026, 1:47 PM UTC+7",
-  "hash": "f6a6ab8861c5aa63"
+  "generated_at": "2026-12-22T14:13+07:00",
+  "generated_label": "Tue 22 Dec 2026, 2:13 PM UTC+7",
+  "hash": "2beba79408fe1264"
 }
