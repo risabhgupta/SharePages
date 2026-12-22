@@ -15606,6 +15606,18 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1301,
+      "company": "Sonar",
+      "role": "Senior Site Reliability Engineer - Code Security",
+      "location": "Geneva",
+      "country": "Switzerland",
+      "source": "Lever",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15756,7 +15768,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T14:13+07:00",
-  "generated_label": "Tue 22 Dec 2026, 2:13 PM UTC+7",
-  "hash": "2beba79408fe1264"
+  "generated_at": "2026-12-22T14:40+07:00",
+  "generated_label": "Tue 22 Dec 2026, 2:40 PM UTC+7",
+  "hash": "5818e0b34c8e2f07"
 }
