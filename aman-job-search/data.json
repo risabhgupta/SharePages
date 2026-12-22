@@ -16014,6 +16014,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1335,
+      "company": "The Trade Desk",
+      "role": "Senior Software Engineer - DataProc",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1336,
+      "company": "Sportradar",
+      "role": "Staff Java Software Engineer",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -16151,13 +16175,6 @@
       "since": "2026-12-22"
     },
     {
-      "id": "handoff-9aa1c3ab00b4",
-      "priority": "medium",
-      "title": "Citi Java Springboot Senior Developer (261011229): Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-22"
-    },
-    {
       "id": "handoff-981e1d670064",
       "priority": "medium",
       "title": "Morgan Stanley Lead Software Engineering, Japan Operations Technology (JR045739): Workday sign-in or account needed",
@@ -16194,7 +16211,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T00:44+07:00",
-  "generated_label": "Wed 23 Dec 2026, 12:44 AM UTC+7",
-  "hash": "90a9b4b46acb466c"
+  "generated_at": "2026-12-23T01:28+07:00",
+  "generated_label": "Wed 23 Dec 2026, 1:28 AM UTC+7",
+  "hash": "26c7757cd1125322"
 }
