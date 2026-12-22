@@ -15450,6 +15450,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1288,
+      "company": "Squarespace",
+      "role": "Senior Software Engineer, Compute",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1289,
+      "company": "GitLab",
+      "role": "Staff Backend Engineer (Go), Application Lifecycle",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1290,
+      "company": "Resend",
+      "role": "Data Engineer",
+      "location": "",
+      "country": "Not stated",
+      "source": "Ashby",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15523,7 +15559,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T06:16+07:00",
-  "generated_label": "Tue 22 Dec 2026, 6:16 AM UTC+7",
-  "hash": "afc15dc3e5d9a348"
+  "generated_at": "2026-12-22T08:55+07:00",
+  "generated_label": "Tue 22 Dec 2026, 8:55 AM UTC+7",
+  "hash": "77e345ad8a598ee0"
 }
