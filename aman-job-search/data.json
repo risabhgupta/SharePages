@@ -10875,8 +10875,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-18",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -11787,8 +11787,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -14187,8 +14187,8 @@
       "country": "Finland",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -14367,8 +14367,8 @@
       "country": "Netherlands",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15642,6 +15642,30 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1304,
+      "company": "Sysdig",
+      "role": "Senior Infrastructure Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
+    },
+    {
+      "n": 1305,
+      "company": "Microsoft",
+      "role": "Senior Software Engineer - Agentic AI & Backend",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15799,7 +15823,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T15:48+07:00",
-  "generated_label": "Tue 22 Dec 2026, 3:48 PM UTC+7",
-  "hash": "288740ac6190a07e"
+  "generated_at": "2026-12-22T16:17+07:00",
+  "generated_label": "Tue 22 Dec 2026, 4:17 PM UTC+7",
+  "hash": "e13c71e9112ac38b"
 }
