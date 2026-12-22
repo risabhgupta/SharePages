@@ -7131,8 +7131,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-15",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-15"
     },
     {
@@ -10011,8 +10011,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10107,8 +10107,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10131,8 +10131,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10791,8 +10791,8 @@
       "country": "Not stated",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -10839,8 +10839,8 @@
       "country": "Not stated",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -14691,8 +14691,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -15435,8 +15435,8 @@
       "country": "Netherlands",
       "source": "Recruitee",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -15618,6 +15618,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1302,
+      "company": "Farfetch (Luxclusif)",
+      "role": "Senior Data Engineer",
+      "location": "Porto",
+      "country": "Portugal",
+      "source": "Lever",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -15768,7 +15780,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T14:40+07:00",
-  "generated_label": "Tue 22 Dec 2026, 2:40 PM UTC+7",
-  "hash": "5818e0b34c8e2f07"
+  "generated_at": "2026-12-22T15:12+07:00",
+  "generated_label": "Tue 22 Dec 2026, 3:12 PM UTC+7",
+  "hash": "91375c0317e0bb21"
 }
