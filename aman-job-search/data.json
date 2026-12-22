@@ -15990,6 +15990,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-22"
+    },
+    {
+      "n": 1333,
+      "company": "Autodesk",
+      "role": "Senior Software Engineer",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-22",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-22"
     }
   ],
   "upcoming": [
@@ -16163,7 +16175,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-22T23:54+07:00",
-  "generated_label": "Tue 22 Dec 2026, 11:54 PM UTC+7",
-  "hash": "ff86b45255f6a7b3"
+  "generated_at": "2026-12-23T00:15+07:00",
+  "generated_label": "Wed 23 Dec 2026, 12:15 AM UTC+7",
+  "hash": "803af4f9893a43e5"
 }
