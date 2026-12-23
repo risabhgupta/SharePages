@@ -9243,8 +9243,8 @@
       "country": "Sweden",
       "source": "Teamtailor",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -16359,8 +16359,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-23",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-23"
     },
     {
@@ -16748,7 +16748,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T18:01+07:00",
-  "generated_label": "Wed 23 Dec 2026, 6:01 PM UTC+7",
-  "hash": "561884f10c8709d4"
+  "generated_at": "2026-12-23T18:02+07:00",
+  "generated_label": "Wed 23 Dec 2026, 6:02 PM UTC+7",
+  "hash": "e24614aa1e386168"
 }
