@@ -16314,6 +16314,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1360,
+      "company": "Ericsson",
+      "role": "Senior Software Engineer - BE",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SuccessFactors",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16535,6 +16547,13 @@
       "since": "2026-12-23"
     },
     {
+      "id": "handoff-ericsson-794254-account",
+      "priority": "low",
+      "title": "Ericsson Senior Software Engineer - BE, Bangalore (794254): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
       "id": "handoff-optum-2399533-account",
       "priority": "low",
       "title": "Optum Senior Data Engineering Consultant, Hyderabad (req 2399533): needs you",
@@ -16571,7 +16590,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T14:27+07:00",
-  "generated_label": "Wed 23 Dec 2026, 2:27 PM UTC+7",
-  "hash": "52d115f4541f949b"
+  "generated_at": "2026-12-23T14:47+07:00",
+  "generated_label": "Wed 23 Dec 2026, 2:47 PM UTC+7",
+  "hash": "8ca406a0a21dfb7b"
 }
