@@ -10779,8 +10779,8 @@
       "country": "Not stated",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -13203,8 +13203,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -14559,8 +14559,8 @@
       "country": "Thailand",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -16278,6 +16278,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1357,
+      "company": "Deutsche Bank",
+      "role": "Python Developer, AVP",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1358,
+      "company": "Optum (UnitedHealth Group)",
+      "role": "Senior Data Engineering Consultant",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16499,6 +16523,13 @@
       "since": "2026-12-23"
     },
     {
+      "id": "handoff-optum-2399533-account",
+      "priority": "low",
+      "title": "Optum Senior Data Engineering Consultant, Hyderabad (req 2399533): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
       "id": "handoff-citi-261015789-signin",
       "priority": "medium",
       "title": "Citi Senior Java, Spring Boot and AI Developer, Pune (261015789): Workday sign-in or account needed",
@@ -16528,7 +16559,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T13:21+07:00",
-  "generated_label": "Wed 23 Dec 2026, 1:21 PM UTC+7",
-  "hash": "a11325fbf337dcf5"
+  "generated_at": "2026-12-23T13:57+07:00",
+  "generated_label": "Wed 23 Dec 2026, 1:57 PM UTC+7",
+  "hash": "f9a931e7ab109d1e"
 }
