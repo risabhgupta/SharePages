@@ -16374,6 +16374,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1365,
+      "company": "UKG",
+      "role": "Staff Software Engineer- Eng - JAVA & AI - Product Engineering",
+      "location": "Noida",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1366,
+      "company": "Citi",
+      "role": "Lead Java Developer- Vice President",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16635,10 +16659,17 @@
       "title": "Gilead Sciences Data Engineer, Bengaluru (R0056798): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-citi-261015539-signin",
+      "priority": "medium",
+      "title": "Citi Lead Java Developer - Vice President, Pune (261015539): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T16:34+07:00",
-  "generated_label": "Wed 23 Dec 2026, 4:34 PM UTC+7",
-  "hash": "97c6c1d1e58f18f0"
+  "generated_at": "2026-12-23T16:59+07:00",
+  "generated_label": "Wed 23 Dec 2026, 4:59 PM UTC+7",
+  "hash": "347b3ad5d39da21b"
 }
