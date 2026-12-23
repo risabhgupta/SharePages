@@ -16182,6 +16182,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1349,
+      "company": "Societe Generale GSC",
+      "role": "Lead Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1350,
+      "company": "Societe Generale GSC",
+      "role": "Lead Software Engineer (657)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16383,7 +16407,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T08:09+07:00",
-  "generated_label": "Wed 23 Dec 2026, 8:09 AM UTC+7",
-  "hash": "aa04ae902b48f663"
+  "generated_at": "2026-12-23T08:23+07:00",
+  "generated_label": "Wed 23 Dec 2026, 8:23 AM UTC+7",
+  "hash": "d77a0e448ccf8ffb"
 }
