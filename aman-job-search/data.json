@@ -16326,6 +16326,30 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1361,
+      "company": "Mastercard",
+      "role": "Lead Software Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Employer career site  Phenom g",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1362,
+      "company": "Mastercard",
+      "role": "Senior Software Engineer-2",
+      "location": "India",
+      "country": "India",
+      "source": "Employer career site  Phenom g",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16526,13 +16550,6 @@
       "since": "2026-12-23"
     },
     {
-      "id": "handoff-mc-r292981-signin",
-      "priority": "medium",
-      "title": "Mastercard Senior Software Engineer-2, Vadodara (R-292981): Workday sign-in or account needed",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-23"
-    },
-    {
       "id": "handoff-7a41e2af2ea9",
       "priority": "medium",
       "title": "CloudPay Senior Software Engineer, Barcelona (JR1001350): Workday sign-in or account needed",
@@ -16590,7 +16607,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T14:47+07:00",
-  "generated_label": "Wed 23 Dec 2026, 2:47 PM UTC+7",
-  "hash": "8ca406a0a21dfb7b"
+  "generated_at": "2026-12-23T15:44+07:00",
+  "generated_label": "Wed 23 Dec 2026, 3:44 PM UTC+7",
+  "hash": "8ec765956cbd039f"
 }
