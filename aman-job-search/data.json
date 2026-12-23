@@ -16911,8 +16911,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-24",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-24"
     },
     {
@@ -17376,5 +17376,5 @@
   "resolved_actions": [],
   "generated_at": "2026-12-24T02:45+07:00",
   "generated_label": "Thu 24 Dec 2026, 2:45 AM UTC+7",
-  "hash": "7f25a657483dc568"
+  "hash": "58a1f985fac7eb5a"
 }
