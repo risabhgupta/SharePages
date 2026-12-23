@@ -3095,9 +3095,9 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-05",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-05"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-22"
     },
     {
       "n": 259,
@@ -3828,7 +3828,7 @@
       "source": "Ashby",
       "applied": "2026-12-06",
       "status": "closed",
-      "status_label": "Closed",
+      "status_label": "Closed (position no longer available)",
       "updated": "2026-12-21"
     },
     {
@@ -4679,9 +4679,9 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-17"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-22"
     },
     {
       "n": 391,
@@ -4706,28 +4706,28 @@
       "end": "2026-12-23T14:44:00+07:00",
       "deadline": true,
       "approx": true,
-      "note": "URGENT: BJAK reminder 21 Dec 9:00 AM ICT (7:30 AM IST) says the application will be withdrawn if the completed assessment or a response is not received within 24 hours, i.e. about Tue 22 Dec 9:00 AM ICT (7:30 AM IST). Original brief (18 Dec 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT. GitHub repository, about 120 minutes of work, then a 30-minute review. No submission mail found (checked 22 Dec morning)."
+      "note": "The BJAK reminder of 21 Dec 9:00 AM ICT (7:30 AM IST) said the application would be withdrawn if the completed assessment or a response was not received within 24 hours, i.e. about Tue 22 Dec 9:00 AM ICT (7:30 AM IST); that window has passed. No BJAK mail since the reminder (no withdrawal, no submission received) and nothing sent to BJAK (checked 23 Dec morning). Original brief (18 Dec 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT (1:14 PM IST). GitHub repository, about 120 minutes of work, then a 30-minute review."
     }
   ],
   "actions": [
     {
       "id": "bjak-practical-exercise",
       "priority": "high",
-      "title": "BJAK Lead Engineer - AI Payments App: practical exercise, URGENT: reminder says submit or respond within 24 hours, by about today, Tue 22 Dec, 9:00 AM ICT (7:30 AM IST)",
-      "detail": "BJAK reminder 21 Dec, 9:00 AM ICT (7:30 AM IST): \"if we do not receive your completed assessment or a response within the next 24 hours, we will proceed to withdraw your application from consideration.\" It adds: \"If you require additional time, please let us know.\" The original brief (18 Dec, 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review.",
-      "due": "2026-12-22T09:00:00+07:00"
+      "title": "BJAK Lead Engineer - AI Payments App: practical exercise. The reminder's 24-hour window (about Tue 22 Dec, 9:00 AM ICT / 7:30 AM IST) has passed; the original brief's 5 days end about today, Wed 23 Dec, 2:44 PM ICT (1:14 PM IST)",
+      "detail": "BJAK reminder 21 Dec, 9:00 AM ICT (7:30 AM IST): \"if we do not receive your completed assessment or a response within the next 24 hours, we will proceed to withdraw your application from consideration.\" It adds: \"If you require additional time, please let us know.\" No BJAK mail since that reminder (no withdrawal, no submission received) and nothing sent to BJAK (checked 23 Dec morning). The original brief (18 Dec, 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review.",
+      "due": "2026-12-23T14:44:00+07:00"
     },
     {
       "id": "perk-intro-booked",
       "priority": "high",
       "title": "Perk Senior Software Engineer (London): intro call not held; book a new slot in the week commencing Mon 4 Jan 2027",
-      "detail": "You asked to reschedule on 18 Dec, 4:56 PM ICT. Perk replied 5:00 PM ICT: 18 Dec was the recruiter's last day; book something in the week commencing 4 Jan using the same Calendly link sent by Perk. No new slot booked. No new Perk mail or calendar slot since (checked 22 Dec morning)."
+      "detail": "You asked to reschedule on 18 Dec, 4:56 PM ICT. Perk replied 5:00 PM ICT: 18 Dec was the recruiter's last day; book something in the week commencing 4 Jan using the same Calendly link sent by Perk. No new slot booked. No new Perk mail or calendar slot since (checked 23 Dec morning)."
     },
     {
       "id": "atob-cv-sent",
       "priority": "low",
       "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
-      "detail": "No reply from the recruiter since the CV was sent (checked 22 Dec morning). Nothing needed now."
+      "detail": "No reply from the recruiter since the CV was sent (checked 23 Dec morning). Nothing needed now."
     },
     {
       "id": "google-oa",
@@ -4775,22 +4775,20 @@
     {
       "id": "aig-hays-inmail",
       "priority": "low",
-      "title": "LinkedIn InMail from Hays Japan: AIG Senior Full Stack Engineer (Java / Angular / GCP), 21 Dec 4:30 PM ICT",
-      "detail": "Recruiter outreach; no AIG application on file. Reply only if interested."
+      "title": "LinkedIn InMail from Hays Japan: AIG Senior Full Stack Engineer (Java / Angular / GCP), 21 Dec 4:30 PM ICT: you replied 22 Dec 11:26 AM ICT",
+      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 23 Dec morning). Waiting on the recruiter."
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-22.md",
+    "digest": "Job_Search_Digest_2026-12-23.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Closed: PPRO Senior Software Engineer - Local payments",
-      "Closed: Visa Staff SW Engineer",
-      "Rejected: Hive Autonomy Senior / Staff Machine Learning Engineer",
-      "Rejected: Veeam Senior SWE"
+      "Rejected: Couchbase Sr SWE, Bangalore",
+      "Rejected: UiPath Senior Software Engineer, Bengaluru"
     ]
   },
-  "generated_at": "2026-12-22T06:52+05:30",
-  "generated_ict": "Tue 22 Dec 2026, 6:52 AM IST",
-  "hash": "3793eb7dd4171594"
+  "generated_at": "2026-12-23T06:43+05:30",
+  "generated_ict": "Wed 23 Dec 2026, 6:43 AM IST",
+  "hash": "d75caba6dfe52157"
 }
