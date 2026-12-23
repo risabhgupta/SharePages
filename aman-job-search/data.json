@@ -12963,8 +12963,8 @@
       "country": "Germany",
       "source": "Ashby",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -16408,7 +16408,7 @@
       "source": "LinkedIn",
       "applied": "2026-12-23",
       "status": "submitted",
-      "status_label": "Held",
+      "status_label": "Submitted",
       "updated": "2026-12-23"
     },
     {
@@ -16421,6 +16421,102 @@
       "applied": "2026-12-23",
       "status": "submitted",
       "status_label": "Held",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1369,
+      "company": "Proximity Works",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1370,
+      "company": "Innovaccer",
+      "role": "Software Development Engineer III Backend (Data Platform)",
+      "location": "Noida",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1371,
+      "company": "Innovaccer",
+      "role": "Software Development Engineer II/III (01)",
+      "location": "Noida",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1372,
+      "company": "Honeywell",
+      "role": "Lead SW Architect",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1373,
+      "company": "Hexagon India",
+      "role": "Senior Software Engineer - Backend Development",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1374,
+      "company": "1GLOBAL",
+      "role": "Senior Java Software Engineer",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Workable",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1375,
+      "company": "RemoFirst",
+      "role": "Staff Backend Engineer",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Workable",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1376,
+      "company": "Ajaib",
+      "role": "Principal Backend Engineer",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Workable",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
       "updated": "2026-12-23"
     }
   ],
@@ -16719,13 +16815,6 @@
       "since": "2026-12-23"
     },
     {
-      "id": "handoff-bytedance-4504659801-question",
-      "priority": "low",
-      "title": "ByteDance Senior Backend Engineer - Global Payment, Singapore: needs you",
-      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
-      "since": "2026-12-23"
-    },
-    {
       "id": "handoff-jpmc-210819015-captcha",
       "priority": "low",
       "title": "JPMorgan Chase Lead Software Engineer - Java, AWS, Hyderabad (210819015): captcha could not be solved",
@@ -16748,7 +16837,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T18:02+07:00",
-  "generated_label": "Wed 23 Dec 2026, 6:02 PM UTC+7",
-  "hash": "e24614aa1e386168"
+  "generated_at": "2026-12-23T18:36+07:00",
+  "generated_label": "Wed 23 Dec 2026, 6:36 PM UTC+7",
+  "hash": "6a0ddb949e67a3de"
 }
