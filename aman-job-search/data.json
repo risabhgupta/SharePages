@@ -16440,10 +16440,17 @@
       "title": "Ameriprise Technical Lead - Java Developer, Noida: Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-mc-r292981-signin",
+      "priority": "medium",
+      "title": "Mastercard Senior Software Engineer-2, Vadodara (R-292981): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T09:21+07:00",
-  "generated_label": "Wed 23 Dec 2026, 9:21 AM UTC+7",
-  "hash": "2f3484057e14c450"
+  "generated_at": "2026-12-23T10:10+07:00",
+  "generated_label": "Wed 23 Dec 2026, 10:10 AM UTC+7",
+  "hash": "04f3ba5c9cd0297a"
 }
