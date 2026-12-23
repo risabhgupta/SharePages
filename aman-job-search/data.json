@@ -10719,8 +10719,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -16035,8 +16035,8 @@
       "country": "Poland",
       "source": "SmartRecruiters",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -16590,6 +16590,54 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1383,
+      "company": "eBay",
+      "role": "Sr, Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1384,
+      "company": "Marriott Tech Accelerator",
+      "role": "Senior Data Engineer II [T500-31706]",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1385,
+      "company": "Larsen & Toubro-Vyoma",
+      "role": "Senior Platform Developer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1386,
+      "company": "TMUS Global Solutions",
+      "role": "Sr Engineer, AI [T500-30757]",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16913,10 +16961,24 @@
       "title": "BNP Paribas AML - Senior Data Engineer, Bengaluru (112629): needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-expedia-r111636-account",
+      "priority": "medium",
+      "title": "Expedia Software Development Engineer III, Gurgaon (R-111636): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-candescent-r0002576-account",
+      "priority": "medium",
+      "title": "Candescent SW Engineer III, Hyderabad (R0002576): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T19:43+07:00",
-  "generated_label": "Wed 23 Dec 2026, 7:43 PM UTC+7",
-  "hash": "b854ba139d2e387e"
+  "generated_at": "2026-12-23T20:55+07:00",
+  "generated_label": "Wed 23 Dec 2026, 8:55 PM UTC+7",
+  "hash": "f68b9d374c1c30e5"
 }
