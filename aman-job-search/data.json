@@ -16890,6 +16890,66 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1408,
+      "company": "Spreetail",
+      "role": "Senior Software Engineer (India)",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1409,
+      "company": "TriNet",
+      "role": "Senior MLOps Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1410,
+      "company": "JPMorgan Chase",
+      "role": "Lead Software Engineer- Java, Kafka, AWS, AI",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Company career site  Oracle HC",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1411,
+      "company": "Fidelity Investments",
+      "role": "Senior Software Engineer",
+      "location": "Ireland",
+      "country": "Ireland",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1412,
+      "company": "PTSB",
+      "role": "Senior Engineer (Backend)",
+      "location": "Cork",
+      "country": "Ireland",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17290,10 +17350,31 @@
       "title": "BrightEdge Senior Software Engineer, India: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-fidelity-2138138-account",
+      "priority": "low",
+      "title": "Fidelity Investments Senior Software Engineer (2138138), Galway: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-ptsb-103132-account",
+      "priority": "low",
+      "title": "PTSB Senior Engineer (Backend) (103132), Cork/Dublin: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-jpmc-210789752-captcha",
+      "priority": "low",
+      "title": "JPMorgan Chase Lead Software Engineer- Java, Kafka, AWS, AI (210789752), Hyderabad: captcha could not be solved",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T01:47+07:00",
-  "generated_label": "Thu 24 Dec 2026, 1:47 AM UTC+7",
-  "hash": "2172154d8ce570ae"
+  "generated_at": "2026-12-24T02:45+07:00",
+  "generated_label": "Thu 24 Dec 2026, 2:45 AM UTC+7",
+  "hash": "7f25a657483dc568"
 }
