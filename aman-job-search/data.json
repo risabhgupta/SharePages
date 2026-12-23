@@ -16122,6 +16122,18 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1344,
+      "company": "Goldman Sachs",
+      "role": "GBM Public Dept - Vice President - Software Engineering",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Employer career site  Oracle H",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16292,10 +16304,24 @@
       "title": "Palo Alto Networks Staff IT Software Engineer: Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-22"
+    },
+    {
+      "id": "handoff-8033db36a726",
+      "priority": "medium",
+      "title": "Goldman Sachs IAM Engineering VP, Warsaw (191620): a required question needs your answer",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-ea3c5a0a0109",
+      "priority": "medium",
+      "title": "Goldman Sachs Core Engineering SRE VP, Bengaluru (191280): a required question needs your answer",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T06:15+07:00",
-  "generated_label": "Wed 23 Dec 2026, 6:15 AM UTC+7",
-  "hash": "223e909f09f6c9b3"
+  "generated_at": "2026-12-23T07:09+07:00",
+  "generated_label": "Wed 23 Dec 2026, 7:09 AM UTC+7",
+  "hash": "0e17ea04218fa4be"
 }
