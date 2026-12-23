@@ -8055,8 +8055,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -11115,8 +11115,8 @@
       "country": "Spain",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -12423,8 +12423,8 @@
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -14991,8 +14991,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-21",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-21"
     },
     {
@@ -15219,8 +15219,8 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-21",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-21"
     },
     {
@@ -15399,8 +15399,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-21",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-21"
     },
     {
@@ -15843,8 +15843,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -16350,6 +16350,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1363,
+      "company": "Ebury",
+      "role": "Senior Data Engineer - Platform",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1364,
+      "company": "Gilead Sciences",
+      "role": "Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16604,10 +16628,17 @@
       "title": "CrowdStrike Engineer III - Cloud (IoT Security), Pune (R29229): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-gilead-r0056798-account",
+      "priority": "medium",
+      "title": "Gilead Sciences Data Engineer, Bengaluru (R0056798): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T15:44+07:00",
-  "generated_label": "Wed 23 Dec 2026, 3:44 PM UTC+7",
-  "hash": "8ec765956cbd039f"
+  "generated_at": "2026-12-23T16:34+07:00",
+  "generated_label": "Wed 23 Dec 2026, 4:34 PM UTC+7",
+  "hash": "97c6c1d1e58f18f0"
 }
