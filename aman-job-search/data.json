@@ -15915,8 +15915,8 @@
       "country": "United Kingdom",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -17455,7 +17455,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T03:45+07:00",
-  "generated_label": "Thu 24 Dec 2026, 3:45 AM UTC+7",
-  "hash": "2761bd214b4f30d7"
+  "generated_at": "2026-12-24T04:54+07:00",
+  "generated_label": "Thu 24 Dec 2026, 4:54 AM UTC+7",
+  "hash": "5b3c1d15d0273d44"
 }
