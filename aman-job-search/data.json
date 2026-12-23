@@ -1311,8 +1311,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-07",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-07"
     },
     {
@@ -8127,8 +8127,8 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -15831,8 +15831,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -15867,8 +15867,8 @@
       "country": "Ireland",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -16710,6 +16710,66 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1393,
+      "company": "PayPal",
+      "role": "Staff Software Engineer, Back End",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1394,
+      "company": "Eltropy",
+      "role": "Senior Backend Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1395,
+      "company": "Rent the Runway",
+      "role": "Software Engineer III - Back End",
+      "location": "Ireland",
+      "country": "Ireland",
+      "source": "Greenhouse",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1396,
+      "company": "Expedia",
+      "role": "Software Development Engineer III",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1397,
+      "company": "GE Vernova",
+      "role": "Sr Software Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -17061,10 +17121,24 @@
       "title": "Infor Team Lead, Software Development (Java & AWS), Hyderabad: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-expedia-sde3-r111636-account",
+      "priority": "low",
+      "title": "Expedia Software Development Engineer III (R-111636), Gurgaon: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-gevernova-r5061740-account",
+      "priority": "low",
+      "title": "GE Vernova Sr Software Engineer (R5061740), Hyderabad: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T22:45+07:00",
-  "generated_label": "Wed 23 Dec 2026, 10:45 PM UTC+7",
-  "hash": "2b1d668377eed72f"
+  "generated_at": "2026-12-24T00:00+07:00",
+  "generated_label": "Thu 24 Dec 2026, 12:00 AM UTC+7",
+  "hash": "4f3e1be745ef66d9"
 }
