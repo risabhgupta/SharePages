@@ -15111,8 +15111,8 @@
       "country": "Not stated",
       "source": "Greenhouse",
       "applied": "2026-12-21",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-21"
     },
     {
@@ -16722,7 +16722,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T17:32+07:00",
-  "generated_label": "Wed 23 Dec 2026, 5:32 PM UTC+7",
-  "hash": "e2ad48f4d2047852"
+  "generated_at": "2026-12-23T17:35+07:00",
+  "generated_label": "Wed 23 Dec 2026, 5:35 PM UTC+7",
+  "hash": "fab95b04b21b1949"
 }
