@@ -16806,6 +16806,90 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1401,
+      "company": "Alef Education",
+      "role": "Big Data Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1402,
+      "company": "Cisco",
+      "role": "Senior Site Reliability Engineer - Kubernetes, AWS, Kafka & Cassandra",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1403,
+      "company": "Paylocity",
+      "role": "Senior Engineer Software, Cloud",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1404,
+      "company": "YouTrip",
+      "role": "Senior DevOps Engineer",
+      "location": "Chennai",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1405,
+      "company": "BrightEdge",
+      "role": "Senior Software Engineer",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1406,
+      "company": "Empower",
+      "role": "Sr Engineer Software",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1407,
+      "company": "Manhattan Associates",
+      "role": "Technical Lead - Java",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17185,10 +17269,31 @@
       "title": "JioStar Staff Software Development Engineer (JR12714), Bengaluru: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-empower-r0062230-account",
+      "priority": "low",
+      "title": "Empower Sr Engineer Software (R0062230), Bengaluru: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-manhattan-techlead-java-account",
+      "priority": "low",
+      "title": "Manhattan Associates Technical Lead - Java, Bengaluru: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-brightedge-4496908847-questions",
+      "priority": "low",
+      "title": "BrightEdge Senior Software Engineer, India: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T00:47+07:00",
-  "generated_label": "Thu 24 Dec 2026, 12:47 AM UTC+7",
-  "hash": "66b068b5b12afcfc"
+  "generated_at": "2026-12-24T01:47+07:00",
+  "generated_label": "Thu 24 Dec 2026, 1:47 AM UTC+7",
+  "hash": "2172154d8ce570ae"
 }
