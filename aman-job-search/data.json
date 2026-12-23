@@ -11343,8 +11343,8 @@
       "country": "Estonia",
       "source": "SmartRecruiters",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -16398,6 +16398,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1367,
+      "company": "ByteDance",
+      "role": "Senior Backend Engineer - Global Payment",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16424,6 +16436,15 @@
       "auto": true
     },
     {
+      "id": "metropolis-2026-12-28",
+      "company": "Metropolis Technologies",
+      "title": "Metropolis first round (paired programming)",
+      "type": "interview",
+      "start": "2026-12-28T14:00:00+05:30",
+      "end": "2026-12-28T15:00:00+05:30",
+      "note": "HackerRank, 2:00-3:00 PM IST"
+    },
+    {
       "id": "veeam-ta-2026-12-21",
       "company": "Veeam",
       "title": "Veeam TA screening (Senior Software Engineer)",
@@ -16433,6 +16454,15 @@
       "note": "Microsoft Teams, 2:45-3:05 PM IST; interviewer Joel Sorna"
     },
     {
+      "id": "metropolis-2027-01-04",
+      "company": "Metropolis Technologies",
+      "title": "Metropolis manager interview",
+      "type": "interview",
+      "start": "2027-01-04T17:00:00+05:30",
+      "end": "2027-01-04T18:00:00+05:30",
+      "note": "Google Meet, 5:00-6:00 PM IST"
+    },
+    {
       "id": "voy-2027-01-05",
       "company": "Voy",
       "title": "Voy interview (Senior Backend Engineer)",
@@ -16440,6 +16470,15 @@
       "start": "2027-01-05T18:30:00+07:00",
       "end": "2027-01-05T19:00:00+07:00",
       "note": "Video interview, 5:00-5:30 PM IST"
+    },
+    {
+      "id": "mongodb-2027-01-07",
+      "company": "MongoDB",
+      "title": "MongoDB coding round 1 (Senior Software Engineer)",
+      "type": "interview",
+      "start": "2027-01-07T17:00:00+05:30",
+      "end": "2027-01-07T18:00:00+05:30",
+      "note": "Zoom and CoderPad, 5:00-6:00 PM IST"
     }
   ],
   "actions": [
@@ -16666,10 +16705,24 @@
       "title": "Citi Lead Java Developer - Vice President, Pune (261015539): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-bytedance-4504659801-question",
+      "priority": "low",
+      "title": "ByteDance Senior Backend Engineer - Global Payment, Singapore: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-jpmc-210819015-captcha",
+      "priority": "low",
+      "title": "JPMorgan Chase Lead Software Engineer - Java, AWS, Hyderabad (210819015): captcha could not be solved",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T16:59+07:00",
-  "generated_label": "Wed 23 Dec 2026, 4:59 PM UTC+7",
-  "hash": "347b3ad5d39da21b"
+  "generated_at": "2026-12-23T17:32+07:00",
+  "generated_label": "Wed 23 Dec 2026, 5:32 PM UTC+7",
+  "hash": "e2ad48f4d2047852"
 }
