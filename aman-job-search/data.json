@@ -16447,10 +16447,24 @@
       "title": "Mastercard Senior Software Engineer-2, Vadodara (R-292981): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-7a41e2af2ea9",
+      "priority": "medium",
+      "title": "CloudPay Senior Software Engineer, Barcelona (JR1001350): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-mck-jr0158993-account",
+      "priority": "medium",
+      "title": "McKesson Sr. AI/ML Engineer, AI Lab, Cork (JR0158993): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T10:45+07:00",
-  "generated_label": "Wed 23 Dec 2026, 10:45 AM UTC+7",
-  "hash": "90b6a7c20c097e7c"
+  "generated_at": "2026-12-23T11:31+07:00",
+  "generated_label": "Wed 23 Dec 2026, 11:31 AM UTC+7",
+  "hash": "53a4d9f8a914603f"
 }
