@@ -8139,8 +8139,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -12039,8 +12039,8 @@
       "country": "Sweden",
       "source": "Ashby",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -15471,8 +15471,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -16611,8 +16611,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-23",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-23"
     },
     {
@@ -16637,6 +16637,78 @@
       "applied": "2026-12-23",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1387,
+      "company": "Uber",
+      "role": "Sr Software Engineer - Data",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1388,
+      "company": "Netspend",
+      "role": "Software Engineer Lead - Backend Modernization",
+      "location": "Noida",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1389,
+      "company": "OpenText",
+      "role": "Lead Java Software Developer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1390,
+      "company": "Element5",
+      "role": "Senior Software Engineer",
+      "location": "Chennai",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1391,
+      "company": "M2P Fintech",
+      "role": "Senior SDE - Java",
+      "location": "Chennai",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-23"
+    },
+    {
+      "n": 1392,
+      "company": "Infor",
+      "role": "Team Lead, Software Development (Java & AWS)",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Held",
       "updated": "2026-12-23"
     }
   ],
@@ -16975,10 +17047,24 @@
       "title": "Candescent SW Engineer III, Hyderabad (R0002576): Workday sign-in or account needed",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-m2p-senior-sde-java-account",
+      "priority": "low",
+      "title": "M2P Fintech Senior SDE - Java, Chennai: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-infor-team-lead-agreement-question",
+      "priority": "low",
+      "title": "Infor Team Lead, Software Development (Java & AWS), Hyderabad: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T20:55+07:00",
-  "generated_label": "Wed 23 Dec 2026, 8:55 PM UTC+7",
-  "hash": "f68b9d374c1c30e5"
+  "generated_at": "2026-12-23T22:45+07:00",
+  "generated_label": "Wed 23 Dec 2026, 10:45 PM UTC+7",
+  "hash": "2b1d668377eed72f"
 }
