@@ -16131,8 +16131,8 @@
       "country": "Poland",
       "source": "Employer career site  Oracle H",
       "applied": "2026-12-23",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-23"
     }
   ],
@@ -16321,7 +16321,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T07:09+07:00",
-  "generated_label": "Wed 23 Dec 2026, 7:09 AM UTC+7",
-  "hash": "0e17ea04218fa4be"
+  "generated_at": "2026-12-23T07:10+07:00",
+  "generated_label": "Wed 23 Dec 2026, 7:10 AM UTC+7",
+  "hash": "efddb4f6860e2f54"
 }
