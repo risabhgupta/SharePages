@@ -10671,8 +10671,8 @@
       "country": "Germany",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -16410,6 +16410,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-23"
+    },
+    {
+      "n": 1368,
+      "company": "Decathlon",
+      "role": "Lead Java Developer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-23",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-23"
     }
   ],
   "upcoming": [
@@ -16719,10 +16731,24 @@
       "title": "JPMorgan Chase Lead Software Engineer - Java, AWS, Hyderabad (210819015): captcha could not be solved",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-decathlon-4748845-question",
+      "priority": "low",
+      "title": "Decathlon Lead Java Developer, Bengaluru (4748845): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
+    },
+    {
+      "id": "handoff-thomsonreuters-jreq206424-account",
+      "priority": "medium",
+      "title": "Thomson Reuters Associate Lead Software Engineer, Hyderabad (JREQ206424): Workday sign-in or account needed",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-23"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-23T17:35+07:00",
-  "generated_label": "Wed 23 Dec 2026, 5:35 PM UTC+7",
-  "hash": "fab95b04b21b1949"
+  "generated_at": "2026-12-23T18:01+07:00",
+  "generated_label": "Wed 23 Dec 2026, 6:01 PM UTC+7",
+  "hash": "561884f10c8709d4"
 }
