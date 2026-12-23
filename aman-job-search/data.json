@@ -7191,8 +7191,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-15",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-15"
     },
     {
@@ -16950,6 +16950,66 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1413,
+      "company": "GovTech Singapore",
+      "role": "Senior Software Engineer, Ministry of Sustainability and Environment (MSE)",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1414,
+      "company": "BlackLine",
+      "role": "Senior Data Engineer (6yrs - 9yrs)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1415,
+      "company": "Bloomberg",
+      "role": "Senior Software Engineer - Data License Analytics",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1416,
+      "company": "Vanguard",
+      "role": "Data Engineer, Specialist",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1417,
+      "company": "Vanguard",
+      "role": "Application Engineering Technical Lead - II",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17371,10 +17431,31 @@
       "title": "JPMorgan Chase Lead Software Engineer- Java, Kafka, AWS, AI (210789752), Hyderabad: captcha could not be solved",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-bloomberg-10055152-account",
+      "priority": "low",
+      "title": "Bloomberg Senior Software Engineer - Data License Analytics (10055152), Pune: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-vanguard-182646-account",
+      "priority": "low",
+      "title": "Vanguard Data Engineer, Specialist (182646), Hyderabad: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-vanguard-184535-account",
+      "priority": "low",
+      "title": "Vanguard Application Engineering Technical Lead - II (184535), Hyderabad: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T02:45+07:00",
-  "generated_label": "Thu 24 Dec 2026, 2:45 AM UTC+7",
-  "hash": "58a1f985fac7eb5a"
+  "generated_at": "2026-12-24T03:45+07:00",
+  "generated_label": "Thu 24 Dec 2026, 3:45 AM UTC+7",
+  "hash": "2761bd214b4f30d7"
 }
