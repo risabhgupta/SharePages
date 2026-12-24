@@ -18042,6 +18042,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-25"
+    },
+    {
+      "n": 1504,
+      "company": "GovTech Singapore",
+      "role": "Staff Software Engineer (PDE)",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18583,7 +18595,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T04:14+07:00",
-  "generated_label": "Fri 25 Dec 2026, 4:14 AM UTC+7",
-  "hash": "6788b3dfaad9d4d2"
+  "generated_at": "2026-12-25T05:12+07:00",
+  "generated_label": "Fri 25 Dec 2026, 5:12 AM UTC+7",
+  "hash": "bcb41b26ab2df8ee"
 }
