@@ -3543,8 +3543,8 @@
       "country": "India",
       "source": "Career site  amazon.jobs, acco",
       "applied": "2026-12-08",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "closed",
+      "status_label": "Closed",
       "updated": "2026-12-08"
     },
     {
@@ -17515,7 +17515,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T06:07+07:00",
-  "generated_label": "Thu 24 Dec 2026, 6:07 AM UTC+7",
-  "hash": "509702234931970d"
+  "generated_at": "2026-12-24T07:40+07:00",
+  "generated_label": "Thu 24 Dec 2026, 7:40 AM UTC+7",
+  "hash": "a5512508f3151b6a"
 }
