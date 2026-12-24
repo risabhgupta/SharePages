@@ -18051,8 +18051,8 @@
       "country": "Singapore",
       "source": "Greenhouse",
       "applied": "2026-12-25",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-25"
     }
   ],
@@ -18595,7 +18595,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T05:12+07:00",
-  "generated_label": "Fri 25 Dec 2026, 5:12 AM UTC+7",
-  "hash": "bcb41b26ab2df8ee"
+  "generated_at": "2026-12-25T05:13+07:00",
+  "generated_label": "Fri 25 Dec 2026, 5:13 AM UTC+7",
+  "hash": "b539603fc7192e64"
 }
