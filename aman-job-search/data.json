@@ -17598,6 +17598,42 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1467,
+      "company": "Toast",
+      "role": "Senior Software Engineer, Application Infrastructure",
+      "location": "Dublin",
+      "country": "Ireland",
+      "source": "Company site",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1468,
+      "company": "Ebury",
+      "role": "Senior Software Engineer (Money Flows)",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "Greenhouse",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1469,
+      "company": "HSBC",
+      "role": "Java Developer /Associate Director",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -18087,10 +18123,17 @@
       "title": "UPS Senior Applications Developer - Java, SQL, Springboot: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-hsbc-71979",
+      "priority": "low",
+      "title": "HSBC Java Developer /Associate Director: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T19:29+07:00",
-  "generated_label": "Thu 24 Dec 2026, 7:29 PM UTC+7",
-  "hash": "a164ddfd306e9a10"
+  "generated_at": "2026-12-24T20:03+07:00",
+  "generated_label": "Thu 24 Dec 2026, 8:03 PM UTC+7",
+  "hash": "0fa0a8d73a8d53e5"
 }
