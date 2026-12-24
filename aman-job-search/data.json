@@ -18018,6 +18018,30 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-25"
+    },
+    {
+      "n": 1502,
+      "company": "osapiens",
+      "role": "Senior Software Engineer - Backend (Java) (m/f/x)",
+      "location": "Germany",
+      "country": "Germany",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1503,
+      "company": "The Walt Disney Company",
+      "role": "Senior Software Engineer I",
+      "location": "India",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18559,7 +18583,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T02:45+07:00",
-  "generated_label": "Fri 25 Dec 2026, 2:45 AM UTC+7",
-  "hash": "2b241f3c94587110"
+  "generated_at": "2026-12-25T04:14+07:00",
+  "generated_label": "Fri 25 Dec 2026, 4:14 AM UTC+7",
+  "hash": "6788b3dfaad9d4d2"
 }
