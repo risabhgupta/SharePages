@@ -17238,6 +17238,18 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1437,
+      "company": "KNIME",
+      "role": "Senior Software Engineer (m/f/d) in Berlin or Konstanz",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Personio",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17683,7 +17695,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T10:53+07:00",
-  "generated_label": "Thu 24 Dec 2026, 10:53 AM UTC+7",
-  "hash": "6a2fcbfa5f1fda09"
+  "generated_at": "2026-12-24T11:21+07:00",
+  "generated_label": "Thu 24 Dec 2026, 11:21 AM UTC+7",
+  "hash": "f80cd94e6cd1386f"
 }
