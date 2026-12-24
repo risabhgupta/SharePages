@@ -10239,8 +10239,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -14739,8 +14739,8 @@
       "country": "Singapore",
       "source": "Ashby",
       "applied": "2026-12-21",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-21"
     },
     {
@@ -16761,6 +16761,54 @@
     },
     {
       "n": 1397,
+      "company": "KAYAK",
+      "role": "Senior Data Platform Engineer",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1398,
+      "company": "DriveWealth",
+      "role": "Senior Software Development Engineer, Post Trade - Options",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1399,
+      "company": "FloQast",
+      "role": "Senior Data Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1400,
+      "company": "Nium",
+      "role": "Sr Data Engineer",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1401,
       "company": "Accompany Health",
       "role": "Senior Backend Engineer (Java)",
       "location": "Bengaluru",
@@ -16772,7 +16820,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1398,
+      "n": 1402,
       "company": "TikTok",
       "role": "Backend Engineer, Global Live (Core Service)",
       "location": "Singapore",
@@ -16784,7 +16832,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1399,
+      "n": 1403,
       "company": "ByteDance",
       "role": "Senior Backend Engineer (Payment Product and Solution) - Global Payment",
       "location": "Singapore",
@@ -16796,7 +16844,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1400,
+      "n": 1404,
       "company": "TikTok",
       "role": "Backend Software Engineer (Transactions) - TikTok Local Services",
       "location": "Singapore",
@@ -16808,7 +16856,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1401,
+      "n": 1405,
       "company": "Alef Education",
       "role": "Big Data Engineer",
       "location": "India",
@@ -16820,7 +16868,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1402,
+      "n": 1406,
       "company": "Cisco",
       "role": "Senior Site Reliability Engineer - Kubernetes, AWS, Kafka & Cassandra",
       "location": "Hyderabad",
@@ -16832,7 +16880,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1403,
+      "n": 1407,
       "company": "Paylocity",
       "role": "Senior Engineer Software, Cloud",
       "location": "Bengaluru",
@@ -16844,7 +16892,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1404,
+      "n": 1408,
       "company": "YouTrip",
       "role": "Senior DevOps Engineer",
       "location": "Chennai",
@@ -16856,7 +16904,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1405,
+      "n": 1409,
       "company": "BrightEdge",
       "role": "Senior Software Engineer",
       "location": "India",
@@ -16868,7 +16916,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1406,
+      "n": 1410,
       "company": "Empower",
       "role": "Sr Engineer Software",
       "location": "Bengaluru",
@@ -16880,7 +16928,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1407,
+      "n": 1411,
       "company": "Manhattan Associates",
       "role": "Technical Lead - Java",
       "location": "Bengaluru",
@@ -16892,7 +16940,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1408,
+      "n": 1412,
       "company": "Spreetail",
       "role": "Senior Software Engineer (India)",
       "location": "India",
@@ -16904,7 +16952,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1409,
+      "n": 1413,
       "company": "TriNet",
       "role": "Senior MLOps Engineer",
       "location": "Hyderabad",
@@ -16916,7 +16964,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1410,
+      "n": 1414,
       "company": "JPMorgan Chase",
       "role": "Lead Software Engineer- Java, Kafka, AWS, AI",
       "location": "Hyderabad",
@@ -16928,7 +16976,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1411,
+      "n": 1415,
       "company": "Fidelity Investments",
       "role": "Senior Software Engineer",
       "location": "Ireland",
@@ -16940,7 +16988,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1412,
+      "n": 1416,
       "company": "PTSB",
       "role": "Senior Engineer (Backend)",
       "location": "Cork",
@@ -16952,7 +17000,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1413,
+      "n": 1417,
       "company": "GovTech Singapore",
       "role": "Senior Software Engineer, Ministry of Sustainability and Environment (MSE)",
       "location": "Singapore",
@@ -16964,7 +17012,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1414,
+      "n": 1418,
       "company": "BlackLine",
       "role": "Senior Data Engineer (6yrs - 9yrs)",
       "location": "Bengaluru",
@@ -16976,7 +17024,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1415,
+      "n": 1419,
       "company": "Bloomberg",
       "role": "Senior Software Engineer - Data License Analytics",
       "location": "Pune",
@@ -16988,7 +17036,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1416,
+      "n": 1420,
       "company": "Vanguard",
       "role": "Data Engineer, Specialist",
       "location": "Hyderabad",
@@ -17000,7 +17048,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1417,
+      "n": 1421,
       "company": "Vanguard",
       "role": "Application Engineering Technical Lead - II",
       "location": "Hyderabad",
@@ -17012,7 +17060,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1418,
+      "n": 1422,
       "company": "PayerMax",
       "role": "Senior Software Engineer, Global Payments Engineering",
       "location": "Singapore",
@@ -17024,7 +17072,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1419,
+      "n": 1423,
       "company": "TikTok",
       "role": "Senior Backend Software Engineer (Location-Based Services) - TikTok Local Service",
       "location": "Singapore",
@@ -17036,7 +17084,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1420,
+      "n": 1424,
       "company": "Dun & Bradstreet",
       "role": "Software Engineer II",
       "location": "Hyderabad",
@@ -17048,7 +17096,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1421,
+      "n": 1425,
       "company": "GovTech Singapore",
       "role": "Senior Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team",
       "location": "Singapore",
@@ -17060,7 +17108,7 @@
       "updated": "2026-12-24"
     },
     {
-      "n": 1422,
+      "n": 1426,
       "company": "Version 1",
       "role": "Senior Java Developer",
       "location": "Dublin",
@@ -17069,6 +17117,18 @@
       "applied": "2026-12-24",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1427,
+      "company": "Marketnode",
+      "role": "Senior DevOps Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-24"
     }
   ],
@@ -17515,7 +17575,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T08:17+07:00",
-  "generated_label": "Thu 24 Dec 2026, 8:17 AM UTC+7",
-  "hash": "fc501eb26d208c61"
+  "generated_at": "2026-12-24T09:11+07:00",
+  "generated_label": "Thu 24 Dec 2026, 9:11 AM UTC+7",
+  "hash": "330276ad9230c8ea"
 }
