@@ -13347,8 +13347,8 @@
       "country": "France",
       "source": "Lever",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -17515,7 +17515,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T07:40+07:00",
-  "generated_label": "Thu 24 Dec 2026, 7:40 AM UTC+7",
-  "hash": "a5512508f3151b6a"
+  "generated_at": "2026-12-24T08:17+07:00",
+  "generated_label": "Thu 24 Dec 2026, 8:17 AM UTC+7",
+  "hash": "fc501eb26d208c61"
 }
