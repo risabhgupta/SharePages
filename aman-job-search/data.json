@@ -14547,8 +14547,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -18217,7 +18217,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T21:26+07:00",
-  "generated_label": "Thu 24 Dec 2026, 9:26 PM UTC+7",
-  "hash": "9d2a6548757b8731"
+  "generated_at": "2026-12-24T22:14+07:00",
+  "generated_label": "Thu 24 Dec 2026, 10:14 PM UTC+7",
+  "hash": "29474bff9918471b"
 }
