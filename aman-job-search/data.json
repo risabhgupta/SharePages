@@ -17430,6 +17430,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1453,
+      "company": "lululemon India Tech Hub",
+      "role": "Senior Data Engineer [T500-30437]",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1454,
+      "company": "Infosys Finacle",
+      "role": "Java Technical Lead",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17877,10 +17901,31 @@
       "title": "Flexera Member of Technical Staff (17767), Bengaluru: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-socgen-26000m5c-account",
+      "priority": "low",
+      "title": "Societe Generale Consultant Technical Lead - Java / Big-data (26000M5C), Bengaluru: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-sea-J02153703",
+      "priority": "low",
+      "title": "Sea Data Engineer/Senior Engineer: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-snapmint-4506147510",
+      "priority": "low",
+      "title": "Snapmint SDE III (Mumbai): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T16:05+07:00",
-  "generated_label": "Thu 24 Dec 2026, 4:05 PM UTC+7",
-  "hash": "b6309874e79c89f7"
+  "generated_at": "2026-12-24T16:37+07:00",
+  "generated_label": "Thu 24 Dec 2026, 4:37 PM UTC+7",
+  "hash": "e70a898b1f3119b4"
 }
