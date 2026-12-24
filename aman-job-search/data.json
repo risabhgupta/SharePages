@@ -17247,6 +17247,18 @@
       "country": "Germany",
       "source": "Personio",
       "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1438,
+      "company": "OneTrust",
+      "role": "Staff Software Engineer, Framework team",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2026-12-24",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-24"
@@ -17695,7 +17707,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T11:21+07:00",
-  "generated_label": "Thu 24 Dec 2026, 11:21 AM UTC+7",
-  "hash": "f80cd94e6cd1386f"
+  "generated_at": "2026-12-24T11:46+07:00",
+  "generated_label": "Thu 24 Dec 2026, 11:46 AM UTC+7",
+  "hash": "21474d776c32d0d8"
 }
