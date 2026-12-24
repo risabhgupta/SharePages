@@ -17478,6 +17478,30 @@
       "status": "submitted",
       "status_label": "Need account",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1457,
+      "company": "PDI Technologies",
+      "role": "Data Engineer IV",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1458,
+      "company": "Zego",
+      "role": "Lead Backend Engineer - Portugal",
+      "location": "Portugal",
+      "country": "Portugal",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17956,7 +17980,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T17:35+07:00",
-  "generated_label": "Thu 24 Dec 2026, 5:35 PM UTC+7",
-  "hash": "b518bab72987aff5"
+  "generated_at": "2026-12-24T17:56+07:00",
+  "generated_label": "Thu 24 Dec 2026, 5:56 PM UTC+7",
+  "hash": "de2b26424cbf9ee8"
 }
