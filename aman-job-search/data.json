@@ -12471,8 +12471,8 @@
       "country": "India",
       "source": "Employer career site  Oracle H",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -17502,6 +17502,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1459,
+      "company": "Teradata",
+      "role": "Senior AI Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1460,
+      "company": "Square Enix",
+      "role": "Senior Data Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1461,
+      "company": "Levi Strauss & Co.",
+      "role": "Engineer III, Software",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -17977,10 +18013,17 @@
       "title": "Anko GCC Senior Data Engineer: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-levis-R-0158455",
+      "priority": "low",
+      "title": "Levi Strauss & Co. Engineer III, Software: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T17:56+07:00",
-  "generated_label": "Thu 24 Dec 2026, 5:56 PM UTC+7",
-  "hash": "de2b26424cbf9ee8"
+  "generated_at": "2026-12-24T18:32+07:00",
+  "generated_label": "Thu 24 Dec 2026, 6:32 PM UTC+7",
+  "hash": "08388f8217b1fbb4"
 }
