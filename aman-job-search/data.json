@@ -17898,6 +17898,90 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1492,
+      "company": "Cisco (Splunk)",
+      "role": "Site Reliability Engineer - Observability, AWS/GCP, Kubernetes, Python/Golang",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Career site",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1493,
+      "company": "Cisco",
+      "role": "Cloud Engineer - AI Agent platform",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1494,
+      "company": "Reolink",
+      "role": "Lead Cloud Engineer / Site Reliability",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1495,
+      "company": "Agoda",
+      "role": "Staff Software Engineer - Backend (Bangkok based, relocation provided)",
+      "location": "Bangkok",
+      "country": "Thailand",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1496,
+      "company": "Arista Networks",
+      "role": "Software Engineer CVP Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1497,
+      "company": "Mareana",
+      "role": "Lead - Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1498,
+      "company": "Cloudwick",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18439,7 +18523,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T01:08+07:00",
-  "generated_label": "Fri 25 Dec 2026, 1:08 AM UTC+7",
-  "hash": "3c638d365e27d284"
+  "generated_at": "2026-12-25T01:37+07:00",
+  "generated_label": "Fri 25 Dec 2026, 1:37 AM UTC+7",
+  "hash": "6b2e3d2b9f067fe6"
 }
