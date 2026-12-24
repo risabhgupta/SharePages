@@ -17994,6 +17994,18 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-25"
+    },
+    {
+      "n": 1500,
+      "company": "Airtel Digital",
+      "role": "Site Reliability Engineer Lead",
+      "location": "Pune",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18535,7 +18547,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T01:53+07:00",
-  "generated_label": "Fri 25 Dec 2026, 1:53 AM UTC+7",
-  "hash": "a11c831bc173fa45"
+  "generated_at": "2026-12-25T02:14+07:00",
+  "generated_label": "Fri 25 Dec 2026, 2:14 AM UTC+7",
+  "hash": "47e669cd8828d2e9"
 }
