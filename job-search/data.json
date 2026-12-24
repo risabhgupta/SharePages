@@ -2159,9 +2159,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-02",
-      "status": "submitted",
-      "status_label": "Submitted, awaiting",
-      "updated": "2026-12-02"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-24"
     },
     {
       "n": 181,
@@ -4369,7 +4369,7 @@
       "applied": "2026-12-06",
       "status": "assessment",
       "status_label": "Assessment: practical exercise",
-      "updated": "2026-12-18"
+      "updated": "2026-12-23"
     },
     {
       "n": 365,
@@ -4702,32 +4702,43 @@
       "company": "BJAK",
       "title": "BJAK practical exercise (take-home), Lead Engineer - AI Payments App",
       "type": "assessment",
-      "start": "2026-12-23T14:44:00+07:00",
-      "end": "2026-12-23T14:44:00+07:00",
+      "start": "2026-12-27T23:59:00+07:00",
+      "end": "2026-12-27T23:59:00+07:00",
       "deadline": true,
       "approx": true,
-      "note": "The BJAK reminder of 21 Dec 9:00 AM ICT (7:30 AM IST) said the application would be withdrawn if the completed assessment or a response was not received within 24 hours, i.e. about Tue 22 Dec 9:00 AM ICT (7:30 AM IST); that window has passed. No BJAK mail since the reminder (no withdrawal, no submission received) and nothing sent to BJAK (checked 23 Dec morning). Original brief (18 Dec 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT (1:14 PM IST). GitHub repository, about 120 minutes of work, then a 30-minute review."
+      "note": "Extended deadline: you asked BJAK on 23 Dec 12:18 PM ICT (10:48 AM IST) for an extension until the end of this week (Sunday, 27 December), and BJAK replied 23 Dec 12:53 PM ICT (11:23 AM IST): \"confirm the extension for your practical exercise submission as requested. Kindly ensure the assessment is submitted by then.\" No time of day was given, so end of Sunday 27 Dec is used. GitHub repository, about 120 minutes of work, then a 30-minute review."
+    },
+    {
+      "id": "perk-intro-call",
+      "company": "Perk",
+      "title": "Perk intro call (rescheduled), Senior Software Engineer - London",
+      "type": "interview",
+      "start": "2027-01-06T17:00:00+07:00",
+      "end": "2027-01-06T17:30:00+07:00",
+      "deadline": false,
+      "note": "Booked: calendar invitation from Alan Lyons (Perk), 23 Dec 12:22 PM ICT (10:52 AM IST), Wed 6 Jan 2027 5:00-5:30 PM ICT (3:30-4:00 PM IST), Google Meet. You confirmed by email 23 Dec 12:25 PM ICT."
     }
   ],
   "actions": [
     {
       "id": "bjak-practical-exercise",
       "priority": "high",
-      "title": "BJAK Lead Engineer - AI Payments App: practical exercise. The reminder's 24-hour window (about Tue 22 Dec, 9:00 AM ICT / 7:30 AM IST) has passed; the original brief's 5 days end about today, Wed 23 Dec, 2:44 PM ICT (1:14 PM IST)",
-      "detail": "BJAK reminder 21 Dec, 9:00 AM ICT (7:30 AM IST): \"if we do not receive your completed assessment or a response within the next 24 hours, we will proceed to withdraw your application from consideration.\" It adds: \"If you require additional time, please let us know.\" No BJAK mail since that reminder (no withdrawal, no submission received) and nothing sent to BJAK (checked 23 Dec morning). The original brief (18 Dec, 2:44 PM ICT) gave 5 calendar days, about Wed 23 Dec 2:44 PM ICT. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review.",
-      "due": "2026-12-23T14:44:00+07:00"
+      "title": "BJAK Lead Engineer - AI Payments App: practical exercise, extension to Sunday, 27 Dec confirmed by BJAK",
+      "detail": "You emailed BJAK on 23 Dec, 12:18 PM ICT (10:48 AM IST) asking for an extension until the end of this week (Sunday, 27 December). BJAK replied 23 Dec, 12:53 PM ICT (11:23 AM IST): \"confirm the extension for your practical exercise submission as requested. Kindly ensure the assessment is submitted by then.\" It adds that if the completed exercise or a response is not received within 24 hours after the extension dateline, BJAK may withdraw the application. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review.",
+      "due": "2026-12-27T23:59:00+07:00"
     },
     {
       "id": "perk-intro-booked",
-      "priority": "high",
-      "title": "Perk Senior Software Engineer (London): intro call not held; book a new slot in the week commencing Mon 4 Jan 2027",
-      "detail": "You asked to reschedule on 18 Dec, 4:56 PM ICT. Perk replied 5:00 PM ICT: 18 Dec was the recruiter's last day; book something in the week commencing 4 Jan using the same Calendly link sent by Perk. No new slot booked. No new Perk mail or calendar slot since (checked 23 Dec morning)."
+      "priority": "medium",
+      "title": "Perk Senior Software Engineer (London): intro call booked for Wed 6 Jan 2027, 5:00-5:30 PM ICT (3:30-4:00 PM IST)",
+      "detail": "Calendar invitation from Alan Lyons (Perk), 23 Dec, 12:22 PM ICT (10:52 AM IST); you confirmed by email 23 Dec, 12:25 PM ICT. Nothing to book; prepare for the call.",
+      "due": "2027-01-06T17:00:00+07:00"
     },
     {
       "id": "atob-cv-sent",
       "priority": "low",
       "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
-      "detail": "No reply from the recruiter since the CV was sent (checked 23 Dec morning). Nothing needed now."
+      "detail": "No reply from the recruiter since the CV was sent (checked 24 Dec morning). Nothing needed now."
     },
     {
       "id": "google-oa",
@@ -4776,19 +4787,18 @@
       "id": "aig-hays-inmail",
       "priority": "low",
       "title": "LinkedIn InMail from Hays Japan: AIG Senior Full Stack Engineer (Java / Angular / GCP), 21 Dec 4:30 PM ICT: you replied 22 Dec 11:26 AM ICT",
-      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 23 Dec morning). Waiting on the recruiter."
+      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 24 Dec morning). Waiting on the recruiter."
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-23.md",
+    "digest": "Job_Search_Digest_2026-12-24.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": [
-      "Rejected: Couchbase Sr SWE, Bangalore",
-      "Rejected: UiPath Senior Software Engineer, Bengaluru"
+      "Rejected: Equinix Staff Engineer, Product Software, Bangalore"
     ]
   },
-  "generated_at": "2026-12-23T06:43+05:30",
-  "generated_ict": "Wed 23 Dec 2026, 6:43 AM IST",
-  "hash": "d75caba6dfe52157"
+  "generated_at": "2026-12-24T06:36+05:30",
+  "generated_ict": "Thu 24 Dec 2026, 6:36 AM IST",
+  "hash": "f468a3420e529ba5"
 }
