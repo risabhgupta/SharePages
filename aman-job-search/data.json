@@ -17802,6 +17802,54 @@
       "status": "submitted",
       "status_label": "Held",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1484,
+      "company": "Skylo",
+      "role": "Staff Software Engineer, Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1485,
+      "company": "Reolink",
+      "role": "Java Backend Engineer (Executive / Senior / Lead)",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1486,
+      "company": "Nirvana Insurance",
+      "role": "Senior Software Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1487,
+      "company": "ASOS",
+      "role": "Senior Machine Learning Engineer (Software Engineering & ML Platform)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -18333,10 +18381,17 @@
       "title": "Nomura Principal Java Developer - Vice President (15545): needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-asos-senior-ml-engineer-platform-ref6205o",
+      "priority": "low",
+      "title": "ASOS Senior Machine Learning Engineer (Software Engineering & ML Platform): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T23:08+07:00",
-  "generated_label": "Thu 24 Dec 2026, 11:08 PM UTC+7",
-  "hash": "82f2b0eb78824364"
+  "generated_at": "2026-12-25T00:16+07:00",
+  "generated_label": "Fri 25 Dec 2026, 12:16 AM UTC+7",
+  "hash": "221e484359d71553"
 }
