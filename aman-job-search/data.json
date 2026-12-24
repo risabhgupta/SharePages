@@ -11823,8 +11823,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -17235,8 +17235,8 @@
       "country": "India",
       "source": "Workable",
       "applied": "2026-12-24",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-24"
     },
     {
@@ -17439,8 +17439,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-24",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-24"
     },
     {
@@ -17453,6 +17453,30 @@
       "applied": "2026-12-24",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1455,
+      "company": "Netflix",
+      "role": "Senior Software Engineer 4/5 - Change Acceleration",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1456,
+      "company": "Anko GCC",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Need account",
       "updated": "2026-12-24"
     }
   ],
@@ -17922,10 +17946,17 @@
       "title": "Snapmint SDE III (Mumbai): needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-anko-1369983466",
+      "priority": "low",
+      "title": "Anko GCC Senior Data Engineer: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T16:37+07:00",
-  "generated_label": "Thu 24 Dec 2026, 4:37 PM UTC+7",
-  "hash": "e70a898b1f3119b4"
+  "generated_at": "2026-12-24T17:35+07:00",
+  "generated_label": "Thu 24 Dec 2026, 5:35 PM UTC+7",
+  "hash": "b518bab72987aff5"
 }
