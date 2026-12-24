@@ -17388,6 +17388,15 @@
       "note": "Google Meet, 5:00-6:00 PM IST"
     },
     {
+      "id": "onetrust-2027-01-05",
+      "company": "OneTrust",
+      "title": "OneTrust technical interview (proposed)",
+      "type": "interview",
+      "start": "2027-01-05T14:00:00+05:30",
+      "end": "2027-01-05T15:00:00+05:30",
+      "note": "Proposed time, Aman to confirm; 2:00-3:00 PM IST"
+    },
+    {
       "id": "voy-2027-01-05",
       "company": "Voy",
       "title": "Voy interview (Senior Backend Engineer)",
@@ -17777,10 +17786,17 @@
       "title": "Vanguard Application Engineering Technical Lead - II (184535), Hyderabad: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-flexera-17767-account",
+      "priority": "low",
+      "title": "Flexera Member of Technical Staff (17767), Bengaluru: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
   "generated_at": "2026-12-24T15:04+07:00",
   "generated_label": "Thu 24 Dec 2026, 3:04 PM UTC+7",
-  "hash": "b1fe5d44dd0380e8"
+  "hash": "ee2316ec0fcf672a"
 }
