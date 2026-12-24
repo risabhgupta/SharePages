@@ -16227,8 +16227,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-23",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-23"
     },
     {
@@ -17331,8 +17331,20 @@
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2026-12-24",
-      "status": "submitted",
-      "status_label": "Held",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1445,
+      "company": "Bitvavo",
+      "role": "Senior Backend Engineer - Custody",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-24"
     }
   ],
@@ -17768,7 +17780,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T14:14+07:00",
-  "generated_label": "Thu 24 Dec 2026, 2:14 PM UTC+7",
-  "hash": "00c01df3a02d905c"
+  "generated_at": "2026-12-24T15:04+07:00",
+  "generated_label": "Thu 24 Dec 2026, 3:04 PM UTC+7",
+  "hash": "b1fe5d44dd0380e8"
 }
