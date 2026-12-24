@@ -17574,6 +17574,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1465,
+      "company": "Mapbox",
+      "role": "Software Development Engineer II, Roads",
+      "location": "Poland",
+      "country": "Poland",
+      "source": "Ashby",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1466,
+      "company": "UPS",
+      "role": "Senior Applications Developer - Java, SQL, Springboot",
+      "location": "Chennai",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -18056,10 +18080,17 @@
       "title": "Levi Strauss & Co. Engineer III, Software: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-ups-R26035060",
+      "priority": "low",
+      "title": "UPS Senior Applications Developer - Java, SQL, Springboot: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T19:01+07:00",
-  "generated_label": "Thu 24 Dec 2026, 7:01 PM UTC+7",
-  "hash": "3329b0df1567b038"
+  "generated_at": "2026-12-24T19:29+07:00",
+  "generated_label": "Thu 24 Dec 2026, 7:29 PM UTC+7",
+  "hash": "a164ddfd306e9a10"
 }
