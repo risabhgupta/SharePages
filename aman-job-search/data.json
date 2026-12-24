@@ -17718,6 +17718,90 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1477,
+      "company": "The Very Group",
+      "role": "Principal Software Engineer - Java",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1478,
+      "company": "The Very Group",
+      "role": "Lead Software Engineer - Customer - Java",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1479,
+      "company": "Sopra Steria",
+      "role": "Java Springboot Technical Lead",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1480,
+      "company": "Scalable Capital",
+      "role": "Senior Software Engineer (Kotlin / Java) - Growth",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1481,
+      "company": "Scalable Capital",
+      "role": "Senior Backend Kotlin / Java Software Engineer - Client Alliance",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1482,
+      "company": "Hometrack",
+      "role": "Senior Data Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1483,
+      "company": "Nomura",
+      "role": "Principal Java Developer - Vice President",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "ATS board  SuccessFactors",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -18214,10 +18298,45 @@
       "title": "HSBC Java Developer /Associate Director: needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-sopra-steria-java-springboot-technical-lead-ben0007357",
+      "priority": "low",
+      "title": "Sopra Steria Java Springboot Technical Lead (BEN0007357): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-scalable-capital-senior-software-engineer-kotlin-java-growth",
+      "priority": "low",
+      "title": "Scalable Capital Senior Software Engineer (Kotlin / Java) - Growth (REF874Z): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-scalable-capital-senior-backend-kotlin-java-software-enginee",
+      "priority": "low",
+      "title": "Scalable Capital Senior Backend Kotlin / Java Software Engineer - Client Alliance (REF612Y): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-hometrack-senior-data-engineer",
+      "priority": "low",
+      "title": "Hometrack Senior Data Engineer: needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
+    },
+    {
+      "id": "handoff-nomura-principal-java-developer-vice-president-15545",
+      "priority": "low",
+      "title": "Nomura Principal Java Developer - Vice President (15545): needs you",
+      "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
+      "since": "2026-12-24"
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T22:14+07:00",
-  "generated_label": "Thu 24 Dec 2026, 10:14 PM UTC+7",
-  "hash": "29474bff9918471b"
+  "generated_at": "2026-12-24T23:08+07:00",
+  "generated_label": "Thu 24 Dec 2026, 11:08 PM UTC+7",
+  "hash": "82f2b0eb78824364"
 }
