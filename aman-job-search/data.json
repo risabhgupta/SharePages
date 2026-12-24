@@ -195,8 +195,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-06",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "interview",
+      "status_label": "Interview scheduled",
       "updated": "2026-12-06"
     },
     {
@@ -17259,8 +17259,20 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-24",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1439,
+      "company": "Uber",
+      "role": "Staff Software Engineer - Developer Platform",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-24"
     }
   ],
@@ -17707,7 +17719,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T11:46+07:00",
-  "generated_label": "Thu 24 Dec 2026, 11:46 AM UTC+7",
-  "hash": "21474d776c32d0d8"
+  "generated_at": "2026-12-24T12:27+07:00",
+  "generated_label": "Thu 24 Dec 2026, 12:27 PM UTC+7",
+  "hash": "5841db0c78621376"
 }
