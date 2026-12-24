@@ -17670,6 +17670,42 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-24"
+    },
+    {
+      "n": 1473,
+      "company": "Best Buy India",
+      "role": "Senior Software Engineer (Search Core) [T500-31809]",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1474,
+      "company": "Lifesight",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
+    },
+    {
+      "n": 1475,
+      "company": "Dentsu Global Services",
+      "role": "Data Engineer - (Azure Databricks)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "LinkedIn",
+      "applied": "2026-12-24",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-24"
     }
   ],
   "upcoming": [
@@ -18169,7 +18205,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-24T20:18+07:00",
-  "generated_label": "Thu 24 Dec 2026, 8:18 PM UTC+7",
-  "hash": "634a740078b5c587"
+  "generated_at": "2026-12-24T20:54+07:00",
+  "generated_label": "Thu 24 Dec 2026, 8:54 PM UTC+7",
+  "hash": "5f8e9c02fd3d7320"
 }
