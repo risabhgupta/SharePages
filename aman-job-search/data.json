@@ -18066,6 +18066,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-25"
+    },
+    {
+      "n": 1506,
+      "company": "Shawbrook",
+      "role": "Senior Data Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-25",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18607,7 +18619,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T08:18+07:00",
-  "generated_label": "Fri 25 Dec 2026, 8:18 AM UTC+7",
-  "hash": "1c9db22cb0f9900f"
+  "generated_at": "2026-12-25T13:16+07:00",
+  "generated_label": "Fri 25 Dec 2026, 1:16 PM UTC+7",
+  "hash": "6ce3ae50b947d2b3"
 }
