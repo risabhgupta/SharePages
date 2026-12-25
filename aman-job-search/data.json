@@ -11799,8 +11799,8 @@
       "country": "United Kingdom",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -18679,7 +18679,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T23:11+07:00",
-  "generated_label": "Fri 25 Dec 2026, 11:11 PM UTC+7",
-  "hash": "597552d9a316c3df"
+  "generated_at": "2026-12-25T23:40+07:00",
+  "generated_label": "Fri 25 Dec 2026, 11:40 PM UTC+7",
+  "hash": "02050469e810f47e"
 }
