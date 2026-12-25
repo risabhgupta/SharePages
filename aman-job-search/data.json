@@ -17667,8 +17667,8 @@
       "country": "Spain",
       "source": "Greenhouse",
       "applied": "2026-12-24",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-24"
     },
     {
@@ -18074,6 +18074,30 @@
       "location": "London",
       "country": "United Kingdom",
       "source": "SmartRecruiters",
+      "applied": "2026-12-25",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1507,
+      "company": "Mastercard",
+      "role": "Lead Software Engineer (Architect)",
+      "location": "Pune",
+      "country": "India",
+      "source": "Employer career site  Phenom g",
+      "applied": "2026-12-25",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1508,
+      "company": "Mastercard",
+      "role": "Lead Data Engineer",
+      "location": "Pune",
+      "country": "India",
+      "source": "Employer career site  Phenom g",
       "applied": "2026-12-25",
       "status": "acknowledged",
       "status_label": "Acknowledged",
@@ -18619,7 +18643,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T15:44+07:00",
-  "generated_label": "Fri 25 Dec 2026, 3:44 PM UTC+7",
-  "hash": "3ebad41a94b3bdff"
+  "generated_at": "2026-12-25T16:51+07:00",
+  "generated_label": "Fri 25 Dec 2026, 4:51 PM UTC+7",
+  "hash": "0967b56083fe3d81"
 }
