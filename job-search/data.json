@@ -4738,7 +4738,7 @@
       "id": "atob-cv-sent",
       "priority": "low",
       "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
-      "detail": "No reply from the recruiter since the CV was sent (checked 24 Dec morning). Nothing needed now."
+      "detail": "No reply from the recruiter since the CV was sent (checked 25 Dec morning). Nothing needed now."
     },
     {
       "id": "google-oa",
@@ -4787,18 +4787,16 @@
       "id": "aig-hays-inmail",
       "priority": "low",
       "title": "LinkedIn InMail from Hays Japan: AIG Senior Full Stack Engineer (Java / Angular / GCP), 21 Dec 4:30 PM ICT: you replied 22 Dec 11:26 AM ICT",
-      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 24 Dec morning). Waiting on the recruiter."
+      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 25 Dec morning). Waiting on the recruiter."
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-24.md",
+    "digest": "Job_Search_Digest_2026-12-25.md",
     "tracker_rows_added_after_digest": 0,
-    "tracker_status_changes": [
-      "Rejected: Equinix Staff Engineer, Product Software, Bangalore"
-    ]
+    "tracker_status_changes": []
   },
-  "generated_at": "2026-12-24T06:37+05:30",
-  "generated_ict": "Thu 24 Dec 2026, 6:37 AM IST",
-  "hash": "ee97df3e6d5c41ac"
+  "generated_at": "2026-12-25T06:42+05:30",
+  "generated_ict": "Fri 25 Dec 2026, 6:42 AM IST",
+  "hash": "b9b40bb0f5c87bbb"
 }
