@@ -8163,8 +8163,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-16",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-16"
     },
     {
@@ -14463,8 +14463,8 @@
       "country": "France",
       "source": "Ashby",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -18619,7 +18619,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T15:07+07:00",
-  "generated_label": "Fri 25 Dec 2026, 3:07 PM UTC+7",
-  "hash": "8b5325c241a0af5e"
+  "generated_at": "2026-12-25T15:44+07:00",
+  "generated_label": "Fri 25 Dec 2026, 3:44 PM UTC+7",
+  "hash": "3ebad41a94b3bdff"
 }
