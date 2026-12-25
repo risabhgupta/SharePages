@@ -18114,6 +18114,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-25"
+    },
+    {
+      "n": 1510,
+      "company": "Payward (Kraken)",
+      "role": "Senior Software Engineer - AI Infrastructure - Intelligence & Personalisation",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-25"
+    },
+    {
+      "n": 1511,
+      "company": "Payward (Kraken)",
+      "role": "Senior Software Engineer - AI Infrastructure",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2026-12-25",
+      "status": "submitted",
+      "status_label": "Held",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18655,7 +18679,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T19:36+07:00",
-  "generated_label": "Fri 25 Dec 2026, 7:36 PM UTC+7",
-  "hash": "396ef754ae0ea474"
+  "generated_at": "2026-12-25T21:18+07:00",
+  "generated_label": "Fri 25 Dec 2026, 9:18 PM UTC+7",
+  "hash": "044207c9a561a5dd"
 }
