@@ -13803,8 +13803,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -18102,6 +18102,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-25"
+    },
+    {
+      "n": 1509,
+      "company": "Veeam",
+      "role": "Senior Software Engineer (Veeam Kasten)",
+      "location": "Prague",
+      "country": "Czechia",
+      "source": "Greenhouse",
+      "applied": "2026-12-25",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-25"
     }
   ],
   "upcoming": [
@@ -18643,7 +18655,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-25T16:51+07:00",
-  "generated_label": "Fri 25 Dec 2026, 4:51 PM UTC+7",
-  "hash": "0967b56083fe3d81"
+  "generated_at": "2026-12-25T17:19+07:00",
+  "generated_label": "Fri 25 Dec 2026, 5:19 PM UTC+7",
+  "hash": "f85b61db51ae6fde"
 }
