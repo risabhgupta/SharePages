@@ -18186,6 +18186,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-26"
+    },
+    {
+      "n": 1516,
+      "company": "Sonar",
+      "role": "AI Engineer (f/m/d)",
+      "location": "Germany",
+      "country": "Germany",
+      "source": "Lever",
+      "applied": "2026-12-26",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-26"
     }
   ],
   "upcoming": [
@@ -18727,7 +18739,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-26T10:20+07:00",
-  "generated_label": "Sat 26 Dec 2026, 10:20 AM UTC+7",
-  "hash": "21b9029423b3e3dc"
+  "generated_at": "2026-12-26T12:19+07:00",
+  "generated_label": "Sat 26 Dec 2026, 12:19 PM UTC+7",
+  "hash": "963a621207af2f4e"
 }
