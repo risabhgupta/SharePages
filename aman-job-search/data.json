@@ -11631,8 +11631,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-19"
     },
     {
@@ -18787,7 +18787,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-28T13:08+07:00",
-  "generated_label": "Mon 28 Dec 2026, 1:08 PM UTC+7",
-  "hash": "735cc94879c1d166"
+  "generated_at": "2026-12-28T13:38+07:00",
+  "generated_label": "Mon 28 Dec 2026, 1:38 PM UTC+7",
+  "hash": "ed70a456dcc632a9"
 }
