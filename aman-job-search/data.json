@@ -18291,8 +18291,8 @@
       "country": "United Kingdom",
       "source": "Ashby",
       "applied": "2026-12-29",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-29"
     }
   ],
@@ -18835,7 +18835,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-29T04:45+07:00",
-  "generated_label": "Tue 29 Dec 2026, 4:45 AM UTC+7",
-  "hash": "6066c1842f015e3d"
+  "generated_at": "2026-12-29T05:14+07:00",
+  "generated_label": "Tue 29 Dec 2026, 5:14 AM UTC+7",
+  "hash": "c115d3e051cd0d10"
 }
