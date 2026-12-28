@@ -10911,8 +10911,8 @@
       "country": "Not stated",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -18246,6 +18246,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-27"
+    },
+    {
+      "n": 1521,
+      "company": "HighLevel",
+      "role": "Lead Backend Engineer - Platform Data",
+      "location": "India",
+      "country": "India",
+      "source": "Lever",
+      "applied": "2026-12-28",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-28"
     }
   ],
   "upcoming": [
@@ -18787,7 +18799,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-28T13:38+07:00",
-  "generated_label": "Mon 28 Dec 2026, 1:38 PM UTC+7",
-  "hash": "ed70a456dcc632a9"
+  "generated_at": "2026-12-28T14:20+07:00",
+  "generated_label": "Mon 28 Dec 2026, 2:20 PM UTC+7",
+  "hash": "6726b81c7258db16"
 }
