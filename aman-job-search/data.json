@@ -11043,8 +11043,8 @@
       "country": "Sweden",
       "source": "SmartRecruiters",
       "applied": "2026-12-18",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-18"
     },
     {
@@ -18270,6 +18270,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-28"
+    },
+    {
+      "n": 1523,
+      "company": "PayPal",
+      "role": "Staff Machine Learning Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Employer career site  Eightfol",
+      "applied": "2026-12-28",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-28"
     }
   ],
   "upcoming": [
@@ -18811,7 +18823,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-28T17:41+07:00",
-  "generated_label": "Mon 28 Dec 2026, 5:41 PM UTC+7",
-  "hash": "a59c3cbca3ebf31f"
+  "generated_at": "2026-12-28T18:49+07:00",
+  "generated_label": "Mon 28 Dec 2026, 6:49 PM UTC+7",
+  "hash": "71ad87f2cb6f06ba"
 }
