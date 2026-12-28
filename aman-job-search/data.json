@@ -15627,8 +15627,8 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-22",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-22"
     },
     {
@@ -18787,7 +18787,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-28T08:42+07:00",
-  "generated_label": "Mon 28 Dec 2026, 8:42 AM UTC+7",
-  "hash": "6ec0b1b44f68ffc1"
+  "generated_at": "2026-12-28T12:13+07:00",
+  "generated_label": "Mon 28 Dec 2026, 12:13 PM UTC+7",
+  "hash": "1daf0d43de5bbfc3"
 }
