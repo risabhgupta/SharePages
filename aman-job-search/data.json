@@ -13191,8 +13191,8 @@
       "country": "United Kingdom",
       "source": "Lever",
       "applied": "2026-12-20",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-20"
     },
     {
@@ -18847,7 +18847,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-29T15:41+07:00",
-  "generated_label": "Tue 29 Dec 2026, 3:41 PM UTC+7",
-  "hash": "b5a727e1927ff3e4"
+  "generated_at": "2026-12-29T17:13+07:00",
+  "generated_label": "Tue 29 Dec 2026, 5:13 PM UTC+7",
+  "hash": "9d6c17f72ed085e8"
 }
