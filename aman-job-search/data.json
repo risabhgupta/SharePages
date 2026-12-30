@@ -18368,11 +18368,11 @@
     {
       "id": "mongodb-2027-01-07",
       "company": "MongoDB",
-      "title": "MongoDB coding round 1 (Senior Software Engineer)",
+      "title": "MongoDB coding round 1 (Senior Software Engineer) - cancelled",
       "type": "interview",
       "start": "2027-01-07T17:00:00+05:30",
       "end": "2027-01-07T18:00:00+05:30",
-      "note": "Zoom and CoderPad, 5:00-6:00 PM IST"
+      "note": "Cancelled 29 Dec 2026; recruiter will send new slots in the first week of January. Was Zoom and CoderPad, 5:00-6:00 PM IST"
     }
   ],
   "actions": [
@@ -18847,7 +18847,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-29T23:40+07:00",
-  "generated_label": "Tue 29 Dec 2026, 11:40 PM UTC+7",
-  "hash": "994471166d37881b"
+  "generated_at": "2026-12-30T08:16+07:00",
+  "generated_label": "Wed 30 Dec 2026, 8:16 AM UTC+7",
+  "hash": "5a25f92a05a53b5c"
 }
