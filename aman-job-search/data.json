@@ -18315,6 +18315,18 @@
       "country": "Netherlands",
       "source": "Lever",
       "applied": "2026-12-30",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-30"
+    },
+    {
+      "n": 1527,
+      "company": "Nirvana Insurance",
+      "role": "Staff Engineer (Data Platform & Infrastructure)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-30",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-30"
@@ -18859,7 +18871,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-30T11:12+07:00",
-  "generated_label": "Wed 30 Dec 2026, 11:12 AM UTC+7",
-  "hash": "1974948808104358"
+  "generated_at": "2026-12-30T13:43+07:00",
+  "generated_label": "Wed 30 Dec 2026, 1:43 PM UTC+7",
+  "hash": "ea7bfdbe51f29672"
 }
