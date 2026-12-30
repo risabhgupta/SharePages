@@ -18327,6 +18327,30 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-30",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2026-12-30"
+    },
+    {
+      "n": 1528,
+      "company": "Ericsson",
+      "role": "Senior Software Developer - Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SuccessFactors",
+      "applied": "2026-12-30",
+      "status": "submitted",
+      "status_label": "Need account",
+      "updated": "2026-12-30"
+    },
+    {
+      "n": 1529,
+      "company": "Tekion",
+      "role": "Lead Software Engineer - Backend",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2026-12-30",
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2026-12-30"
@@ -18871,7 +18895,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-30T13:43+07:00",
-  "generated_label": "Wed 30 Dec 2026, 1:43 PM UTC+7",
-  "hash": "ea7bfdbe51f29672"
+  "generated_at": "2026-12-30T17:12+07:00",
+  "generated_label": "Wed 30 Dec 2026, 5:12 PM UTC+7",
+  "hash": "531b87472bcac570"
 }
