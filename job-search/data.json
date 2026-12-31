@@ -4691,9 +4691,9 @@
       "country": "India",
       "source": "Workday",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
-      "updated": "2026-12-17"
+      "status": "rejected",
+      "status_label": "Rejected",
+      "updated": "2026-12-30"
     }
   ],
   "upcoming": [
@@ -4713,7 +4713,7 @@
       "id": "bjak-practical-exercise",
       "priority": "high",
       "title": "BJAK Lead Engineer - AI Payments App: practical exercise deadline (Sunday, 27 Dec) and additional 24-hour period (Monday, 28 Dec) have passed; no submission or withdrawal mail found",
-      "detail": "You emailed BJAK on 23 Dec, 12:18 PM ICT (10:48 AM IST) asking for an extension until the end of this week (Sunday, 27 December). BJAK replied 23 Dec, 12:53 PM ICT (11:23 AM IST): \"confirm the extension for your practical exercise submission as requested. Kindly ensure the assessment is submitted by then.\" It adds that if the completed exercise or a response is not received within 24 hours after the extension dateline, BJAK may withdraw the application. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review. Checked 30 Dec morning: the extended deadline and the additional 24-hour period have passed, and no submission or withdrawal mail was found. If not submitted another way and you still want to continue, consider replying to BJAK as soon as possible.",
+      "detail": "You emailed BJAK on 23 Dec, 12:18 PM ICT (10:48 AM IST) asking for an extension until the end of this week (Sunday, 27 December). BJAK replied 23 Dec, 12:53 PM ICT (11:23 AM IST): \"confirm the extension for your practical exercise submission as requested. Kindly ensure the assessment is submitted by then.\" It adds that if the completed exercise or a response is not received within 24 hours after the extension dateline, BJAK may withdraw the application. Submit a GitHub repository by replying to the assessment email. About 120 minutes of work, then a 30-minute review. Checked 31 Dec morning: the extended deadline and the additional 24-hour period have passed, and no submission or withdrawal mail was found. If not submitted another way and you still want to continue, consider replying to BJAK as soon as possible.",
       "due": "2026-12-27T23:59:00+07:00"
     },
     {
@@ -4727,7 +4727,7 @@
       "id": "atob-cv-sent",
       "priority": "low",
       "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
-      "detail": "No reply from the recruiter since the CV was sent (checked 30 Dec morning). Nothing needed now."
+      "detail": "No reply from the recruiter since the CV was sent (checked 31 Dec morning). Nothing needed now."
     },
     {
       "id": "google-oa",
@@ -4757,7 +4757,7 @@
       "id": "bizreach",
       "priority": "low",
       "title": "BizReach scout notice: needs your login",
-      "detail": "Japan, excluded by default. New scout notices arrived 27 Dec 9:31 PM ICT (M&A advisor) and 28 Dec 6:44 AM ICT (New York / Singapore assignment). A reminder about unread scouts arrived 29 Dec 5:18 AM ICT. A scout notice arrived 29 Dec 10:06 AM ICT (SE（汎用系）). No reply will be sent."
+      "detail": "Japan, excluded by default. New scout notices arrived 27 Dec 9:31 PM ICT (M&A advisor) and 28 Dec 6:44 AM ICT (New York / Singapore assignment). A reminder about unread scouts arrived 29 Dec 5:18 AM ICT. A scout notice arrived 29 Dec 10:06 AM ICT (SE（汎用系）). A reminder that scouts are waiting arrived 31 Dec 5:15 AM ICT (3:45 AM IST). No reply will be sent."
     },
     {
       "id": "macquarie-java",
@@ -4776,16 +4776,24 @@
       "id": "aig-hays-inmail",
       "priority": "low",
       "title": "LinkedIn InMail from Hays Japan: AIG Senior Full Stack Engineer (Java / Angular / GCP), 21 Dec 4:30 PM ICT: you replied 22 Dec 11:26 AM ICT",
-      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 30 Dec morning). Waiting on the recruiter."
+      "detail": "Recruiter outreach; no AIG application on file. You replied on 22 Dec, 11:26 AM ICT (9:56 AM IST), saying you are interested and happy to connect for a short call, with your CV attached. No reply from the recruiter since (checked 31 Dec morning). Waiting on the recruiter."
+    },
+    {
+      "id": "bruno-trinnovo-inmail",
+      "priority": "low",
+      "title": "LinkedIn InMail from Bruno Healy (Trinnovo Group): Senior Backend Engineer (Java), relocation to Berlin, 30 Dec 8:29 PM ICT: you replied 30 Dec 8:26 PM ICT",
+      "detail": "Recruiter outreach; no matching application on file. You replied on LinkedIn on 30 Dec, 8:26 PM ICT (6:56 PM IST), with your CV attached. No reply from Bruno since (checked 31 Dec morning). Waiting on the recruiter."
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-30.md",
+    "digest": "Job_Search_Digest_2026-12-31.md",
     "tracker_rows_added_after_digest": 0,
-    "tracker_status_changes": []
+    "tracker_status_changes": [
+      "Rejected: GE Vernova Staff AI Software Engineer, Bengaluru"
+    ]
   },
-  "generated_at": "2026-12-30T06:37+05:30",
-  "generated_ict": "Wed 30 Dec 2026, 6:37 AM IST",
-  "hash": "331706844da29a3e"
+  "generated_at": "2026-12-31T06:40+05:30",
+  "generated_ict": "Thu 31 Dec 2026, 6:40 AM IST",
+  "hash": "33e959ad894cf2fa"
 }
