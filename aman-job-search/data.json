@@ -11319,8 +11319,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-19",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "interview",
+      "status_label": "Interview invite",
       "updated": "2026-12-19"
     },
     {
@@ -18919,7 +18919,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-31T19:41+07:00",
-  "generated_label": "Thu 31 Dec 2026, 7:41 PM UTC+7",
-  "hash": "a77432bbf7a2b95b"
+  "generated_at": "2026-12-31T20:38+07:00",
+  "generated_label": "Thu 31 Dec 2026, 8:38 PM UTC+7",
+  "hash": "54a99a1fbd2b074e"
 }
