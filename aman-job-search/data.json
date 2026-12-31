@@ -16587,8 +16587,8 @@
       "country": "India",
       "source": "LinkedIn",
       "applied": "2026-12-23",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-23"
     },
     {
@@ -18375,8 +18375,8 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-31",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2026-12-31"
     }
   ],
@@ -18919,7 +18919,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-31T13:50+07:00",
-  "generated_label": "Thu 31 Dec 2026, 1:50 PM UTC+7",
-  "hash": "73e86d18591f4716"
+  "generated_at": "2026-12-31T16:16+07:00",
+  "generated_label": "Thu 31 Dec 2026, 4:16 PM UTC+7",
+  "hash": "320b5de76cbe8bde"
 }
