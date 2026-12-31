@@ -18366,6 +18366,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2026-12-30"
+    },
+    {
+      "n": 1531,
+      "company": "Swiggy",
+      "role": "Software Dev Engineer III (Production/System Engg)",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "SmartRecruiters",
+      "applied": "2026-12-31",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2026-12-31"
     }
   ],
   "upcoming": [
@@ -18907,7 +18919,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-31T03:41+07:00",
-  "generated_label": "Thu 31 Dec 2026, 3:41 AM UTC+7",
-  "hash": "2635aad6061cfcc1"
+  "generated_at": "2026-12-31T13:50+07:00",
+  "generated_label": "Thu 31 Dec 2026, 1:50 PM UTC+7",
+  "hash": "73e86d18591f4716"
 }
