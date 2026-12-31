@@ -6915,8 +6915,8 @@
       "country": "India",
       "source": "career site direct",
       "applied": "2026-12-15",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "interview",
+      "status_label": "Interview invite",
       "updated": "2026-12-15"
     },
     {
@@ -18919,7 +18919,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2026-12-31T21:13+07:00",
-  "generated_label": "Thu 31 Dec 2026, 9:13 PM UTC+7",
-  "hash": "7ef522507aa78558"
+  "generated_at": "2026-12-31T22:21+07:00",
+  "generated_label": "Thu 31 Dec 2026, 10:21 PM UTC+7",
+  "hash": "612b93008c296652"
 }
