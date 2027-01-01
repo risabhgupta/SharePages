@@ -18411,8 +18411,8 @@
       "country": "Spain",
       "source": "SmartRecruiters",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -18423,8 +18423,152 @@
       "country": "Germany",
       "source": "Greenhouse",
       "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1536,
+      "company": "Thought Machine",
+      "role": "Senior Back End Engineer I",
+      "location": "Lisbon",
+      "country": "Portugal",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1537,
+      "company": "Redcare Pharmacy",
+      "role": "Senior Platform Engineer (DevEx) (m/f/d)",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "SmartRecruiters",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1538,
+      "company": "Perk",
+      "role": "Senior Site Reliability Engineer",
+      "location": "Barcelona",
+      "country": "Spain",
+      "source": "Ashby",
+      "applied": "2027-01-02",
       "status": "submitted",
       "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1539,
+      "company": "Turing",
+      "role": "Senior Backend Engineer",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1540,
+      "company": "Stack AI",
+      "role": "Senior DevOps Engineer",
+      "location": "Warsaw",
+      "country": "Poland",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1541,
+      "company": "Arcesium",
+      "role": "Staff Engineer - Order and Execution Management Systems",
+      "location": "Stockholm",
+      "country": "Sweden",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1542,
+      "company": "Charlotte Tilbury",
+      "role": "Senior Software Engineer Back End",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1543,
+      "company": "2C2P",
+      "role": "Team Lead, Software Development (PACO)",
+      "location": "Bangkok",
+      "country": "Thailand",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1544,
+      "company": "Qureight Ltd",
+      "role": "Senior Software Engineer - ML Platform",
+      "location": "Cambridge",
+      "country": "United Kingdom",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1545,
+      "company": "Netcompany",
+      "role": "Senior Data Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "SmartRecruiters",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1546,
+      "company": "Believe",
+      "role": "Senior DevEx Engineer H/F",
+      "location": "Paris",
+      "country": "France",
+      "source": "SmartRecruiters",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1547,
+      "company": "Lightspeed",
+      "role": "Team Lead, Software Development (Python)- all genders",
+      "location": "Berlin",
+      "country": "Germany",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     }
   ],
@@ -18967,7 +19111,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T05:40+07:00",
-  "generated_label": "Sat 2 Jan 2027, 5:40 AM UTC+7",
-  "hash": "ff24bf16d5e4a041"
+  "generated_at": "2027-01-02T06:08+07:00",
+  "generated_label": "Sat 2 Jan 2027, 6:08 AM UTC+7",
+  "hash": "199f5a737fa46275"
 }
