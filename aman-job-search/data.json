@@ -18390,6 +18390,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-01"
+    },
+    {
+      "n": 1533,
+      "company": "Nexthink",
+      "role": "Platform Software Engineer 3 (Engineering Productivity team)",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "SmartRecruiters",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1534,
+      "company": "Nexthink",
+      "role": "Senior Site Reliability Engineer",
+      "location": "Madrid",
+      "country": "Spain",
+      "source": "SmartRecruiters",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -18931,7 +18955,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-01T21:42+07:00",
-  "generated_label": "Fri 1 Jan 2027, 9:42 PM UTC+7",
-  "hash": "80ed113236d963a4"
+  "generated_at": "2027-01-02T05:40+07:00",
+  "generated_label": "Sat 2 Jan 2027, 5:40 AM UTC+7",
+  "hash": "cad83a1336c5e392"
 }
