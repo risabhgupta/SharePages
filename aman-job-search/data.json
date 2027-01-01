@@ -9411,8 +9411,8 @@
       "country": "India",
       "source": "SmartRecruiters",
       "applied": "2026-12-17",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-17"
     },
     {
@@ -18931,7 +18931,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-01T17:45+07:00",
-  "generated_label": "Fri 1 Jan 2027, 5:45 PM UTC+7",
-  "hash": "24cd58f3c2693b7b"
+  "generated_at": "2027-01-01T21:42+07:00",
+  "generated_label": "Fri 1 Jan 2027, 9:42 PM UTC+7",
+  "hash": "80ed113236d963a4"
 }
