@@ -4780,20 +4780,19 @@
     },
     {
       "id": "bruno-trinnovo-inmail",
-      "priority": "low",
-      "title": "LinkedIn InMail from Bruno Healy (Trinnovo Group): Senior Backend Engineer (Java), relocation to Berlin, 30 Dec 8:29 PM ICT: you replied 30 Dec 8:26 PM ICT",
-      "detail": "Recruiter outreach; no matching application on file. You replied on LinkedIn on 30 Dec, 8:26 PM ICT (6:56 PM IST), with your CV attached. No reply from Bruno since (checked 31 Dec morning). Waiting on the recruiter."
+      "priority": "high",
+      "title": "LinkedIn InMail from Bruno Healy (Trinnovo Group): Senior Backend Engineer (Java), relocation to Berlin. Bruno replied 31 Dec, 6:51 PM ICT and asked if Monday 4 Jan or Tuesday 5 Jan works for a call",
+      "detail": "Recruiter outreach; no matching submitted application on file. Bruno replied on 31 Dec, 6:51 PM ICT (5:21 PM IST): thanks for the detailed reply and CV; the company is GetYourGuide, and he will send the job pack. He asked whether Monday 4 January or Tuesday 5 January works for a call. He is on CET, so morning his time is afternoon for you. No later reply from you was found in Gmail (checked 1 Jan morning). Waiting on you.",
+      "done": false
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2026-12-31.md",
+    "digest": "Job_Search_Digest_2027-01-01.md",
     "tracker_rows_added_after_digest": 0,
-    "tracker_status_changes": [
-      "Rejected: GE Vernova Staff AI Software Engineer, Bengaluru"
-    ]
+    "tracker_status_changes": []
   },
-  "generated_at": "2026-12-31T06:40+05:30",
-  "generated_ict": "Thu 31 Dec 2026, 6:40 AM IST",
-  "hash": "33e959ad894cf2fa"
+  "generated_at": "2027-01-01T06:43+05:30",
+  "generated_ict": "Fri 1 Jan 2027, 6:43 AM IST",
+  "hash": "206d6fbb34b62bc4"
 }
