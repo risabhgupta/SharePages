@@ -15999,8 +15999,8 @@
       "country": "India",
       "source": "Ashby",
       "applied": "2026-12-23",
-      "status": "acknowledged",
-      "status_label": "Acknowledged",
+      "status": "rejected",
+      "status_label": "Rejected",
       "updated": "2026-12-23"
     },
     {
@@ -18387,8 +18387,8 @@
       "country": "India",
       "source": "Greenhouse",
       "applied": "2027-01-01",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-01"
     }
   ],
@@ -18931,7 +18931,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-01T16:09+07:00",
-  "generated_label": "Fri 1 Jan 2027, 4:09 PM UTC+7",
-  "hash": "d508aa1bdd87b720"
+  "generated_at": "2027-01-01T17:45+07:00",
+  "generated_label": "Fri 1 Jan 2027, 5:45 PM UTC+7",
+  "hash": "24cd58f3c2693b7b"
 }
