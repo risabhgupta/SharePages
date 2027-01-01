@@ -18414,6 +18414,18 @@
       "status": "submitted",
       "status_label": "Submitted",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1535,
+      "company": "Agile Robots",
+      "role": "Senior Data & Analytics Engineer (m/f/d)",
+      "location": "Munich",
+      "country": "Germany",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -18957,5 +18969,5 @@
   "resolved_actions": [],
   "generated_at": "2027-01-02T05:40+07:00",
   "generated_label": "Sat 2 Jan 2027, 5:40 AM UTC+7",
-  "hash": "cad83a1336c5e392"
+  "hash": "ff24bf16d5e4a041"
 }
