@@ -18930,6 +18930,66 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1578,
+      "company": "Shawbrook",
+      "role": "Senior Software Engineer, Accounts Domain",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "SmartRecruiters",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1579,
+      "company": "kAIgentic",
+      "role": "Senior Engineer, DevSecops",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1580,
+      "company": "HRS",
+      "role": "MarTech Data Engineer",
+      "location": "Mohali",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1581,
+      "company": "Tata AIG",
+      "role": "Senior AI Engineer - GenAI",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1582,
+      "company": "Adobe",
+      "role": "Lead Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19471,7 +19531,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T07:07+07:00",
-  "generated_label": "Sat 2 Jan 2027, 7:07 AM UTC+7",
-  "hash": "a26ca979058612d7"
+  "generated_at": "2027-01-02T07:38+07:00",
+  "generated_label": "Sat 2 Jan 2027, 7:38 AM UTC+7",
+  "hash": "e002cc9191e15b25"
 }
