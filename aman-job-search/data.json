@@ -19122,6 +19122,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1594,
+      "company": "SmartNews",
+      "role": "Software Engineer, Data Platform",
+      "location": "Tokyo",
+      "country": "Japan",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1595,
+      "company": "Ophelos",
+      "role": "Platform Engineer",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1596,
+      "company": "Paddle",
+      "role": "Senior AI Engineer",
+      "location": "United Kingdom",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1597,
+      "company": "FreightFox",
+      "role": "Senior Software Engineer - Backend",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Wellfound",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19663,7 +19711,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T08:40+07:00",
-  "generated_label": "Sat 2 Jan 2027, 8:40 AM UTC+7",
-  "hash": "4235fdb89a4eebc9"
+  "generated_at": "2027-01-02T09:06+07:00",
+  "generated_label": "Sat 2 Jan 2027, 9:06 AM UTC+7",
+  "hash": "3d86802e80eacc71"
 }
