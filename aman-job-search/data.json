@@ -19218,6 +19218,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1602,
+      "company": "EdgeVerve",
+      "role": "Product Technical Lead - Java/Microservices",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19759,7 +19771,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T11:08+07:00",
-  "generated_label": "Sat 2 Jan 2027, 11:08 AM UTC+7",
-  "hash": "5e4a5b0be26a1968"
+  "generated_at": "2027-01-02T11:36+07:00",
+  "generated_label": "Sat 2 Jan 2027, 11:36 AM UTC+7",
+  "hash": "76e642cd12875e43"
 }
