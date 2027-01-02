@@ -19206,6 +19206,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1601,
+      "company": "Danaher (Beckman Coulter)",
+      "role": "Lead Automation Engineer Patch Management",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19747,7 +19759,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T10:10+07:00",
-  "generated_label": "Sat 2 Jan 2027, 10:10 AM UTC+7",
-  "hash": "7da6ba3a4a3aa12d"
+  "generated_at": "2027-01-02T11:08+07:00",
+  "generated_label": "Sat 2 Jan 2027, 11:08 AM UTC+7",
+  "hash": "5e4a5b0be26a1968"
 }
