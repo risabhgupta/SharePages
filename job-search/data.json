@@ -4727,7 +4727,7 @@
       "id": "atob-cv-sent",
       "priority": "low",
       "title": "AtoB Staff Software Engineer, Payments (Toronto), via Peepal Consulting: CV sent 17 Dec, 2:14 PM IST; awaiting next steps",
-      "detail": "No reply from the recruiter since the CV was sent (checked 31 Dec morning). Nothing needed now."
+      "detail": "No reply from the recruiter since the CV was sent (checked 2 Jan morning). Nothing needed now."
     },
     {
       "id": "google-oa",
@@ -4757,7 +4757,7 @@
       "id": "bizreach",
       "priority": "low",
       "title": "BizReach scout notice: needs your login",
-      "detail": "Japan, excluded by default. New scout notices arrived 27 Dec 9:31 PM ICT (M&A advisor) and 28 Dec 6:44 AM ICT (New York / Singapore assignment). A reminder about unread scouts arrived 29 Dec 5:18 AM ICT. A scout notice arrived 29 Dec 10:06 AM ICT (SE（汎用系）). A reminder that scouts are waiting arrived 31 Dec 5:15 AM ICT (3:45 AM IST). No reply will be sent."
+      "detail": "Japan, excluded by default. New scout notices arrived 27 Dec 9:31 PM ICT (M&A advisor) and 28 Dec 6:44 AM ICT (New York / Singapore assignment). A reminder about unread scouts arrived 29 Dec 5:18 AM ICT. A scout notice arrived 29 Dec 10:06 AM ICT (SE（汎用系）). A reminder that scouts are waiting arrived 31 Dec 5:15 AM ICT (3:45 AM IST). A generic scout notice arrived 2 Jan 5:15 AM ICT (3:45 AM IST); it does not name the headhunter or a role. No reply will be sent."
     },
     {
       "id": "macquarie-java",
@@ -4780,19 +4780,19 @@
     },
     {
       "id": "bruno-trinnovo-inmail",
-      "priority": "high",
-      "title": "LinkedIn InMail from Bruno Healy (Trinnovo Group): Senior Backend Engineer (Java), relocation to Berlin. Bruno replied 31 Dec, 6:51 PM ICT and asked if Monday 4 Jan or Tuesday 5 Jan works for a call",
-      "detail": "Recruiter outreach; no matching submitted application on file. Bruno replied on 31 Dec, 6:51 PM ICT (5:21 PM IST): thanks for the detailed reply and CV; the company is GetYourGuide, and he will send the job pack. He asked whether Monday 4 January or Tuesday 5 January works for a call. He is on CET, so morning his time is afternoon for you. No later reply from you was found in Gmail (checked 1 Jan morning). Waiting on you.",
+      "priority": "medium",
+      "title": "LinkedIn InMail from Bruno Healy (Trinnovo Group): Senior Backend Engineer (Java), relocation to Berlin (GetYourGuide). Reply sent 1 Jan, 10:00 AM ICT proposing Monday 4 Jan, 4:30 PM ICT; waiting on Bruno",
+      "detail": "Recruiter outreach; no matching submitted application on file. Bruno replied on 31 Dec, 6:51 PM ICT (5:21 PM IST): the company is GetYourGuide, and he will send the job pack. He asked whether Monday 4 January or Tuesday 5 January works for a call. A reply was sent on LinkedIn on 1 Jan, 10:00 AM ICT (8:30 AM IST), proposing Monday 4 January at 11:00 AM CET (4:30 PM ICT / 3:30 PM IST), offering Monday or Tuesday between 10:00 AM and 3:00 PM CET, and asking for a calendar invite. No later message from Bruno was found by mail, and no calendar event for this call is booked yet. Waiting on Bruno.",
       "done": false
     }
   ],
   "resolved_actions": [],
   "sources": {
-    "digest": "Job_Search_Digest_2027-01-01.md",
+    "digest": "Job_Search_Digest_2027-01-02.md",
     "tracker_rows_added_after_digest": 0,
     "tracker_status_changes": []
   },
-  "generated_at": "2027-01-01T06:43+05:30",
-  "generated_ict": "Fri 1 Jan 2027, 6:43 AM IST",
-  "hash": "206d6fbb34b62bc4"
+  "generated_at": "2027-01-02T06:45+05:30",
+  "generated_ict": "Sat 2 Jan 2027, 6:45 AM IST",
+  "hash": "a66be6520c73dfa3"
 }
