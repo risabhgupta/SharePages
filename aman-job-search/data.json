@@ -18723,8 +18723,8 @@
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -18747,8 +18747,8 @@
       "country": "India",
       "source": "Employer career site  Eightfol",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -18830,6 +18830,102 @@
       "location": "Paris",
       "country": "France",
       "source": "Lever",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1570,
+      "company": "The Trade Desk",
+      "role": "Lead Staff Software Engineer, Policy Store",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1571,
+      "company": "The Trade Desk",
+      "role": "Software Engineer II, API / AI",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1572,
+      "company": "dunnhumby",
+      "role": "Senior Software Engineer - AI",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1573,
+      "company": "TIAA",
+      "role": "AI Platform Lead Engineer - Generative AI",
+      "location": "Mumbai",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1574,
+      "company": "Horizon Trading Solutions",
+      "role": "Lead AI Engineer - Agents & Automation",
+      "location": "Paris",
+      "country": "France",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1575,
+      "company": "NCR Voyix",
+      "role": "Senior Software Engineer - Golang/Kubernetes",
+      "location": "Chennai",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1576,
+      "company": "NextDimension AI",
+      "role": "Lead Software Engineer",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Wellfound",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1577,
+      "company": "Innovaccer",
+      "role": "Lead AI Engineer",
+      "location": "Noida",
+      "country": "India",
+      "source": "Hirist",
       "applied": "2027-01-02",
       "status": "acknowledged",
       "status_label": "Acknowledged",
@@ -19375,7 +19471,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T06:45+07:00",
-  "generated_label": "Sat 2 Jan 2027, 6:45 AM UTC+7",
-  "hash": "1ac33fbbfe3c982c"
+  "generated_at": "2027-01-02T07:07+07:00",
+  "generated_label": "Sat 2 Jan 2027, 7:07 AM UTC+7",
+  "hash": "a26ca979058612d7"
 }
