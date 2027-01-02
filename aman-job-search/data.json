@@ -6916,7 +6916,7 @@
       "source": "career site direct",
       "applied": "2026-12-15",
       "status": "interview",
-      "status_label": "Interview invite",
+      "status_label": "Interview scheduled",
       "updated": "2026-12-15"
     },
     {
@@ -19389,6 +19389,15 @@
       "note": "Proposed time, Aman to confirm; 2:00-3:00 PM IST"
     },
     {
+      "id": "vultr-2027-01-05",
+      "company": "Vultr",
+      "title": "Vultr recruiter video interview (Senior Software Engineer - Tooling & Automation)",
+      "type": "interview",
+      "start": "2027-01-05T15:00:00+05:30",
+      "end": "2027-01-05T15:30:00+05:30",
+      "note": "Zoom, 3:00-3:30 PM IST; interviewer Ramya Elango. Outside the availability submitted 1 Jan; Aman to verify."
+    },
+    {
       "id": "voy-2027-01-05",
       "company": "Voy",
       "title": "Voy interview (Senior Backend Engineer)",
@@ -19885,7 +19894,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T20:15+07:00",
-  "generated_label": "Sat 2 Jan 2027, 8:15 PM UTC+7",
-  "hash": "bbb83d25f8407ea9"
+  "generated_at": "2027-01-02T20:37+07:00",
+  "generated_label": "Sat 2 Jan 2027, 8:37 PM UTC+7",
+  "hash": "c18e703203e99ab2"
 }
