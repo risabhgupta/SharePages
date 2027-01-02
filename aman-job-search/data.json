@@ -19251,8 +19251,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -19263,8 +19263,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -19275,8 +19275,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -19299,8 +19299,8 @@
       "country": "India",
       "source": "Workable",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -19323,8 +19323,8 @@
       "country": "India",
       "source": "Workable",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -19335,8 +19335,8 @@
       "country": "India",
       "source": "Workable",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     }
   ],
@@ -19885,7 +19885,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T14:17+07:00",
-  "generated_label": "Sat 2 Jan 2027, 2:17 PM UTC+7",
-  "hash": "41e2ca5329078d70"
+  "generated_at": "2027-01-02T14:42+07:00",
+  "generated_label": "Sat 2 Jan 2027, 2:42 PM UTC+7",
+  "hash": "b02615698c85cd77"
 }
