@@ -19182,6 +19182,30 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1599,
+      "company": "Minden",
+      "role": "Senior Software Engineer (Backend)",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "ATS board  JazzHR",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1600,
+      "company": "Publicis Sapient",
+      "role": "Senior Python/Generative AI Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19723,7 +19747,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T09:38+07:00",
-  "generated_label": "Sat 2 Jan 2027, 9:38 AM UTC+7",
-  "hash": "e0c631ae3f5f3ddb"
+  "generated_at": "2027-01-02T10:10+07:00",
+  "generated_label": "Sat 2 Jan 2027, 10:10 AM UTC+7",
+  "hash": "7da6ba3a4a3aa12d"
 }
