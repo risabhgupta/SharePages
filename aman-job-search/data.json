@@ -19230,6 +19230,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1603,
+      "company": "M-KOPA",
+      "role": "Senior Backend Engineer III (.NET)",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19771,7 +19783,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T11:36+07:00",
-  "generated_label": "Sat 2 Jan 2027, 11:36 AM UTC+7",
-  "hash": "76e642cd12875e43"
+  "generated_at": "2027-01-02T13:36+07:00",
+  "generated_label": "Sat 2 Jan 2027, 1:36 PM UTC+7",
+  "hash": "850bb29d6069298d"
 }
