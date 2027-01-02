@@ -19170,6 +19170,18 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1598,
+      "company": "Danaher (Beckman Coulter)",
+      "role": "Senior Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19711,7 +19723,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T09:06+07:00",
-  "generated_label": "Sat 2 Jan 2027, 9:06 AM UTC+7",
-  "hash": "3d86802e80eacc71"
+  "generated_at": "2027-01-02T09:38+07:00",
+  "generated_label": "Sat 2 Jan 2027, 9:38 AM UTC+7",
+  "hash": "e0c631ae3f5f3ddb"
 }
