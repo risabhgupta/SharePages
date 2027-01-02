@@ -19074,6 +19074,54 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1590,
+      "company": "NICE",
+      "role": "Specialist Software Engineer, CX",
+      "location": "Pune",
+      "country": "India",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1591,
+      "company": "GovTech Singapore",
+      "role": "Senior Software Engineer, Ministry of Foreign Affairs",
+      "location": "Singapore",
+      "country": "Singapore",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1592,
+      "company": "Conde Nast",
+      "role": "Software Development Engineer III - AI Tooling",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1593,
+      "company": "Adobe",
+      "role": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19615,7 +19663,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T08:15+07:00",
-  "generated_label": "Sat 2 Jan 2027, 8:15 AM UTC+7",
-  "hash": "685e0d87b71c63c9"
+  "generated_at": "2027-01-02T08:40+07:00",
+  "generated_label": "Sat 2 Jan 2027, 8:40 AM UTC+7",
+  "hash": "4235fdb89a4eebc9"
 }
