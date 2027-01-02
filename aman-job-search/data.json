@@ -18990,6 +18990,90 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1583,
+      "company": "CoreWeave",
+      "role": "Senior Software Engineer, Inference",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Greenhouse",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1584,
+      "company": "PayPal",
+      "role": "Senior Software Engineer, Scala – Ads Tech",
+      "location": "London",
+      "country": "United Kingdom",
+      "source": "Employer career site  Eightfol",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1585,
+      "company": "Ensemble Health Partners",
+      "role": "Applied AI Engineer",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1586,
+      "company": "Bidgely",
+      "role": "Senior Data Engineer - Python/PySpark",
+      "location": "India",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1587,
+      "company": "DTCC",
+      "role": "Java Developer - Spring Frameworks",
+      "location": "Hyderabad",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1588,
+      "company": "RHIA",
+      "role": "Senior Software Engineer - Backend & Integrations",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1589,
+      "company": "Version 1",
+      "role": "Python Backend Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19531,7 +19615,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T07:38+07:00",
-  "generated_label": "Sat 2 Jan 2027, 7:38 AM UTC+7",
-  "hash": "e002cc9191e15b25"
+  "generated_at": "2027-01-02T08:10+07:00",
+  "generated_label": "Sat 2 Jan 2027, 8:10 AM UTC+7",
+  "hash": "12ff17e216c849c1"
 }
