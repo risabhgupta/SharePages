@@ -19242,6 +19242,102 @@
       "status": "acknowledged",
       "status_label": "Acknowledged",
       "updated": "2027-01-02"
+    },
+    {
+      "n": 1604,
+      "company": "New Media Holding",
+      "role": "Java Technical Lead",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1605,
+      "company": "Publicis Sapient",
+      "role": "Python Backend Developer",
+      "location": "India",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1606,
+      "company": "RHIA",
+      "role": "Senior Software Engineer - Data Platform",
+      "location": "Gurugram",
+      "country": "India",
+      "source": "Hirist",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1607,
+      "company": "Skylo",
+      "role": "Senior DevOps Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Ashby",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1608,
+      "company": "Tecsys",
+      "role": "Site Reliability Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1609,
+      "company": "Rapid7",
+      "role": "Senior Software Engineer - DevOps",
+      "location": "Pune",
+      "country": "India",
+      "source": "Workday",
+      "applied": "2027-01-02",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1610,
+      "company": "Mitti Labs",
+      "role": "Staff Data Engineer",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
+    },
+    {
+      "n": 1611,
+      "company": "Proximity Works",
+      "role": "Senior Software Engineer - GoLang",
+      "location": "Bengaluru",
+      "country": "India",
+      "source": "Workable",
+      "applied": "2027-01-02",
+      "status": "submitted",
+      "status_label": "Submitted",
+      "updated": "2027-01-02"
     }
   ],
   "upcoming": [
@@ -19780,10 +19876,16 @@
       "title": "ASOS Senior Machine Learning Engineer (Software Engineering & ML Platform): needs you",
       "detail": "Waiting on you. The assistant will give the exact link and details in chat.",
       "since": "2026-12-24"
+    },
+    {
+      "id": "inferred-answers",
+      "priority": "low",
+      "title": "18 inferred form answers to confirm",
+      "detail": "Answers the assistant filled from approved facts. Confirm or correct them in chat."
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T13:36+07:00",
-  "generated_label": "Sat 2 Jan 2027, 1:36 PM UTC+7",
-  "hash": "850bb29d6069298d"
+  "generated_at": "2027-01-02T14:17+07:00",
+  "generated_label": "Sat 2 Jan 2027, 2:17 PM UTC+7",
+  "hash": "41e2ca5329078d70"
 }
