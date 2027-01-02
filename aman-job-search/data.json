@@ -19059,8 +19059,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     },
     {
@@ -19071,8 +19071,8 @@
       "country": "India",
       "source": "Hirist",
       "applied": "2027-01-02",
-      "status": "submitted",
-      "status_label": "Submitted",
+      "status": "acknowledged",
+      "status_label": "Acknowledged",
       "updated": "2027-01-02"
     }
   ],
@@ -19615,7 +19615,7 @@
     }
   ],
   "resolved_actions": [],
-  "generated_at": "2027-01-02T08:10+07:00",
-  "generated_label": "Sat 2 Jan 2027, 8:10 AM UTC+7",
-  "hash": "12ff17e216c849c1"
+  "generated_at": "2027-01-02T08:15+07:00",
+  "generated_label": "Sat 2 Jan 2027, 8:15 AM UTC+7",
+  "hash": "685e0d87b71c63c9"
 }
